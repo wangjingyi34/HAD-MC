@@ -61,3 +61,18 @@ Full test evidence
   packed Triton operator with the native FP32 operator in a separate
   synthetic microbenchmark. The serving bridge uses the native kernel
   with a retained workspace.
+
+ACL 2027 diagnostics
+- analyze_acl_diagnostics.py recomputes every new statistic added to the
+  ACL 2027 manuscript from the released result files: per-layer adaptive
+  versus fixed wins on the 96/192 replay, the 384/768 row-allocation
+  ablation, per-configuration conditional accuracy, exact paired McNemar
+  tests, per-subject sign counts, and median/percentile latency and TTFT.
+  Pass --full-test study-inputs/full-test.jsonl (produced by
+  prepare_study_inputs.py) for the per-subject block.
+  python3 analyze_acl_diagnostics.py --full-test study-inputs/full-test.jsonl \
+      --out results/acl2027-diagnostics.json
+- verify_acl_claims.py asserts every rounded value quoted in the ACL 2027
+  main text and tables against results/acl2027-diagnostics.json.
+- results/acl2027-diagnostics.json records the source file SHA-256 values
+  of the replay and serving result files used for the derivation.
