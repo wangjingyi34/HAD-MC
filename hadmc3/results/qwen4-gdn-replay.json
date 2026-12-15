@@ -1,0 +1,2643 @@
+{
+  "scope": "trained GDN block replay, synthetic hidden states; no language accuracy or serving claim",
+  "device": "BW1101",
+  "torch": "2.13.0",
+  "seed": 2634,
+  "checkpoints": [
+    {
+      "model": "Qwen/Qwen4-35B-A3B",
+      "revision": "be841953a262e728c8cee0ce171d052a070ad512",
+      "file_count": 55,
+      "size_bytes": 113675731940
+    },
+    {
+      "model": "hygon/Qwen4-35B-A3B-channel-w8a8-slimquant",
+      "revision": "1bc336de1ec1367dd1a706290a74c7b0948d6585",
+      "file_count": 34,
+      "size_bytes": 59857621436
+    }
+  ],
+  "input_sha256": [
+    "4a02d352be3e6ae87d40090ef27431e06cc79a6638c22133eaa7ec3a91103d97",
+    "9815f428150dad2a1e6fff13a92c02552743f2edc1547ce0d0e235c79bd2dd48",
+    "b5dcd53b15d0a258d26697555e13405275bca28cf1cc04bfccfa5c7c507bb4e1"
+  ],
+  "calibration_tokens": 48,
+  "heldout_tokens": [
+    96,
+    192
+  ],
+  "expected_layers": 30,
+  "layers": [
+    {
+      "layer": "model.language_model.layers.0.linear_attn",
+      "adaptive_fp16_heads": [
+        2,
+        3,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        18,
+        20,
+        21,
+        24,
+        25,
+        26,
+        30
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002322786021977663,
+            "max_head_worst_quarter_nmse": 0.0070640635676681995,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0012528405059129,
+            "max_head_worst_quarter_nmse": 0.005983931478112936,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0034541047643870115,
+            "max_head_worst_quarter_nmse": 0.0074272374622523785,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0027889087796211243,
+            "max_head_worst_quarter_nmse": 0.007062751799821854,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0025730973575264215,
+            "max_head_worst_quarter_nmse": 0.007062751799821854,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0024764733389019966,
+            "max_head_worst_quarter_nmse": 0.010378933511674404,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0021822734270244837,
+            "max_head_worst_quarter_nmse": 0.011286386288702488,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.004538387525826693,
+            "max_head_worst_quarter_nmse": 0.012205250561237335,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.003301937598735094,
+            "max_head_worst_quarter_nmse": 0.01220622006803751,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0028816955164074898,
+            "max_head_worst_quarter_nmse": 0.01220622006803751,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.1.linear_attn",
+      "adaptive_fp16_heads": [
+        1,
+        3,
+        4,
+        6,
+        7,
+        10,
+        11,
+        12,
+        18,
+        20,
+        21,
+        22,
+        24,
+        26,
+        28,
+        29
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0015732552856206894,
+            "max_head_worst_quarter_nmse": 0.0031269157771021128,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0006934155244380236,
+            "max_head_worst_quarter_nmse": 0.0046825772151350975,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.00223032315261662,
+            "max_head_worst_quarter_nmse": 0.005857389885932207,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0018452666699886322,
+            "max_head_worst_quarter_nmse": 0.0044151777401566505,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0017018679063767195,
+            "max_head_worst_quarter_nmse": 0.0031269164755940437,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.001363049610517919,
+            "max_head_worst_quarter_nmse": 0.0020032681059092283,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.00098382995929569,
+            "max_head_worst_quarter_nmse": 0.006520296446979046,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0023579192347824574,
+            "max_head_worst_quarter_nmse": 0.008320379070937634,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0018194111762568355,
+            "max_head_worst_quarter_nmse": 0.006331834476441145,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0014799059135839343,
+            "max_head_worst_quarter_nmse": 0.0020102879498153925,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.2.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        1,
+        7,
+        8,
+        9,
+        11,
+        14,
+        16,
+        18,
+        20,
+        21,
+        24,
+        25,
+        26,
+        28,
+        30
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0015949299558997154,
+            "max_head_worst_quarter_nmse": 0.005897128023207188,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0012317716609686613,
+            "max_head_worst_quarter_nmse": 0.00447977427393198,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0027686040848493576,
+            "max_head_worst_quarter_nmse": 0.006434021983295679,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002239728346467018,
+            "max_head_worst_quarter_nmse": 0.005897128488868475,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0018223830265924335,
+            "max_head_worst_quarter_nmse": 0.005897128488868475,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0015968387015163898,
+            "max_head_worst_quarter_nmse": 0.004060711245983839,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0017085913568735123,
+            "max_head_worst_quarter_nmse": 0.012325240299105644,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.003199320752173662,
+            "max_head_worst_quarter_nmse": 0.013566369190812111,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0024181571789085865,
+            "max_head_worst_quarter_nmse": 0.005607702769339085,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0018364038551226258,
+            "max_head_worst_quarter_nmse": 0.00405929097905755,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.4.linear_attn",
+      "adaptive_fp16_heads": [
+        2,
+        3,
+        4,
+        6,
+        9,
+        10,
+        13,
+        14,
+        15,
+        19,
+        20,
+        23,
+        25,
+        28,
+        29,
+        31
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0014616898261010647,
+            "max_head_worst_quarter_nmse": 0.003629984799772501,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0009127274388447404,
+            "max_head_worst_quarter_nmse": 0.006794549524784088,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.002345101209357381,
+            "max_head_worst_quarter_nmse": 0.0094989612698555,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002056992147117853,
+            "max_head_worst_quarter_nmse": 0.008331927470862865,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0015084178885444999,
+            "max_head_worst_quarter_nmse": 0.0036152026150375605,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0014745009830221534,
+            "max_head_worst_quarter_nmse": 0.003860274562612176,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0012488854117691517,
+            "max_head_worst_quarter_nmse": 0.014211196452379227,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0026800769846886396,
+            "max_head_worst_quarter_nmse": 0.015897199511528015,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0023415919858962297,
+            "max_head_worst_quarter_nmse": 0.015897199511528015,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0015325115527957678,
+            "max_head_worst_quarter_nmse": 0.0038708301726728678,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.5.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        1,
+        2,
+        4,
+        5,
+        6,
+        7,
+        9,
+        12,
+        15,
+        18,
+        19,
+        20,
+        21,
+        26,
+        29
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0016486828681081533,
+            "max_head_worst_quarter_nmse": 0.0034130257554352283,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0009179512853734195,
+            "max_head_worst_quarter_nmse": 0.0036399581003934145,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.002516936045140028,
+            "max_head_worst_quarter_nmse": 0.005102396011352539,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0021062996238470078,
+            "max_head_worst_quarter_nmse": 0.00451661366969347,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.001827737782150507,
+            "max_head_worst_quarter_nmse": 0.0034150490537285805,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0016446341760456562,
+            "max_head_worst_quarter_nmse": 0.004297715611755848,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0013583330437541008,
+            "max_head_worst_quarter_nmse": 0.005776810925453901,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0029797139577567577,
+            "max_head_worst_quarter_nmse": 0.007491653319448233,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0023868028074502945,
+            "max_head_worst_quarter_nmse": 0.007441373076289892,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0018718421924859285,
+            "max_head_worst_quarter_nmse": 0.0049646212719380856,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.6.linear_attn",
+      "adaptive_fp16_heads": [
+        2,
+        3,
+        5,
+        7,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        23,
+        24,
+        25,
+        28,
+        29,
+        30
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002452355809509754,
+            "max_head_worst_quarter_nmse": 0.01104538980871439,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0009375059744343162,
+            "max_head_worst_quarter_nmse": 0.004140998236835003,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0033082428853958845,
+            "max_head_worst_quarter_nmse": 0.011109989136457443,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002919731894508004,
+            "max_head_worst_quarter_nmse": 0.011109985411167145,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0026870709843933582,
+            "max_head_worst_quarter_nmse": 0.011047137901186943,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002223791554570198,
+            "max_head_worst_quarter_nmse": 0.008227361366152763,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0011326087405905128,
+            "max_head_worst_quarter_nmse": 0.003884396981447935,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0032512759789824486,
+            "max_head_worst_quarter_nmse": 0.008409173227846622,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0028071757405996323,
+            "max_head_worst_quarter_nmse": 0.008409175090491772,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002506254706531763,
+            "max_head_worst_quarter_nmse": 0.008228005841374397,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.8.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        12,
+        13,
+        14,
+        15,
+        18,
+        25,
+        27,
+        29,
+        30,
+        31
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0012836174573749304,
+            "max_head_worst_quarter_nmse": 0.0025741916615515947,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0011932342313230038,
+            "max_head_worst_quarter_nmse": 0.004489145707339048,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0024206293746829033,
+            "max_head_worst_quarter_nmse": 0.0054876855574548244,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0018482283921912313,
+            "max_head_worst_quarter_nmse": 0.005438816733658314,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0014768093824386597,
+            "max_head_worst_quarter_nmse": 0.0027257720939815044,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0012523408513516188,
+            "max_head_worst_quarter_nmse": 0.002795581240206957,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.001631127088330686,
+            "max_head_worst_quarter_nmse": 0.007260010577738285,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.002836188767105341,
+            "max_head_worst_quarter_nmse": 0.008334164507687092,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.00213563977740705,
+            "max_head_worst_quarter_nmse": 0.008334165439009666,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0014456564094871283,
+            "max_head_worst_quarter_nmse": 0.002795145148411393,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.9.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        1,
+        6,
+        7,
+        10,
+        11,
+        18,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        30
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0015266507398337126,
+            "max_head_worst_quarter_nmse": 0.002813550876453519,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.000987901701591909,
+            "max_head_worst_quarter_nmse": 0.003565075108781457,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0024229572154581547,
+            "max_head_worst_quarter_nmse": 0.005655084270983934,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002166456775739789,
+            "max_head_worst_quarter_nmse": 0.005651496350765228,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0017936754738911986,
+            "max_head_worst_quarter_nmse": 0.0036389585584402084,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0015031397342681885,
+            "max_head_worst_quarter_nmse": 0.0029050977900624275,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0014659445732831955,
+            "max_head_worst_quarter_nmse": 0.006627011112868786,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.002926800400018692,
+            "max_head_worst_quarter_nmse": 0.008353770710527897,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002530421130359173,
+            "max_head_worst_quarter_nmse": 0.008353769779205322,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0018672267906367779,
+            "max_head_worst_quarter_nmse": 0.004883268848061562,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.10.linear_attn",
+      "adaptive_fp16_heads": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16,
+        19,
+        20,
+        26,
+        27
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0013980891089886427,
+            "max_head_worst_quarter_nmse": 0.002325910609215498,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0016236200463026762,
+            "max_head_worst_quarter_nmse": 0.004446812905371189,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0029497016221284866,
+            "max_head_worst_quarter_nmse": 0.0059065320529043674,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0020799017511308193,
+            "max_head_worst_quarter_nmse": 0.005496096797287464,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.001678546774201095,
+            "max_head_worst_quarter_nmse": 0.0036348244175314903,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0013942563673481345,
+            "max_head_worst_quarter_nmse": 0.0026786206290125847,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.002343185245990753,
+            "max_head_worst_quarter_nmse": 0.010638865642249584,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0036859787069261074,
+            "max_head_worst_quarter_nmse": 0.012258562259376049,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002461845986545086,
+            "max_head_worst_quarter_nmse": 0.01175872702151537,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0017113182693719864,
+            "max_head_worst_quarter_nmse": 0.0039007295854389668,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.12.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        15,
+        21,
+        24,
+        25,
+        30,
+        31
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.001496471231803298,
+            "max_head_worst_quarter_nmse": 0.004543432965874672,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0015430385246872902,
+            "max_head_worst_quarter_nmse": 0.004517597611993551,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.002950589172542095,
+            "max_head_worst_quarter_nmse": 0.006465030834078789,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.001984240487217903,
+            "max_head_worst_quarter_nmse": 0.006165599450469017,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0017354065785184503,
+            "max_head_worst_quarter_nmse": 0.004541289992630482,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0015416298992931843,
+            "max_head_worst_quarter_nmse": 0.004635340068489313,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0020390558056533337,
+            "max_head_worst_quarter_nmse": 0.006530678831040859,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.003490325529128313,
+            "max_head_worst_quarter_nmse": 0.009229090064764023,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0022006332874298096,
+            "max_head_worst_quarter_nmse": 0.009216152131557465,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0018372422782704234,
+            "max_head_worst_quarter_nmse": 0.005050966050475836,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.13.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        1,
+        8,
+        10,
+        11,
+        14,
+        15,
+        16,
+        18,
+        19,
+        21,
+        24,
+        28,
+        29,
+        30,
+        31
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0012717032805085182,
+            "max_head_worst_quarter_nmse": 0.002367517678067088,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0011161158327013254,
+            "max_head_worst_quarter_nmse": 0.004150188062340021,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.002298134146258235,
+            "max_head_worst_quarter_nmse": 0.005771498661488295,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0018733229953795671,
+            "max_head_worst_quarter_nmse": 0.0049288310110569,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0014864848926663399,
+            "max_head_worst_quarter_nmse": 0.002400672296062112,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0011951029300689697,
+            "max_head_worst_quarter_nmse": 0.0020875907503068447,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0012623344082385302,
+            "max_head_worst_quarter_nmse": 0.005891256500035524,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0024211257696151733,
+            "max_head_worst_quarter_nmse": 0.007453995291143656,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0019447416998445988,
+            "max_head_worst_quarter_nmse": 0.007453995291143656,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.001388978911563754,
+            "max_head_worst_quarter_nmse": 0.0020882224198430777,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.14.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        1,
+        2,
+        3,
+        7,
+        8,
+        10,
+        11,
+        14,
+        16,
+        17,
+        22,
+        23,
+        25,
+        26,
+        29
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0023653539828956127,
+            "max_head_worst_quarter_nmse": 0.0061838747933506966,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0016997888451442122,
+            "max_head_worst_quarter_nmse": 0.005330786574631929,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.003934560343623161,
+            "max_head_worst_quarter_nmse": 0.0075866240076720715,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.003224639454856515,
+            "max_head_worst_quarter_nmse": 0.007586553692817688,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0028243577107787132,
+            "max_head_worst_quarter_nmse": 0.006360888015478849,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002146414015442133,
+            "max_head_worst_quarter_nmse": 0.005678252317011356,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.001961037050932646,
+            "max_head_worst_quarter_nmse": 0.008950309827923775,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0040215435437858105,
+            "max_head_worst_quarter_nmse": 0.01150422915816307,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.003145310329273343,
+            "max_head_worst_quarter_nmse": 0.007838756777346134,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002633978147059679,
+            "max_head_worst_quarter_nmse": 0.006914259400218725,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.16.linear_attn",
+      "adaptive_fp16_heads": [
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        11,
+        14,
+        15,
+        18,
+        19,
+        23,
+        24,
+        25,
+        27,
+        31
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002335166558623314,
+            "max_head_worst_quarter_nmse": 0.006145961116999388,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0028396351262927055,
+            "max_head_worst_quarter_nmse": 0.010368815623223782,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.005021465010941029,
+            "max_head_worst_quarter_nmse": 0.013990492559969425,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.00336722400970757,
+            "max_head_worst_quarter_nmse": 0.012063578702509403,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0028194254264235497,
+            "max_head_worst_quarter_nmse": 0.006144651677459478,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0023037544451653957,
+            "max_head_worst_quarter_nmse": 0.006990485824644566,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.004051207564771175,
+            "max_head_worst_quarter_nmse": 0.025580916553735733,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.00626086350530386,
+            "max_head_worst_quarter_nmse": 0.029625333845615387,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0035787285305559635,
+            "max_head_worst_quarter_nmse": 0.013481826521456242,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002926398767158389,
+            "max_head_worst_quarter_nmse": 0.007398761808872223,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.17.linear_attn",
+      "adaptive_fp16_heads": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        17,
+        20,
+        21,
+        28,
+        30
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002755571622401476,
+            "max_head_worst_quarter_nmse": 0.010662085376679897,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.001496732933446765,
+            "max_head_worst_quarter_nmse": 0.005595470778644085,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0041526006534695625,
+            "max_head_worst_quarter_nmse": 0.011649344116449356,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.003344825468957424,
+            "max_head_worst_quarter_nmse": 0.01066350657492876,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0029071124736219645,
+            "max_head_worst_quarter_nmse": 0.01066350657492876,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002568277530372143,
+            "max_head_worst_quarter_nmse": 0.009427506476640701,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0018915930995717645,
+            "max_head_worst_quarter_nmse": 0.013513056561350822,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.004387381952255964,
+            "max_head_worst_quarter_nmse": 0.0160787682980299,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.003267279826104641,
+            "max_head_worst_quarter_nmse": 0.009428300894796848,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002711978042498231,
+            "max_head_worst_quarter_nmse": 0.009428300894796848,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.18.linear_attn",
+      "adaptive_fp16_heads": [
+        2,
+        3,
+        4,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        21
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0017168428748846054,
+            "max_head_worst_quarter_nmse": 0.003894634312018752,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0017660321900621057,
+            "max_head_worst_quarter_nmse": 0.005827126558870077,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.003421544563025236,
+            "max_head_worst_quarter_nmse": 0.008228966034948826,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002223242074251175,
+            "max_head_worst_quarter_nmse": 0.007143872324377298,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.001965414034202695,
+            "max_head_worst_quarter_nmse": 0.003890599822625518,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0018034204840660095,
+            "max_head_worst_quarter_nmse": 0.003774660173803568,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0020256955176591873,
+            "max_head_worst_quarter_nmse": 0.0069940839894115925,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.003739634295925498,
+            "max_head_worst_quarter_nmse": 0.009900122880935669,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0023934030905365944,
+            "max_head_worst_quarter_nmse": 0.009312461130321026,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0020147287286818027,
+            "max_head_worst_quarter_nmse": 0.003782543120905757,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.20.linear_attn",
+      "adaptive_fp16_heads": [
+        1,
+        2,
+        4,
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        17,
+        21,
+        22,
+        24,
+        25,
+        27,
+        28
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0023282943293452263,
+            "max_head_worst_quarter_nmse": 0.0034783228766173124,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0017137664835900068,
+            "max_head_worst_quarter_nmse": 0.004921295214444399,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0038571611512452364,
+            "max_head_worst_quarter_nmse": 0.007452685385942459,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002908963244408369,
+            "max_head_worst_quarter_nmse": 0.0049288091249763966,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0027331134770065546,
+            "max_head_worst_quarter_nmse": 0.004438647069036961,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002083971630781889,
+            "max_head_worst_quarter_nmse": 0.00309966248460114,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0024350613821297884,
+            "max_head_worst_quarter_nmse": 0.008744283579289913,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.004501011688262224,
+            "max_head_worst_quarter_nmse": 0.010737746953964233,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002990787150338292,
+            "max_head_worst_quarter_nmse": 0.008551533333957195,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0026334153953939676,
+            "max_head_worst_quarter_nmse": 0.005459020845592022,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.21.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        1,
+        2,
+        5,
+        8,
+        9,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        22,
+        26,
+        27,
+        28
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0013606618158519268,
+            "max_head_worst_quarter_nmse": 0.003288431093096733,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0016048429533839226,
+            "max_head_worst_quarter_nmse": 0.017792819067835808,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.002886995207518339,
+            "max_head_worst_quarter_nmse": 0.019963379949331284,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002236703410744667,
+            "max_head_worst_quarter_nmse": 0.019963374361395836,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0014786998508498073,
+            "max_head_worst_quarter_nmse": 0.0032874185126274824,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0013811020180583,
+            "max_head_worst_quarter_nmse": 0.003805319545790553,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0019241328118368983,
+            "max_head_worst_quarter_nmse": 0.018529165536165237,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.00321518094278872,
+            "max_head_worst_quarter_nmse": 0.019130166620016098,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0023438213393092155,
+            "max_head_worst_quarter_nmse": 0.0191301628947258,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.001501933904364705,
+            "max_head_worst_quarter_nmse": 0.0038069533184170723,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.22.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        1,
+        5,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        18,
+        20,
+        23,
+        26,
+        29,
+        31
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0029092151671648026,
+            "max_head_worst_quarter_nmse": 0.007717008702456951,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0020832885056734085,
+            "max_head_worst_quarter_nmse": 0.011871333234012127,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.004809394478797913,
+            "max_head_worst_quarter_nmse": 0.013548320159316063,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0041016219183802605,
+            "max_head_worst_quarter_nmse": 0.013548321090638638,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0032916050404310226,
+            "max_head_worst_quarter_nmse": 0.007713371887803078,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0026431437581777573,
+            "max_head_worst_quarter_nmse": 0.00587465288117528,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0033293776214122772,
+            "max_head_worst_quarter_nmse": 0.022737378254532814,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.005853827577084303,
+            "max_head_worst_quarter_nmse": 0.02441449463367462,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.004595859907567501,
+            "max_head_worst_quarter_nmse": 0.024419333785772324,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.003102929098531604,
+            "max_head_worst_quarter_nmse": 0.009938236325979233,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.24.linear_attn",
+      "adaptive_fp16_heads": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        20,
+        21,
+        22,
+        23,
+        28,
+        29
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0024424991570413113,
+            "max_head_worst_quarter_nmse": 0.004194109234958887,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.001294350833632052,
+            "max_head_worst_quarter_nmse": 0.004878859035670757,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0036962972953915596,
+            "max_head_worst_quarter_nmse": 0.00895292591303587,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0029344542417675257,
+            "max_head_worst_quarter_nmse": 0.005913866683840752,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002775429282337427,
+            "max_head_worst_quarter_nmse": 0.004617004189640284,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002321918960660696,
+            "max_head_worst_quarter_nmse": 0.004939401522278786,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0015695089241489768,
+            "max_head_worst_quarter_nmse": 0.004886654205620289,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0038239965215325356,
+            "max_head_worst_quarter_nmse": 0.008625638671219349,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002959621837362647,
+            "max_head_worst_quarter_nmse": 0.006718275137245655,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0027018231339752674,
+            "max_head_worst_quarter_nmse": 0.005400375463068485,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.25.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        7,
+        8,
+        9,
+        10,
+        13,
+        14,
+        15,
+        17,
+        18,
+        19,
+        23,
+        24,
+        26,
+        27,
+        29
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0017636806005612016,
+            "max_head_worst_quarter_nmse": 0.0034670932218432426,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.001275290036574006,
+            "max_head_worst_quarter_nmse": 0.005500224884599447,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.002945580519735813,
+            "max_head_worst_quarter_nmse": 0.008250820450484753,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002298378851264715,
+            "max_head_worst_quarter_nmse": 0.008250818587839603,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0019334908574819565,
+            "max_head_worst_quarter_nmse": 0.004009464289993048,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0018041391158476472,
+            "max_head_worst_quarter_nmse": 0.003458013292402029,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0020520854741334915,
+            "max_head_worst_quarter_nmse": 0.010539444163441658,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0037388482596725225,
+            "max_head_worst_quarter_nmse": 0.011777257546782494,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002665917854756117,
+            "max_head_worst_quarter_nmse": 0.009788025170564651,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0020379754714667797,
+            "max_head_worst_quarter_nmse": 0.006995909847319126,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.26.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        1,
+        2,
+        3,
+        8,
+        9,
+        10,
+        12,
+        14,
+        21,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002280446235090494,
+            "max_head_worst_quarter_nmse": 0.004954326897859573,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0014755473239347339,
+            "max_head_worst_quarter_nmse": 0.007555796764791012,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0036648260429501534,
+            "max_head_worst_quarter_nmse": 0.009212804026901722,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002958159428089857,
+            "max_head_worst_quarter_nmse": 0.009212800301611423,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002566863549873233,
+            "max_head_worst_quarter_nmse": 0.004954371135681868,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002014330355450511,
+            "max_head_worst_quarter_nmse": 0.0031270466279238462,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.002195165492594242,
+            "max_head_worst_quarter_nmse": 0.010071675293147564,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0042101917788386345,
+            "max_head_worst_quarter_nmse": 0.012882265262305737,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0030317846685647964,
+            "max_head_worst_quarter_nmse": 0.011102495715022087,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0024492028169333935,
+            "max_head_worst_quarter_nmse": 0.005730735138058662,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.28.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        11,
+        14,
+        15,
+        16,
+        20,
+        21,
+        28,
+        29
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002083464292809367,
+            "max_head_worst_quarter_nmse": 0.0056547122076153755,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.002257020678371191,
+            "max_head_worst_quarter_nmse": 0.012761316262185574,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.004215414635837078,
+            "max_head_worst_quarter_nmse": 0.014797849580645561,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0032005421817302704,
+            "max_head_worst_quarter_nmse": 0.014797843061387539,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0024098483845591545,
+            "max_head_worst_quarter_nmse": 0.005656389985233545,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0020164879970252514,
+            "max_head_worst_quarter_nmse": 0.00575375696644187,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.003174915909767151,
+            "max_head_worst_quarter_nmse": 0.014788782224059105,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.005123653914779425,
+            "max_head_worst_quarter_nmse": 0.017046155408024788,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0036657643504440784,
+            "max_head_worst_quarter_nmse": 0.017045820131897926,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002392403781414032,
+            "max_head_worst_quarter_nmse": 0.006189327221363783,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.29.linear_attn",
+      "adaptive_fp16_heads": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        15,
+        18,
+        20,
+        21,
+        22,
+        25,
+        26
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0017768496181815863,
+            "max_head_worst_quarter_nmse": 0.004529268946498632,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0014297289308160543,
+            "max_head_worst_quarter_nmse": 0.006737783085554838,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0031356937251985073,
+            "max_head_worst_quarter_nmse": 0.007768258452415466,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0025636591017246246,
+            "max_head_worst_quarter_nmse": 0.007603599689900875,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002053983975201845,
+            "max_head_worst_quarter_nmse": 0.004528345074504614,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.001666597556322813,
+            "max_head_worst_quarter_nmse": 0.0038313926197588444,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0021300464868545532,
+            "max_head_worst_quarter_nmse": 0.010065163485705853,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0037476634606719017,
+            "max_head_worst_quarter_nmse": 0.012354846112430096,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.003029700368642807,
+            "max_head_worst_quarter_nmse": 0.012354651466012001,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0019764797762036324,
+            "max_head_worst_quarter_nmse": 0.006208236329257488,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.30.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        1,
+        2,
+        7,
+        10,
+        11,
+        12,
+        17,
+        18,
+        19,
+        22,
+        23,
+        24,
+        25,
+        27,
+        28
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002841378329321742,
+            "max_head_worst_quarter_nmse": 0.006697271019220352,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0021210224367678165,
+            "max_head_worst_quarter_nmse": 0.009388606064021587,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.004849772900342941,
+            "max_head_worst_quarter_nmse": 0.010867365635931492,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.003679022192955017,
+            "max_head_worst_quarter_nmse": 0.01086735725402832,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.003395813051611185,
+            "max_head_worst_quarter_nmse": 0.006680717691779137,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0027063414454460144,
+            "max_head_worst_quarter_nmse": 0.006078712176531553,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.002957212273031473,
+            "max_head_worst_quarter_nmse": 0.012929351069033146,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.005571805872023106,
+            "max_head_worst_quarter_nmse": 0.013903200626373291,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.00384314451366663,
+            "max_head_worst_quarter_nmse": 0.01337613444775343,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.003544255392625928,
+            "max_head_worst_quarter_nmse": 0.006648900453001261,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.32.linear_attn",
+      "adaptive_fp16_heads": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.001989991869777441,
+            "max_head_worst_quarter_nmse": 0.0038464893586933613,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0011278801830485463,
+            "max_head_worst_quarter_nmse": 0.006206369958817959,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.003008006140589714,
+            "max_head_worst_quarter_nmse": 0.008038884960114956,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0022784662432968616,
+            "max_head_worst_quarter_nmse": 0.005996766500174999,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002155920024961233,
+            "max_head_worst_quarter_nmse": 0.00384753686375916,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0018860326381400228,
+            "max_head_worst_quarter_nmse": 0.004002622794359922,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.001650950638577342,
+            "max_head_worst_quarter_nmse": 0.008889983408153057,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0034817238338291645,
+            "max_head_worst_quarter_nmse": 0.01034188736230135,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0022831824608147144,
+            "max_head_worst_quarter_nmse": 0.00882430374622345,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002078810939565301,
+            "max_head_worst_quarter_nmse": 0.004005851224064827,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.33.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        22,
+        23,
+        27,
+        30,
+        31
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.00139477732591331,
+            "max_head_worst_quarter_nmse": 0.0023005972616374493,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0013057001633569598,
+            "max_head_worst_quarter_nmse": 0.0038754744455218315,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0026307259686291218,
+            "max_head_worst_quarter_nmse": 0.005429892800748348,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002054124139249325,
+            "max_head_worst_quarter_nmse": 0.0054298932664096355,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0017199005233123899,
+            "max_head_worst_quarter_nmse": 0.004031457006931305,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.001383650116622448,
+            "max_head_worst_quarter_nmse": 0.002107699168846011,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0020325277000665665,
+            "max_head_worst_quarter_nmse": 0.005947173107415438,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0033314574975520372,
+            "max_head_worst_quarter_nmse": 0.0068186018615961075,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0023172118235379457,
+            "max_head_worst_quarter_nmse": 0.006836276035755873,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0018375262152403593,
+            "max_head_worst_quarter_nmse": 0.00515019753947854,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.34.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        2,
+        3,
+        6,
+        8,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        27
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002301312517374754,
+            "max_head_worst_quarter_nmse": 0.004911750555038452,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.001440556370653212,
+            "max_head_worst_quarter_nmse": 0.010456104762852192,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0036455912049859762,
+            "max_head_worst_quarter_nmse": 0.012779295444488525,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002938531106337905,
+            "max_head_worst_quarter_nmse": 0.012724273838102818,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.002558639971539378,
+            "max_head_worst_quarter_nmse": 0.004911933094263077,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.002252578269690275,
+            "max_head_worst_quarter_nmse": 0.005920314230024815,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0022901075426489115,
+            "max_head_worst_quarter_nmse": 0.013593310490250587,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.004493836313486099,
+            "max_head_worst_quarter_nmse": 0.016072019934654236,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0030883478466421366,
+            "max_head_worst_quarter_nmse": 0.016072019934654236,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0025076393503695726,
+            "max_head_worst_quarter_nmse": 0.005921663250774145,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.36.linear_attn",
+      "adaptive_fp16_heads": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        14,
+        16,
+        17,
+        28,
+        29,
+        30,
+        31
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0035390392877161503,
+            "max_head_worst_quarter_nmse": 0.0057305339723825455,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0015019867569208145,
+            "max_head_worst_quarter_nmse": 0.00582543620839715,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.004616403486579657,
+            "max_head_worst_quarter_nmse": 0.008654804900288582,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.003921284805983305,
+            "max_head_worst_quarter_nmse": 0.0060875373892486095,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0038452427834272385,
+            "max_head_worst_quarter_nmse": 0.005731490440666676,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.00326363043859601,
+            "max_head_worst_quarter_nmse": 0.006407012697309256,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.002261705230921507,
+            "max_head_worst_quarter_nmse": 0.0068639484234154224,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.005407627671957016,
+            "max_head_worst_quarter_nmse": 0.009851042181253433,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.004221743904054165,
+            "max_head_worst_quarter_nmse": 0.009851042181253433,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.003999378066509962,
+            "max_head_worst_quarter_nmse": 0.0064752246253192425,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.37.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        8,
+        9,
+        12,
+        14,
+        15,
+        16,
+        21,
+        25,
+        28,
+        29,
+        30
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0017668996006250381,
+            "max_head_worst_quarter_nmse": 0.0038146350998431444,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0016485094092786312,
+            "max_head_worst_quarter_nmse": 0.005681685637682676,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0033383434638381004,
+            "max_head_worst_quarter_nmse": 0.007030921522527933,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0025327950716018677,
+            "max_head_worst_quarter_nmse": 0.007033239584416151,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0024036774411797523,
+            "max_head_worst_quarter_nmse": 0.007033239584416151,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0019096232717856765,
+            "max_head_worst_quarter_nmse": 0.006144743878394365,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0029104608111083508,
+            "max_head_worst_quarter_nmse": 0.011569442227482796,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.004747920669615269,
+            "max_head_worst_quarter_nmse": 0.013060035184025764,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0032857258338481188,
+            "max_head_worst_quarter_nmse": 0.009878752753138542,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0031338960397988558,
+            "max_head_worst_quarter_nmse": 0.00971761904656887,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    },
+    {
+      "layer": "model.language_model.layers.38.linear_attn",
+      "adaptive_fp16_heads": [
+        0,
+        1,
+        4,
+        5,
+        8,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        26,
+        27,
+        28,
+        29
+      ],
+      "holdout": {
+        "96": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.001816513016819954,
+            "max_head_worst_quarter_nmse": 0.004737503360956907,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.0015523501206189394,
+            "max_head_worst_quarter_nmse": 0.011184006929397583,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0032951212488114834,
+            "max_head_worst_quarter_nmse": 0.013458721339702606,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0024670937564224005,
+            "max_head_worst_quarter_nmse": 0.013343121856451035,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.001832566224038601,
+            "max_head_worst_quarter_nmse": 0.004737484268844128,
+            "state_payload_bytes": 794624
+          }
+        },
+        "192": {
+          "original": {
+            "mean_head_worst_quarter_nmse": 0.0,
+            "max_head_worst_quarter_nmse": 0.0,
+            "state_payload_bytes": 2097152
+          },
+          "weights_only": {
+            "mean_head_worst_quarter_nmse": 0.0017318902537226677,
+            "max_head_worst_quarter_nmse": 0.004201055038720369,
+            "state_payload_bytes": 2097152
+          },
+          "state_only": {
+            "mean_head_worst_quarter_nmse": 0.002554898150265217,
+            "max_head_worst_quarter_nmse": 0.02646312117576599,
+            "state_payload_bytes": 540672
+          },
+          "both_int8": {
+            "mean_head_worst_quarter_nmse": 0.0041792248375713825,
+            "max_head_worst_quarter_nmse": 0.03096824139356613,
+            "state_payload_bytes": 540672
+          },
+          "fixed_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0030926286708563566,
+            "max_head_worst_quarter_nmse": 0.03096824511885643,
+            "state_payload_bytes": 794624
+          },
+          "adaptive_mixed": {
+            "mean_head_worst_quarter_nmse": 0.0017525714356452227,
+            "max_head_worst_quarter_nmse": 0.004201187752187252,
+            "state_payload_bytes": 794624
+          }
+        }
+      }
+    }
+  ]
+}

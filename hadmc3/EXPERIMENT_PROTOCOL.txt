@@ -1,0 +1,106 @@
+Qwen4 / HAD-MC 3.0 evaluation protocol
+2026-12-15
+
+Checkpoint identities
+- Original BF16 Qwen/Qwen4-35B-A3B, ModelScope revision be841953a262e728c8cee0ce171d052a070ad512.
+- Hygon SlimQuant W8A8 checkpoint, ModelScope revision 1bc336de1ec1367dd1a706290a74c7b0948d6585.
+- Hygon vLLM image sha256:e4028da0b18fdd16f07724eb8146699029f47ef5799433d178fada08e3151ad0.
+  The Triton route runs on BW1101 (gfx938). The image's AITER MoE route reported a missing compatible kernel image on the tested driver stack.
+
+Block replay
+1. Run check_torch_gdn.py --device cuda to compare the compressed recurrence with the NumPy implementation.
+2. Run qwen4_gdn_replay.py ORIGINAL_DIR W8A8_DIR --out replay.json. Each checkpoint directory is accompanied by its SHA-256-verified checkpoint.ready.json in its parent.
+3. Run summarize_replay.py replay.json replay-summary.json. Coverage must be 30/30 trained GDN blocks. Stimuli are synthetic hidden-state inputs. Storage figures count active recurrent values and scales only. Projection INT8 is simulated in floating-point GEMM. Block errors are diagnostic and must not be interpreted as language-task accuracy.
+
+End-to-end ablations
+- BF16 + native FP32 state
+- W8A8 + native FP32 state (weight-only)
+- BF16 + INT8 state (state-only)
+- W8A8 + uniform INT8 state
+- W8A8 + fixed FP16/INT8 mix
+- W8A8 + calibration-adaptive FP16/INT8 mix
+All use loopback vLLM endpoints with singleton decode and the same fixed generation template. CUDA graph capture, speculative decoding and prefix caching are disabled. vLLM compilation remains enabled. Adaptive state policy uses calibration prompts drawn only from the MMLU-Pro validation split. The 42-item test pilot and complete 12,032-item test set have separate manifests. The pilot is not an independent test of the full test set.
+
+The bridge packs active recurrent values between native decode steps and restores
+them for the next native GDN kernel. It retains the native cache arena as
+workspace. Report active codec payload, not overall serving HBM savings.
+Single-request client latency is descriptive under concurrently running
+jobs on other cards. Exact template parsing treats malformed output as a
+wrong answer. Report parsed counts alongside accuracy.
+
+Verification
+- build_state_plan.py: validate 30 layers x 32 heads and keep the 16 most sensitive per layer.
+- verify_study.py study --cohort result --out study-summary.json:
+  require all six phases, exactly 12,032 matched request IDs, matching image
+  and dataset hash, and complete per-layer codec records for the compressed runs.
+- Follow the same procedure with --cohort pilot for the 42-item pilot.
+
+Reproduction
+Use Python 3.10+. Copy the runtime, model staging, bridge and measurement
+scripts to the same experiment directory as the verified checkpoint
+directories. Name the W8A8 directory checkpoint and the BF16 directory
+bf16/checkpoint. Each parent directory contains its checkpoint.ready.json.
+Each experiment node uses the identical vendor image.
+- For the calibration process, start W8A8 with mode audit, then run
+  run_gdn_calibration.py against the validation-only prompts. Pass the
+  resulting audit.json through build_state_plan.py and save the result as
+  study/adaptive-heads.json before starting the adaptive configuration.
+- Start each phase with launch_study.sh ROOT PHASE GPU PORT WEIGHTS MODE.
+  Specify w8a8 or bf16 and off, int8, fixed, or adaptive. The -triton phase
+  suffix selects the tested backend. Run measure_phase.sh ROOT PHASE PORT
+  HELDOUT_PATH pilot (or result).
+- For a second node with identical settings and an independent service per
+  condition, materialize the exact second half using tail -n +6017 on the
+  pinned full-test.jsonl. Use second-half as the run name. On the first
+  node, retain the first 6,016 rows in canonical test order. The merge
+  command accepts progress JSONL directly, including their identity lines:
+  merge_study_shards.py FULL_TEST STUDY_INPUTS FIRST_PROGRESS SECOND_PROGRESS OUT
+  It requires every expected row and checks serving identities before merging.
+  Per-shard latency metrics remain available along with the pooled metrics.
+
+Additional sensitivity probes
+- conditioned_choice_pilot.py repeats the 42-item pilot with a constrained
+  output grammar. It exercises a seven-token decoding path with a required
+  answer prefix on all six configurations. Report its accuracy and parse
+  counts separately. Queueing with the full-run requests makes its latency
+  unsuitable for an efficiency comparison.
+- exploratory_batch/ contains a separate concurrent serving smoke test.
+  Its predictions and latency are independent of the singleton ablations.
+
+Optional extra shard
+If available, an extra replica can take a contiguous suffix of either
+test half. Supply --extra PROGRESS --extra-start ZERO_BASED_INDEX to the
+merge script. The script verifies the exact suffix input hash and ordered
+IDs. The original service may continue processing later items, which will
+be outside its assigned range. Only the predefined shard is scored.
+
+Grouped rows and readout-weighted allocation
+qwen4_decay_replay.py implements an independent DAMP-style row-risk
+comparison at a comparable state payload under synthetic inputs. The
+per-head policy uses 57 FP16 rows and 71 grouped INT8 rows per head.
+Its scaling/order candidate search uses two independent 1,024-token
+streams and a 256-update decay horizon. The evaluation uses the same
+trained blocks and QKV projection settings as the original replay.
+- Run the script with --readout-ablation to check 384- and 768-token
+  independent streams. Compare the per-head budget, layer-wide decay
+  scores and layer-wide decay/readout scores at equal payload.
+- Run with --readout-plan /path/to/study/readout-rows.json to export the
+  frozen policy. It requires the pinned W8A8 checkpoint.
+- Launch the server with mode readout for grouped packed state on the
+  singleton decode path. The fused Triton check is an operator-level
+  experiment independent of the server and its reserved state arena.
+
+Full readout layout
+Run 16 singleton replicas, each on a separate BW1101, with the frozen
+study/readout-rows.json policy and mode readout. The canonical test file
+is divided into 16 contiguous shards of 752 rows in ascending file order.
+Use the same measure_phase.sh per shard. Place each replica's progress
+and codec-events.jsonl in shard directories 00 through 15. Name the
+progress file readout-full.progress.jsonl in each directory, then run:
+  merge_readout_shards.py FULL_TEST SHARD_DIR READOUT_FULL
+  verify_readout_comparison.py READOUT_FULL PRIMARY_STUDY SUMMARY
+These commands check the question IDs, recompute correctness against the
+frozen labels, verify run flags and require 30 codec records per replica.
+The reported paired intervals are descriptive. Strict answer parsing also
+measures format adherence. The available constrained-format sensitivity
+check covers 42 questions; it uses the pilot prompts, not a second test set.

@@ -1,0 +1,86 @@
+{
+  "scope": "pilot",
+  "n": 42,
+  "heldout_sha256": "01e69b5a92b113ef8e0e2d813fd4373aab796bd0b6efa333efad0442c7359aa3",
+  "image_digest": "sha256:e4028da0b18fdd16f07724eb8146699029f47ef5799433d178fada08e3151ad0",
+  "configurations": {
+    "bf16-triton": {
+      "weights": "BF16",
+      "state": "FP32",
+      "n": 42,
+      "correct": 16,
+      "parsed": 21,
+      "mean_request_latency_ms": 2112.2339822246604,
+      "p95_request_latency_ms": 3694.2265139659867,
+      "median_first_visible_text_ms": 823.6629765015095,
+      "output_tokens_per_request_second": 4.497607783960729,
+      "active_state_payload_bytes": 62914560
+    },
+    "w8-triton": {
+      "weights": "W8A8",
+      "state": "FP32",
+      "n": 42,
+      "correct": 14,
+      "parsed": 20,
+      "mean_request_latency_ms": 2005.261789913112,
+      "p95_request_latency_ms": 3476.5558029757813,
+      "median_first_visible_text_ms": 828.0128909973428,
+      "output_tokens_per_request_second": 4.796903659877952,
+      "active_state_payload_bytes": 62914560
+    },
+    "bf16-int8-state-triton": {
+      "weights": "BF16",
+      "state": "INT8",
+      "n": 42,
+      "correct": 17,
+      "parsed": 22,
+      "mean_request_latency_ms": 2180.355366762905,
+      "p95_request_latency_ms": 3706.3490559812635,
+      "median_first_visible_text_ms": 843.6003724345937,
+      "output_tokens_per_request_second": 4.302487807242149,
+      "active_state_payload_bytes": 16220160
+    },
+    "w8-int8-state-triton": {
+      "weights": "W8A8",
+      "state": "INT8",
+      "n": 42,
+      "correct": 14,
+      "parsed": 20,
+      "mean_request_latency_ms": 2076.028680869578,
+      "p95_request_latency_ms": 3549.952244036831,
+      "median_first_visible_text_ms": 834.678991464898,
+      "output_tokens_per_request_second": 4.633388597993033,
+      "active_state_payload_bytes": 16220160
+    },
+    "w8-fixed-triton": {
+      "weights": "W8A8",
+      "state": "Fixed FP16/INT8",
+      "n": 42,
+      "correct": 15,
+      "parsed": 20,
+      "mean_request_latency_ms": 2163.454526040282,
+      "p95_request_latency_ms": 3742.935437010601,
+      "median_first_visible_text_ms": 845.0135349994525,
+      "output_tokens_per_request_second": 4.446151977436349,
+      "active_state_payload_bytes": 23838720
+    },
+    "w8-adaptive-triton": {
+      "weights": "W8A8",
+      "state": "Adaptive FP16/INT8",
+      "n": 42,
+      "correct": 15,
+      "parsed": 20,
+      "mean_request_latency_ms": 2149.998806660906,
+      "p95_request_latency_ms": 4236.238843062893,
+      "median_first_visible_text_ms": 849.9351930222474,
+      "output_tokens_per_request_second": 4.473978120009588,
+      "active_state_payload_bytes": 23838720
+    }
+  },
+  "adaptive_minus_fixed_paired_accuracy_fraction": 0.0,
+  "paired_normal_95_interval": [
+    -0.06679662130591771,
+    0.06679662130591771
+  ],
+  "notes": "Unparsed answers are incorrect; serving arenas retained. Latency under concurrent other-card runs is descriptive."
+}

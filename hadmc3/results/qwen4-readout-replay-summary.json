@@ -1,0 +1,46 @@
+{
+  "384": {
+    "decay_grouped": {
+      "mean_nmse": 0.0023001174326054753,
+      "worst_nmse": 0.01226125843822956,
+      "state_payload_bytes": 23823360
+    },
+    "layer_decay": {
+      "mean_nmse": 0.001964044679577152,
+      "worst_nmse": 0.012102289125323296,
+      "state_payload_bytes": 23823360
+    },
+    "layer_readout": {
+      "mean_nmse": 0.0019368799636140465,
+      "worst_nmse": 0.01209890004247427,
+      "state_payload_bytes": 23823360
+    },
+    "adaptive_head": {
+      "mean_nmse": 0.002333348779939115,
+      "worst_nmse": 0.015539447776973248,
+      "state_payload_bytes": 23838720
+    }
+  },
+  "768": {
+    "decay_grouped": {
+      "mean_nmse": 0.0024054231704212724,
+      "worst_nmse": 0.011516020633280277,
+      "state_payload_bytes": 23823360
+    },
+    "layer_decay": {
+      "mean_nmse": 0.0019344909659897288,
+      "worst_nmse": 0.011057477444410324,
+      "state_payload_bytes": 23823360
+    },
+    "layer_readout": {
+      "mean_nmse": 0.0019047087950942417,
+      "worst_nmse": 0.011064516380429268,
+      "state_payload_bytes": 23823360
+    },
+    "adaptive_head": {
+      "mean_nmse": 0.0024003984600615997,
+      "worst_nmse": 0.025070730596780777,
+      "state_payload_bytes": 23838720
+    }
+  }
+}

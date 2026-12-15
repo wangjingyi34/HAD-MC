@@ -1,0 +1,86 @@
+{
+  "scope": "trained GDN block replay, synthetic hidden states; no language accuracy or serving claim",
+  "device": "BW1101",
+  "layer_count": 30,
+  "input_sha256": [
+    "4a02d352be3e6ae87d40090ef27431e06cc79a6638c22133eaa7ec3a91103d97",
+    "9815f428150dad2a1e6fff13a92c02552743f2edc1547ce0d0e235c79bd2dd48",
+    "b5dcd53b15d0a258d26697555e13405275bca28cf1cc04bfccfa5c7c507bb4e1"
+  ],
+  "aggregate": {
+    "96": {
+      "variants": {
+        "original": {
+          "mean_nmse": 0.0,
+          "worst_nmse": 0.0,
+          "state_payload_bytes": 62914560
+        },
+        "weights_only": {
+          "mean_nmse": 0.001993272992937515,
+          "worst_nmse": 0.01104538980871439,
+          "state_payload_bytes": 62914560
+        },
+        "state_only": {
+          "mean_nmse": 0.0014681384336048117,
+          "worst_nmse": 0.017792819067835808,
+          "state_payload_bytes": 16220160
+        },
+        "both_int8": {
+          "mean_nmse": 0.0033596940571442246,
+          "worst_nmse": 0.019963379949331284,
+          "state_payload_bytes": 16220160
+        },
+        "fixed_mixed": {
+          "mean_nmse": 0.0026380936188312868,
+          "worst_nmse": 0.019963374361395836,
+          "state_payload_bytes": 23838720
+        },
+        "adaptive_mixed": {
+          "mean_nmse": 0.0022654200710045796,
+          "worst_nmse": 0.011047137901186943,
+          "state_payload_bytes": 23838720
+        }
+      },
+      "adaptive_vs_fixed_mean_nmse_reduction_fraction": 0.1412662329973744,
+      "adaptive_vs_fixed_worst_nmse_reduction_fraction": 0.44662972796075295,
+      "adaptive_vs_original_state_payload_reduction_fraction": 0.62109375
+    },
+    "192": {
+      "variants": {
+        "original": {
+          "mean_nmse": 0.0,
+          "worst_nmse": 0.0,
+          "state_payload_bytes": 62914560
+        },
+        "weights_only": {
+          "mean_nmse": 0.0019184354149426022,
+          "worst_nmse": 0.010378933511674404,
+          "state_payload_bytes": 62914560
+        },
+        "state_only": {
+          "mean_nmse": 0.0020917952914411824,
+          "worst_nmse": 0.02646312117576599,
+          "state_payload_bytes": 16220160
+        },
+        "both_int8": {
+          "mean_nmse": 0.003940150258131325,
+          "worst_nmse": 0.03096824139356613,
+          "state_payload_bytes": 16220160
+        },
+        "fixed_mixed": {
+          "mean_nmse": 0.0028716107558769484,
+          "worst_nmse": 0.03096824511885643,
+          "state_payload_bytes": 23838720
+        },
+        "adaptive_mixed": {
+          "mean_nmse": 0.002276545363323142,
+          "worst_nmse": 0.01220622006803751,
+          "state_payload_bytes": 23838720
+        }
+      },
+      "adaptive_vs_fixed_mean_nmse_reduction_fraction": 0.20722355609511633,
+      "adaptive_vs_fixed_worst_nmse_reduction_fraction": 0.6058472147456235,
+      "adaptive_vs_original_state_payload_reduction_fraction": 0.62109375
+    }
+  }
+}

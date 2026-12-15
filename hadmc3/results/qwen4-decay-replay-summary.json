@@ -1,0 +1,30 @@
+{
+  "scope": "DAMP-style decay risk at matched payload, synthetic trained block replay",
+  "layer_count": 30,
+  "sequence_lengths": {
+    "96": {
+      "decay_grouped": {
+        "mean_nmse": 0.002173199795652181,
+        "worst_nmse": 0.01104910857975483,
+        "state_payload_bytes": 23823360
+      },
+      "adaptive_head": {
+        "mean_nmse": 0.0022654200710045796,
+        "worst_nmse": 0.011047137901186943,
+        "state_payload_bytes": 23838720
+      }
+    },
+    "192": {
+      "decay_grouped": {
+        "mean_nmse": 0.002200863991553585,
+        "worst_nmse": 0.010389241389930248,
+        "state_payload_bytes": 23823360
+      },
+      "adaptive_head": {
+        "mean_nmse": 0.002276545363323142,
+        "worst_nmse": 0.01220622006803751,
+        "state_payload_bytes": 23838720
+      }
+    }
+  }
+}

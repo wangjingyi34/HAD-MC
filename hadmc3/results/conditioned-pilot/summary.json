@@ -1,0 +1,32 @@
+{
+  "bf16-triton": {
+    "n": 42,
+    "correct": 27,
+    "parsed": 42
+  },
+  "w8-triton": {
+    "n": 42,
+    "correct": 27,
+    "parsed": 42
+  },
+  "bf16-int8-state-triton": {
+    "n": 42,
+    "correct": 27,
+    "parsed": 42
+  },
+  "w8-int8-state-triton": {
+    "n": 42,
+    "correct": 27,
+    "parsed": 42
+  },
+  "w8-fixed-triton": {
+    "n": 42,
+    "correct": 27,
+    "parsed": 42
+  },
+  "w8-adaptive-triton": {
+    "n": 42,
+    "correct": 27,
+    "parsed": 42
+  }
+}

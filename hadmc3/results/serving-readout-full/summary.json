@@ -1,0 +1,55 @@
+{
+  "count": 12032,
+  "correct": 3466,
+  "parsed": 4903,
+  "mean_request_latency_ms": 981.5669780213613,
+  "p95_request_latency_ms_nearest_rank": 2012.3929349938408,
+  "active_state_payload_bytes": 23823360,
+  "comparisons": {
+    "bf16-triton": {
+      "accuracy_delta": 0.015126329787234043,
+      "paired_normal_95_interval": [
+        0.009186976731011383,
+        0.021065682843456703
+      ],
+      "readout_only_correct": 757,
+      "comparator_only_correct": 575
+    },
+    "w8-triton": {
+      "accuracy_delta": -0.0003324468085106383,
+      "paired_normal_95_interval": [
+        -0.004709728494789472,
+        0.004044834877768196
+      ],
+      "readout_only_correct": 359,
+      "comparator_only_correct": 363
+    },
+    "w8-int8-state-triton": {
+      "accuracy_delta": -0.0014128989361702129,
+      "paired_normal_95_interval": [
+        -0.00576274357703991,
+        0.0029369457046994844
+      ],
+      "readout_only_correct": 348,
+      "comparator_only_correct": 365
+    },
+    "w8-fixed-triton": {
+      "accuracy_delta": 0.0015791223404255318,
+      "paired_normal_95_interval": [
+        -0.002861276027396272,
+        0.006019520708247336
+      ],
+      "readout_only_correct": 381,
+      "comparator_only_correct": 362
+    },
+    "w8-adaptive-triton": {
+      "accuracy_delta": -0.002327127659574468,
+      "paired_normal_95_interval": [
+        -0.0070820068383715675,
+        0.0024277515192226316
+      ],
+      "readout_only_correct": 412,
+      "comparator_only_correct": 440
+    }
+  }
+}

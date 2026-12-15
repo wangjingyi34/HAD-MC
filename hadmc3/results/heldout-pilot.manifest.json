@@ -1,0 +1,9 @@
+{
+  "dataset": "TIGER-Lab/MMLU-Pro",
+  "revision": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+  "split": "test",
+  "selection_seed": "hadmc3-20261215-pilot-v1",
+  "per_subject": 3,
+  "count": 42,
+  "sha256": "01e69b5a92b113ef8e0e2d813fd4373aab796bd0b6efa333efad0442c7359aa3"
+}
