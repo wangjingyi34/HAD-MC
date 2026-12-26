@@ -1,418 +1,71 @@
-# HAD-MC Algorithms Documentation
+# Algorithms 1–6 of the final manuscript and their code
 
-This document provides detailed descriptions of the five core algorithms in HAD-MC.
+This file is the **single authoritative code map** for the algorithms in
+**HAD-MC: Joint Hardware-Aware Model Compression with Recurrent-State Allocation**.
+The numbering below is exactly the numbering of the final manuscript. Earlier notes
+that used a different order (for example `SSRA = Algorithm 5`, or
+`Algorithm 4 = Operator Fusion`, `Algorithm 5 = Hash-based Incremental Update`) are
+**obsolete** and must not be used.
 
-## Table of Contents
+## 1. Numbering table
 
-1. [Algorithm 1: Layer-wise Precision Allocation](#algorithm-1-layer-wise-precision-allocation)
-2. [Algorithm 2: Gradient Sensitivity-Guided Pruning](#algorithm-2-gradient-sensitivity-guided-pruning)
-3. [Algorithm 3: Feature-Aligned Knowledge Distillation](#algorithm-3-feature-aligned-knowledge-distillation)
-4. [Algorithm 4: Operator Fusion](#algorithm-4-operator-fusion)
-5. [Algorithm 5: Hash-based Incremental Update](#algorithm-5-hash-based-incremental-update)
+| # | Manuscript name | Section | Main code (in this repository) | Function / symbol pointers |
+| --- | --- | --- | --- | --- |
+| **1** | Layer-wise precision allocation (LPQ) | Sec. 3 | `acl18_service/calibrate.py`, `acl18_service/joint_grid.py`, `acl18_service/full_bridge.py`, `acl18_service/score_full.py`, `acl17_experiments/joint_grid.py` | profile bit 0 (`lpq`); protected-layer set `bf16_layers_when_lpq_active` in `acl18_service/data/recipe.json`; dense/projected recurrence in `joint_grid.py` (`dense_recurrence`, `projected`) |
+| **2** | Dependency-aware gradient-guided pruning (GSP) | Sec. 3 | `acl18_service/calibrate.py`, `acl18_service/joint_grid.py`, `acl18_service/full_bridge.py`, `acl18_service/score_full.py` | profile bit 1 (`gsp`); kept value channels (`--retain`, width 96), `slice_projection`, `trim`, `projected(..., kept_width)` |
+| **3** | Feature-aligned knowledge distillation (KD) | Sec. 3 | `acl18_service/fit_readout_kd.py`, `acl17_experiments/fit_readout_kd.py`, `ssra_joint_study/fit_readout_kd.py`, `ssra_joint_study/vllm_readout_kd_bridge.py`, `acl18_service/full_bridge.py` | `pick_value_channels`, `gain`, `project_values`, `scatter_values`, `layout`; fitted gains loaded as `gain_bytes` / `_acl18_gain` in the serving bridge |
+| **4** | State-sensitivity row allocation (SSRA) | Sec. 3.7 | `acl18_service/export_decay_plan.py`, `acl18_service/readout_state.py`, `hadmc3/build_state_plan.py`, `hadmc3/readout_state.py`, `hadmc3/loop_compression.py`, `acl18_service/packed_core.py` | `calibrate_fit`, `replay_rows`, `update`, `PackedRows`, `ReadoutLayout`, `packed_core.update`; high/low row maps consumed by `_step` |
+| **5** | Device-conditioned PPO search over Algorithms 1–4 | Sec. 3 (PPO proposer), Sec. 4.4 / Appendix R | `acl17_experiments/search_joint.py`, `acl18_service/block_search.py`, `acl22_controller/recipe_audit.py`, `acl27_ppo/ppo_operating_points.py` | `Policy`, `rollout`, `train`, `neighbors`, `reward`, `feature`, `state`, `evaluate`; seeds `(124, 376, 552, 860, 914)`; reward terms recomputed in `recipe_audit.py` (`OPERATORS = ("LPQ", "GSP", "SSRA", "KD")`, weights `0.5/0.3/0.2`) |
+| **6** | Device-specific operator fusion (original deployment algorithm) | Appendix J (`On-device inference engine`, `app:engine`) | `acl18_service/packed_core.py`, `hadmc3/readout_triton.py`, `acl18_service/full_bridge.py`, `acl18_service/check_packed_core.py` | fused Triton kernels `packed_core._step` (state persists in packed grouped INT8/FP16 rows, row maps applied in-kernel) and `hadmc3/readout_triton.update_kernel` / `update`; direct packed serving path guarded by `ACL18_DIRECT_PACKED=1` in `full_bridge.py`; correctness oracle in `check_packed_core.py` |
 
----
+Notes:
 
-## Algorithm 1: Layer-wise Precision Allocation
+- A recipe/profile name is a 4-bit string over `(LPQ, GSP, SSRA, KD)` — e.g. `0011`
+  enables SSRA + KD, `1111` enables all four. `acl18_service/score_full.py` asserts the
+  bit semantics against the recorded per-run metadata.
+- **Algorithm 4 is SSRA.** The matrix-state (vision) stage of the manuscript uses the
+  operator list `(LPQ, GSP, KD)` plus SSRA for recurrent state; it does not renumber
+  the algorithms.
+- **Algorithm 6** is the on-device inference engine of Appendix J (`app:engine`),
+  i.e. the fused packed-state recurrent step; Appendix G is only the pseudocode
+  reproduction-notes box and contains no algorithm float.
 
-### Overview
+## 2. SSRA scoring rule (final form, with `h(u)`)
 
-Layer-wise precision allocation assigns different quantization bit-widths (FP32, INT8, INT4) to different layers based on their gradient sensitivity. Sensitive layers retain higher precision while less critical layers use lower precision.
+For layer `l` and state row `u = (head, key)`:
 
-### Mathematical Formulation
+```text
+Delta e[t,u] = ||S^q[t,u] - S[t,u]||^2 - ||S^f[t,u] - S[t,u]||^2
 
-**Gradient Sensitivity:**
-
-For each layer $l$ with parameters $\theta_l$:
-
-$$S_l = \frac{1}{N} \sum_{i=1}^{N} \left| \frac{\partial L_i}{\partial \theta_l} \right|$$
-
-where:
-- $N$ is the number of calibration samples
-- $L_i$ is the loss for sample $i$
-- $S_l$ is the average gradient magnitude
-
-**Precision Assignment:**
-
-$$
-b_l = \begin{cases}
-32 & \text{if } S_l > \tau_h \\
-8 & \text{if } \tau_l \leq S_l \leq \tau_h \\
-4 & \text{if } S_l < \tau_l
-\end{cases}
-$$
-
-where:
-- $b_l$ is the bit-width for layer $l$
-- $\tau_h$ is the high sensitivity threshold (default: 1e-3)
-- $\tau_l$ is the low sensitivity threshold (default: 1e-5)
-
-**Constraint:**
-
-The average bit-width must satisfy:
-
-$$\frac{1}{L} \sum_{l=1}^{L} b_l \leq B_{target}$$
-
-where $B_{target}$ is the target average bit-width (default: 6).
-
-### Implementation
-
-```python
-from hadmc.quantization import LayerwisePrecisionAllocator
-
-# Initialize
-allocator = LayerwisePrecisionAllocator(
-    model=model,
-    calibration_loader=calib_loader,
-    tau_h=1e-3,
-    tau_l=1e-5,
-    device='cuda'
-)
-
-# Run allocation
-quantized_model = allocator.run(target_bits=6)
+s[l,u] = E_t [ Delta e[t,u] * sum_{j=0}^{J} q[t+j,u]^2 * prod_{r=1}^{j} lambda[t+r, h(u)]^2 ]
 ```
 
-### Parameters
-
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `model` | nn.Module | Required | PyTorch model to quantize |
-| `calibration_loader` | DataLoader | Required | Calibration dataset |
-| `tau_h` | float | 1e-3 | High sensitivity threshold |
-| `tau_l` | float | 1e-5 | Low sensitivity threshold |
-| `target_bits` | int | 6 | Target average bit-width |
-| `device` | str | 'cpu' | Device for computation |
-
-### Expected Results
-
-- **Model size reduction**: 60-75%
-- **Latency reduction**: 40-60%
-- **Accuracy drop**: <1%
-
----
-
-## Algorithm 2: Gradient Sensitivity-Guided Pruning
-
-### Overview
-
-Gradient sensitivity-guided pruning removes less important channels from convolutional layers based on their gradient magnitudes during training.
-
-### Mathematical Formulation
-
-**Channel Importance:**
-
-For each convolutional layer $l$ with $C_l$ output channels:
-
-$$I_l^c = \frac{1}{N} \sum_{i=1}^{N} \left| \frac{\partial L_i}{\partial W_l^c} \right|$$
-
-where:
-- $I_l^c$ is the importance of channel $c$ in layer $l$
-- $W_l^c$ is the weight tensor for channel $c$
-
-**Pruning Decision:**
-
-Channels are ranked by importance and pruned to meet FLOPs target:
-
-$$\text{Prune}(l, c) = \begin{cases}
-1 & \text{if } I_l^c < \text{threshold}_l \\
-0 & \text{otherwise}
-\end{cases}$$
-
-**FLOPs Constraint:**
-
-$$\frac{\text{FLOPs}_{\text{pruned}}}{\text{FLOPs}_{\text{original}}} \leq R_{target}$$
-
-where $R_{target}$ is the target FLOPs ratio (e.g., 0.5 for 50% reduction).
-
-### Implementation
-
-```python
-from hadmc.pruning import GradientSensitivityPruner
-
-# Initialize
-pruner = GradientSensitivityPruner(
-    model=model,
-    train_loader=train_loader,
-    flops_target=0.5,
-    device='cuda'
-)
-
-# Run pruning
-pruned_model = pruner.run()
-```
-
-### Parameters
-
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `model` | nn.Module | Required | PyTorch model to prune |
-| `train_loader` | DataLoader | Required | Training dataset |
-| `flops_target` | float | 0.5 | Target FLOPs ratio (0-1) |
-| `min_channels` | int | 8 | Minimum channels per layer |
-| `device` | str | 'cpu' | Device for computation |
-
-### Expected Results
-
-- **FLOPs reduction**: 40-60%
-- **Model size reduction**: 30-50%
-- **Accuracy drop**: 1-3% (before fine-tuning)
-
----
-
-## Algorithm 3: Feature-Aligned Knowledge Distillation
-
-### Overview
-
-Feature-aligned knowledge distillation transfers knowledge from a large teacher model to a compact student model by matching both output logits and intermediate features.
-
-### Mathematical Formulation
-
-**Total Loss:**
-
-$$L_{total} = \alpha L_{task} + \beta L_{soft} + \gamma L_{feature}$$
-
-**Task Loss (Hard Labels):**
-
-$$L_{task} = \text{CrossEntropy}(y_{student}, y_{true})$$
-
-**Soft Loss (Knowledge Distillation):**
-
-$$L_{soft} = \tau^2 \cdot \text{KL}\left(\frac{y_{student}}{\tau}, \frac{y_{teacher}}{\tau}\right)$$
-
-where $\tau$ is the temperature (default: 4.0).
-
-**Feature Loss (Feature Matching):**
-
-$$L_{feature} = \sum_{k=1}^{K} \left\| A_k(F_k^{student}) - F_k^{teacher} \right\|_2^2$$
-
-where:
-- $F_k$ is the feature map from layer $k$
-- $A_k$ is an adaptation layer (1×1 conv) to match dimensions
-- $K$ is the number of feature matching layers
-
-### Implementation
-
-```python
-from hadmc.distillation import FeatureAlignedDistiller
-
-# Initialize
-distiller = FeatureAlignedDistiller(
-    teacher_model=teacher,
-    student_model=student,
-    device='cuda'
-)
-
-# Run distillation
-distilled_model = distiller.run(
-    train_loader=train_loader,
-    epochs=5,
-    lr=0.001
-)
-```
-
-### Parameters
-
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `teacher_model` | nn.Module | Required | Pre-trained teacher model |
-| `student_model` | nn.Module | Required | Student model to train |
-| `temperature` | float | 4.0 | Distillation temperature |
-| `alpha` | float | 0.3 | Task loss weight |
-| `beta` | float | 0.3 | Soft loss weight |
-| `gamma` | float | 0.4 | Feature loss weight |
-| `device` | str | 'cpu' | Device for computation |
-
-### Expected Results
-
-- **Accuracy recovery**: +2-5% compared to direct training
-- **Convergence speed**: 2-3× faster
-- **Final accuracy**: Within 2% of teacher
-
----
-
-## Algorithm 4: Operator Fusion
-
-### Overview
-
-Operator fusion combines consecutive operations (Conv+BN+ReLU) into single fused operators to reduce memory access and improve NPU utilization.
-
-### Mathematical Formulation
-
-**Conv-BN Fusion:**
-
-Original operations:
-$$y = \text{ReLU}(\text{BN}(\text{Conv}(x)))$$
-
-Fused operation:
-$$y = \text{ReLU}(W_{fused} \cdot x + b_{fused})$$
-
-where:
-$$W_{fused} = \frac{\gamma}{\sqrt{\sigma^2 + \epsilon}} \cdot W_{conv}$$
-$$b_{fused} = \frac{\gamma}{\sqrt{\sigma^2 + \epsilon}} \cdot (b_{conv} - \mu) + \beta$$
-
-Parameters:
-- $\gamma, \beta$: BN scale and shift
-- $\mu, \sigma^2$: BN running mean and variance
-- $\epsilon$: BN epsilon
-- $W_{conv}, b_{conv}$: Conv weights and bias
-
-### Implementation
-
-```python
-from hadmc.fusion import OperatorFuser
-
-# Initialize
-fuser = OperatorFuser(model=model)
-
-# Run fusion
-fused_model = fuser.run()
-```
-
-### Supported Patterns
-
-1. **Conv2d + BatchNorm2d + ReLU**
-2. **Conv2d + BatchNorm2d**
-3. **Conv2d + ReLU**
-4. **Linear + ReLU**
-
-### Expected Results
-
-- **Latency reduction**: 15-25%
-- **Memory access reduction**: 30-40%
-- **No accuracy loss**: Mathematically equivalent
-
----
-
-## Algorithm 5: Hash-based Incremental Update
-
-### Overview
-
-Hash-based incremental update minimizes bandwidth for model updates by only transmitting changed blocks, identified using SHA256 hashing.
-
-### Mathematical Formulation
-
-**Block Division:**
-
-Model parameters $\theta$ are divided into $B$ blocks:
-$$\theta = \{\theta_1, \theta_2, ..., \theta_B\}$$
-
-where each block size is $s$ bytes (default: 4096).
-
-**Hash Computation:**
-
-For each block $\theta_b$:
-$$h_b = \text{SHA256}(\theta_b)$$
-
-**Change Detection:**
-
-$$\Delta_b = \begin{cases}
-1 & \text{if } h_b^{new} \neq h_b^{old} \\
-0 & \text{otherwise}
-\end{cases}$$
-
-**Bandwidth Reduction:**
-
-$$R_{bandwidth} = 1 - \frac{\sum_{b=1}^{B} \Delta_b \cdot s}{|\theta|}$$
-
-where $|\theta|$ is the total model size.
-
-### Implementation
-
-```python
-from hadmc.incremental_update import IncrementalUpdater
-
-# Initialize
-updater = IncrementalUpdater(block_size=4096)
-
-# Compute delta
-changed_blocks = updater.compute_delta(old_model, new_model)
-
-# Get bandwidth reduction
-bandwidth_saved = updater.get_bandwidth_reduction()
-```
-
-### Parameters
-
-| Parameter | Type | Default | Description |
-|-----------|------|---------|-------------|
-| `block_size` | int | 4096 | Block size in bytes |
-| `hash_algorithm` | str | 'sha256' | Hash algorithm ('sha256' or 'md5') |
-
-### Expected Results
-
-- **Bandwidth reduction**: 60-80% for incremental updates
-- **Update time reduction**: 70-85%
-- **Hash overhead**: <0.1% of model size
-
----
-
-## Algorithm Integration
-
-### Sequential Pipeline
-
-The five algorithms are typically applied in sequence:
-
-```python
-# 1. Quantization
-from hadmc.quantization import LayerwisePrecisionAllocator
-allocator = LayerwisePrecisionAllocator(model, calib_loader)
-model = allocator.run(target_bits=6)
-
-# 2. Pruning
-from hadmc.pruning import GradientSensitivityPruner
-pruner = GradientSensitivityPruner(model, train_loader, flops_target=0.5)
-model = pruner.run()
-
-# 3. Knowledge Distillation
-from hadmc.distillation import FeatureAlignedDistiller
-distiller = FeatureAlignedDistiller(teacher, model)
-model = distiller.run(train_loader, epochs=5)
-
-# 4. Operator Fusion
-from hadmc.fusion import OperatorFuser
-fuser = OperatorFuser(model)
-model = fuser.run()
-
-# 5. Incremental Update (for deployment)
-from hadmc.incremental_update import IncrementalUpdater
-updater = IncrementalUpdater()
-delta = updater.compute_delta(old_model, model)
-```
-
-### Combined Results
-
-When all algorithms are applied together:
-
-- **Model size**: 70-80% reduction
-- **Latency**: 65-75% reduction
-- **Accuracy**: <3% drop
-- **Update bandwidth**: 70-85% reduction
-
----
-
-## References
-
-1. **Quantization**: Jacob et al., "Quantization and Training of Neural Networks for Efficient Integer-Arithmetic-Only Inference", CVPR 2018
-2. **Pruning**: He et al., "Filter Pruning via Geometric Median for Deep Convolutional Neural Networks Acceleration", CVPR 2019
-3. **Distillation**: Hinton et al., "Distilling the Knowledge in a Neural Network", NeurIPS 2014
-4. **Fusion**: Rotem et al., "Glow: Graph Lowering Compiler Techniques for Neural Networks", arXiv 2018
-5. **Incremental Update**: Merkle, "A Digital Signature Based on a Conventional Encryption Function", CRYPTO 1987
-
----
-
-## FAQ
-
-**Q: Can I apply only some of the algorithms?**  
-A: Yes, each algorithm is independent and can be used separately.
-
-**Q: What order should I apply the algorithms?**  
-A: The recommended order is: Quantization → Pruning → Distillation → Fusion → Incremental Update
-
-**Q: Do I need to fine-tune after each algorithm?**  
-A: Fine-tuning is recommended after pruning and distillation for best results.
-
-**Q: Can I use custom thresholds?**  
-A: Yes, all thresholds and hyperparameters can be customized via constructor arguments.
-
-**Q: How do I choose the right hyperparameters?**  
-A: Start with defaults, then tune based on your accuracy/efficiency trade-off requirements.
+- `S` is the full-precision state, `S^q` / `S^f` are its INT8-quantized and FP16
+  representations; `q` is the readout factor and `lambda` the decay factor;
+  `h(u)` is the **head of row `u`** (so the decay product is indexed by that head);
+  `J = 256`; `B_l` highest-scoring rows of layer `l` are kept in FP16 and the rest are
+  stored in INT8.
+- The older formula written without `h(u)` (`lambda[t+r]` only) is obsolete and does
+  not reproduce the paper.
+- Code path: `acl18_service/export_decay_plan.py` (`calibrate_fit`, `replay_rows`)
+  builds and replays the frozen per-layer row allocation;
+  `acl18_service/readout_state.py` / `hadmc3/readout_state.py` (`ReadoutLayout`,
+  `PackedRows`) store it as high/low maps; `acl18_service/packed_core.py` consumes the
+  maps inside the fused kernel.
+
+## 3. Where the recorded numbers come from
+
+| Evidence | Script | Reference output |
+| --- | --- | --- |
+| LPQ/GSP/SSRA/KD factorial grid and PPO vs baselines | `acl17_experiments/score_new.py`, `acl22_controller/recipe_audit.py` | `acl17_experiments/data/summary.json`, `acl22_controller/recipe-audit.json` |
+| Full-model serving (Tables 1–3, Appendix T) | `acl18_service/score_full.py`, `acl19_review/paired_review.py` | `acl18_service/data/`, `acl19_review/paired-review.json` |
+| Reward/audit terms (Tables 4, 5, 8) | `acl22_controller/recipe_audit.py`, `acl23_experiment/experiment_audit.py`, `acl24_final/final_audit.py` | `recipe-audit.json`, `experiment-audit.json`, `final-audit.json` |
+| PPO operating points (Table A28) | `acl27_ppo/ppo_operating_points.py` | `acl27_ppo/ppo-operating-points.json` |
+| SSRA study and KD ablation (Tables A22, A23) | `ssra_joint_study/score_study.py`, `ssra_joint_study/score_kd_ablation.py` | `ssra_joint_study/analysis.json`, `kd-analysis.json` |
+| Joint weight/state precision contrast (Appendix M) | `framework_analysis/score_joint_precision.py` | `framework_analysis/joint-precision.json` |
+| Video-conditioned ablation (Tables A25, A26) | `modality_evidence/score_video.py`, `modality_evidence/score_kd_serving.py` | `modality_evidence/video-analysis.json`, `kd-serving-analysis.json` |
+| Recurrent-state diagnostics (Tables A19–A21) | `hadmc3/analyze_acl_diagnostics.py`, `hadmc3/verify_acl_claims.py` | `hadmc3/results/acl2027-diagnostics.json` |
+
+All of the above are recomputed end-to-end by `python3 reproduce_all_offline.py`
+(Python 3.12+, CPU only, no third-party packages). See `README_REVIEW.md` for the
+comparison rule and per-table locations.

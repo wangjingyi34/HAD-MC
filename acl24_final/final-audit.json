@@ -1,0 +1,69 @@
+{
+  "block_policy_paths": {
+    "rollouts": 30,
+    "distinct_paths": 5,
+    "rollouts_by_edit_type": {
+      "LPQ": 30,
+      "GSP": 30,
+      "SSRA": 18,
+      "KD": 12
+    },
+    "rollouts_with_all_four": 0
+  },
+  "block_path_consistent_within_seed": true,
+  "serving_policy_paths": {
+    "rollouts": 5,
+    "distinct_paths": 5,
+    "rollouts_by_edit_type": {
+      "LPQ": 5,
+      "GSP": 5,
+      "SSRA": 3,
+      "KD": 2
+    },
+    "rollouts_with_all_four": 0
+  },
+  "four_query_difference_leave_one_out_range": {
+    "seed": [
+      0.02501071191728582,
+      0.04107658797489016
+    ],
+    "block": [
+      0.032469716554121474,
+      0.03488897146474754
+    ]
+  },
+  "full_width_kd_off_vs_on": {
+    "n": 280,
+    "left_correct": 179,
+    "right_correct": 185,
+    "plus": 7,
+    "minus": 1,
+    "exact_mcnemar_p": 0.0703125
+  },
+  "width_96_vs_112_joint_grouping": {
+    "n": 168,
+    "left_correct": 78,
+    "right_correct": 98,
+    "plus": 31,
+    "minus": 11,
+    "exact_mcnemar_p": 0.002887247974285856
+  },
+  "all_enabled_bridge_vs_direct": {
+    "n": 280,
+    "left_correct": 136,
+    "right_correct": 136,
+    "plus": 4,
+    "minus": 4,
+    "exact_mcnemar_p": 1
+  },
+  "packed_unit_error": {
+    "128": {
+      "tokens": 12,
+      "max_relative_l2": 0.0017146399477496743
+    },
+    "96": {
+      "tokens": 12,
+      "max_relative_l2": 0.0017318835016340017
+    }
+  }
+}

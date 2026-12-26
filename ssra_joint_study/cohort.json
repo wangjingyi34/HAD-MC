@@ -1,0 +1,12 @@
+{
+  "seed": 20261216,
+  "source_sha256": "c769bcaef4b555d7617ee6679e5d8208f973be0c7c678ce3e269e6e2fa11ff37",
+  "dev": {
+    "count": 84,
+    "sha256": "037830cb35e278bc50a9a747f491158d9044028e2510d7e3e20567b13f93eab9"
+  },
+  "test": {
+    "count": 140,
+    "sha256": "e659dba893cd1d5f00fabe1cc94ae69352cef96fcda7d1a0d096bb7e01d074a2"
+  }
+}

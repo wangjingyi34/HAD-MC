@@ -1,0 +1,152 @@
+{
+  "selected_endpoint_repeat": {
+    "n": 140,
+    "identical_parser_outcomes": 140,
+    "correct": 37,
+    "mean_ms": 827.3153955698945,
+    "p95_ms": 964.9926989804953
+  },
+  "dev": {
+    "native": {
+      "correct": 21,
+      "parsed": 36,
+      "n": 84,
+      "bytes": 62914560,
+      "mean_ms": 1537.1714840792786,
+      "median_ms": 878.8556505460292,
+      "p95_ms": 3550.975122023374,
+      "reward": 0.5
+    },
+    "decay": {
+      "correct": 28,
+      "parsed": 44,
+      "n": 84,
+      "bytes": 23823360,
+      "mean_ms": 1596.74676228869,
+      "median_ms": 1036.4111040835269,
+      "p95_ms": 3639.6608169889078,
+      "reward": 0.8530680338541666
+    },
+    "readout": {
+      "correct": 27,
+      "parsed": 44,
+      "n": 84,
+      "bytes": 23823360,
+      "mean_ms": 1588.046729990137,
+      "median_ms": 1003.0814229976386,
+      "p95_ms": 3580.426760017872,
+      "reward": 0.8292585100446429
+    }
+  },
+  "test": {
+    "native": {
+      "correct": 39,
+      "parsed": 56,
+      "n": 140,
+      "bytes": 62914560,
+      "mean_ms": 929.9370215066509,
+      "median_ms": 836.2833885475993,
+      "p95_ms": 2215.571347041987,
+      "reward": 0.5571428571428572
+    },
+    "decay": {
+      "correct": 37,
+      "parsed": 57,
+      "n": 140,
+      "bytes": 23823360,
+      "mean_ms": 1037.693978241545,
+      "median_ms": 962.5410735025071,
+      "p95_ms": 2361.7688110098243,
+      "reward": 0.7149727957589286
+    },
+    "readout": {
+      "correct": 34,
+      "parsed": 57,
+      "n": 140,
+      "bytes": 23823360,
+      "mean_ms": 1047.5624442191995,
+      "median_ms": 967.0846904627979,
+      "p95_ms": 2300.9082169737667,
+      "reward": 0.6721156529017858
+    }
+  },
+  "paired_test": {
+    "readout_vs_native": {
+      "favor_left": 4,
+      "favor_right": 9,
+      "mcnemar_p": 0.266845703125
+    },
+    "readout_vs_decay": {
+      "favor_left": 2,
+      "favor_right": 5,
+      "mcnemar_p": 0.453125
+    },
+    "decay_vs_native": {
+      "favor_left": 6,
+      "favor_right": 8,
+      "mcnemar_p": 0.79052734375
+    }
+  },
+  "selector": {
+    "policies": [
+      {
+        "seed": 11,
+        "probabilities": {
+          "native": 0.012086424431147056,
+          "decay": 0.7608236032530407,
+          "readout": 0.22708997231581216
+        },
+        "plan": "decay"
+      },
+      {
+        "seed": 23,
+        "probabilities": {
+          "native": 0.00841659357731988,
+          "decay": 0.8303059678895234,
+          "readout": 0.16127743853315674
+        },
+        "plan": "decay"
+      },
+      {
+        "seed": 47,
+        "probabilities": {
+          "native": 0.007970698205011959,
+          "decay": 0.9384135298994083,
+          "readout": 0.05361577189557983
+        },
+        "plan": "decay"
+      },
+      {
+        "seed": 89,
+        "probabilities": {
+          "native": 0.008250391279750455,
+          "decay": 0.8987809579348351,
+          "readout": 0.09296865078541441
+        },
+        "plan": "decay"
+      },
+      {
+        "seed": 97,
+        "probabilities": {
+          "native": 0.009809780249962156,
+          "decay": 0.8197862408330192,
+          "readout": 0.17040397891701872
+        },
+        "plan": "decay"
+      }
+    ],
+    "selected_plan": "decay",
+    "exhaustive_dev_argmax": "decay",
+    "fit_hashes": {
+      "native": "296ce909de6788e2ecf1c6c7a69687417681a404a7c3546eb9f08c3090b9bcef",
+      "decay": "d22e4e32f84b24bc5ff8522d4974c4cc209d7a2c3c68784776bbb7c3d1577beb",
+      "readout": "bf1c599a66011cbe61f175c1febbe783dcc9b4b8478f95feedef70a7c4bf8b54"
+    },
+    "weights": [
+      0.5,
+      0.3,
+      0.2
+    ],
+    "native_dev_accuracy": 0.25
+  }
+}

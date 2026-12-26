@@ -1,0 +1,12 @@
+{
+  "source": "TIGER-Lab/MMLU-Pro",
+  "revision": "b189ec765aa7ed75c8acfea42df31fdae71f97be",
+  "calibration": {
+    "count": 14,
+    "sha256": "e0d51a82126d8a98b549d328603779b0a39cc6cfcf65b864a0e87fceeb2f24a8"
+  },
+  "full_test": {
+    "count": 12032,
+    "sha256": "c769bcaef4b555d7617ee6679e5d8208f973be0c7c678ce3e269e6e2fa11ff37"
+  }
+}

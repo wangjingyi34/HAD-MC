@@ -1,0 +1,730 @@
+{
+  "manifest_sha256": "2cbb983287d0f21dc0f9546ab5d67307cd0f60ab37d75052ff1a000efe261c65",
+  "video": false,
+  "correct": 11,
+  "parsed": 48,
+  "mean_ms": 748.1750328467266,
+  "median_ms": 570.5200185184367,
+  "requests": [
+    {
+      "id": "appearance-2-2",
+      "category": "appearance",
+      "video_sha256": "cbce4cd291017224d7be0fe0b548c5219f402b70363b4654bcfff2bce6a8ebef",
+      "text": "The correct option is A.",
+      "prediction": "A",
+      "correct": false,
+      "first_text_ms": 2296.9149160198867,
+      "latency_ms": 3359.521911945194,
+      "usage": {
+        "prompt_tokens": 68,
+        "total_tokens": 75,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "count-2-1",
+      "category": "count",
+      "video_sha256": "49644c372ce9e34cd853fb27a6801d96ae849d06c3ad572022d31a78f64f44ae",
+      "text": "The correct option is D.",
+      "prediction": "D",
+      "correct": true,
+      "first_text_ms": 3099.7360930778086,
+      "latency_ms": 4142.29621598497,
+      "usage": {
+        "prompt_tokens": 63,
+        "total_tokens": 70,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "change-2-2",
+      "category": "change",
+      "video_sha256": "8f79fbb0eebd4ab6a5569333a26e61439a5f43dc580df7251dab37bdb85ecb20",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 190.08038903120905,
+      "latency_ms": 1249.2299519944936,
+      "usage": {
+        "prompt_tokens": 70,
+        "total_tokens": 77,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "count-1-0",
+      "category": "count",
+      "video_sha256": "76a74052e9da67b704b505984ad718318a734bd68a0bdf85d5378e51482e1ce0",
+      "text": "The correct option is C.",
+      "prediction": "C",
+      "correct": false,
+      "first_text_ms": 187.53260909579694,
+      "latency_ms": 574.441688018851,
+      "usage": {
+        "prompt_tokens": 63,
+        "total_tokens": 70,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "motion-1-0",
+      "category": "motion",
+      "video_sha256": "abd070c577e7c26bb6d7b229092c628bbef57ef5646582540d6fd9193f5ef25a",
+      "text": "The correct option is D.",
+      "prediction": "D",
+      "correct": false,
+      "first_text_ms": 1658.5475269239396,
+      "latency_ms": 2045.8060479722917,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 71,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "motion-2-2",
+      "category": "motion",
+      "video_sha256": "07a13e4205bf97aba84bd1b4e35bbfab4e397d9bfd26d81024340ec010f3087b",
+      "text": "The correct option is C.",
+      "prediction": "C",
+      "correct": false,
+      "first_text_ms": 188.27340402640402,
+      "latency_ms": 575.1578130293638,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 71,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "count-0-3",
+      "category": "count",
+      "video_sha256": "e5a09c069d64da5bad3b6029fecd7681ca3dab5253724ca7a5ce631103642a9e",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 187.23556504119188,
+      "latency_ms": 573.9721669815481,
+      "usage": {
+        "prompt_tokens": 63,
+        "total_tokens": 70,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "change-2-0",
+      "category": "change",
+      "video_sha256": "f465a77ce4a99c939740151f4c8d5379cf67c14708eabc9cf3be96475d96bdb8",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": true,
+      "first_text_ms": 188.40087309945375,
+      "latency_ms": 575.237833079882,
+      "usage": {
+        "prompt_tokens": 70,
+        "total_tokens": 77,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "count-0-1",
+      "category": "count",
+      "video_sha256": "49644c372ce9e34cd853fb27a6801d96ae849d06c3ad572022d31a78f64f44ae",
+      "text": "The correct option is C.",
+      "prediction": "C",
+      "correct": true,
+      "first_text_ms": 187.23881500773132,
+      "latency_ms": 573.8906980259344,
+      "usage": {
+        "prompt_tokens": 63,
+        "total_tokens": 70,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "change-2-3",
+      "category": "change",
+      "video_sha256": "56bd578bf35bc1267a88d198e81c8c6e5c3a2597697506c8b9a0f293e416fe87",
+      "text": "The correct option is C.",
+      "prediction": "C",
+      "correct": false,
+      "first_text_ms": 187.65109695959836,
+      "latency_ms": 574.4163689669222,
+      "usage": {
+        "prompt_tokens": 70,
+        "total_tokens": 77,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "motion-0-0",
+      "category": "motion",
+      "video_sha256": "f25c5a478571058b4983ba537fdb8f26e7a9e0ec30256b7a9b07fd401b08c39f",
+      "text": "The correct option is D.",
+      "prediction": "D",
+      "correct": false,
+      "first_text_ms": 187.27037392091006,
+      "latency_ms": 573.9406769862399,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 71,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "change-2-1",
+      "category": "change",
+      "video_sha256": "fdf151b5e8d61a3a000e60c1be3afc6ab8f52a43802abccf0f3714f34ce2726f",
+      "text": "The correct option is C.",
+      "prediction": "C",
+      "correct": true,
+      "first_text_ms": 189.17506793513894,
+      "latency_ms": 575.592205976136,
+      "usage": {
+        "prompt_tokens": 70,
+        "total_tokens": 77,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "motion-2-1",
+      "category": "motion",
+      "video_sha256": "f8a253d12f02bd9fb1b04f0312cfc15aed6fe32f3f78896a58a553a68f11774d",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": true,
+      "first_text_ms": 188.1041369633749,
+      "latency_ms": 573.6213428899646,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 71,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "change-1-0",
+      "category": "change",
+      "video_sha256": "f465a77ce4a99c939740151f4c8d5379cf67c14708eabc9cf3be96475d96bdb8",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": true,
+      "first_text_ms": 187.72413500119,
+      "latency_ms": 571.4381058933213,
+      "usage": {
+        "prompt_tokens": 70,
+        "total_tokens": 77,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "appearance-0-1",
+      "category": "appearance",
+      "video_sha256": "edf9419d2b32b60a18f04fc3ca3d4271bc3589d22dd15d68724eb03e98341fb8",
+      "text": "The correct option is D.",
+      "prediction": "D",
+      "correct": false,
+      "first_text_ms": 186.08886701986194,
+      "latency_ms": 569.671230041422,
+      "usage": {
+        "prompt_tokens": 68,
+        "total_tokens": 75,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "count-0-2",
+      "category": "count",
+      "video_sha256": "ed5ebfde3ca313d18c0f285f3b4d037d1bd1550030aaeb4eae9ce51393d9fb9e",
+      "text": "The correct option is A.",
+      "prediction": "A",
+      "correct": false,
+      "first_text_ms": 186.3657720386982,
+      "latency_ms": 569.9745040619746,
+      "usage": {
+        "prompt_tokens": 63,
+        "total_tokens": 70,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "appearance-2-1",
+      "category": "appearance",
+      "video_sha256": "edf9419d2b32b60a18f04fc3ca3d4271bc3589d22dd15d68724eb03e98341fb8",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 186.0233979532495,
+      "latency_ms": 569.8199169710279,
+      "usage": {
+        "prompt_tokens": 68,
+        "total_tokens": 75,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "motion-2-3",
+      "category": "motion",
+      "video_sha256": "1d0d6312cd26836de97c2220e3358afee5bf29a13c1b2ca977b69b7fa27a277a",
+      "text": "The correct option is C.",
+      "prediction": "C",
+      "correct": false,
+      "first_text_ms": 187.02825903892517,
+      "latency_ms": 570.3580270055681,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 71,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "change-1-3",
+      "category": "change",
+      "video_sha256": "dacf85f6629a594ddeb4b7b9f507c35cc10fdf8e731f050d66e67c25e60cc75b",
+      "text": "The correct option is C.",
+      "prediction": "C",
+      "correct": false,
+      "first_text_ms": 186.7059749783948,
+      "latency_ms": 570.9514350164682,
+      "usage": {
+        "prompt_tokens": 70,
+        "total_tokens": 77,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "appearance-1-1",
+      "category": "appearance",
+      "video_sha256": "edf9419d2b32b60a18f04fc3ca3d4271bc3589d22dd15d68724eb03e98341fb8",
+      "text": "The correct option is D.",
+      "prediction": "D",
+      "correct": false,
+      "first_text_ms": 187.27350397966802,
+      "latency_ms": 570.5875519197434,
+      "usage": {
+        "prompt_tokens": 68,
+        "total_tokens": 75,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "count-1-3",
+      "category": "count",
+      "video_sha256": "e5a09c069d64da5bad3b6029fecd7681ca3dab5253724ca7a5ce631103642a9e",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 186.2619339954108,
+      "latency_ms": 570.1191619737074,
+      "usage": {
+        "prompt_tokens": 63,
+        "total_tokens": 70,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "change-0-3",
+      "category": "change",
+      "video_sha256": "e1a3bee56e24939a96a403c92bcf29c6452c9f38996d3d7e978b9a43f42c1a4b",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 187.25977395661175,
+      "latency_ms": 570.7647689851001,
+      "usage": {
+        "prompt_tokens": 70,
+        "total_tokens": 77,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "appearance-1-0",
+      "category": "appearance",
+      "video_sha256": "bc475e6e0875d756c8be1155e61c240d201d8af21357e421998378c859cd4436",
+      "text": "The correct option is A.",
+      "prediction": "A",
+      "correct": false,
+      "first_text_ms": 185.59448700398207,
+      "latency_ms": 568.2862669927999,
+      "usage": {
+        "prompt_tokens": 68,
+        "total_tokens": 75,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "motion-0-1",
+      "category": "motion",
+      "video_sha256": "2bb35bece0b7477d8577e48a0530a4b0ce4af3ea1cd4c11a7885aa189afd1e9a",
+      "text": "The correct option is C.",
+      "prediction": "C",
+      "correct": true,
+      "first_text_ms": 186.2382038962096,
+      "latency_ms": 568.365364917554,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 71,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "change-1-1",
+      "category": "change",
+      "video_sha256": "4dad78b32368dc13edffc2bd4c6ba10f1d036727db2ab396c8bcc663429aebfb",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 185.43058901559561,
+      "latency_ms": 568.594679934904,
+      "usage": {
+        "prompt_tokens": 70,
+        "total_tokens": 77,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "motion-1-1",
+      "category": "motion",
+      "video_sha256": "f8a253d12f02bd9fb1b04f0312cfc15aed6fe32f3f78896a58a553a68f11774d",
+      "text": "The correct option is D.",
+      "prediction": "D",
+      "correct": true,
+      "first_text_ms": 186.46414997056127,
+      "latency_ms": 568.0031720548868,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 71,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "motion-2-0",
+      "category": "motion",
+      "video_sha256": "abd070c577e7c26bb6d7b229092c628bbef57ef5646582540d6fd9193f5ef25a",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 186.6740450495854,
+      "latency_ms": 569.4306540535763,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 71,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "motion-1-2",
+      "category": "motion",
+      "video_sha256": "40ec2d87ae9299cbda45dad3f83c033d2df1422f34ff648cd891f930f967f524",
+      "text": "The correct option is D.",
+      "prediction": "D",
+      "correct": false,
+      "first_text_ms": 187.69094592425972,
+      "latency_ms": 569.3059269106016,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 71,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "count-1-2",
+      "category": "count",
+      "video_sha256": "142f33dbac5ff2580077598f3d207e682285bd2435e541c92197d271a76e878d",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 186.32548197638243,
+      "latency_ms": 569.8712159646675,
+      "usage": {
+        "prompt_tokens": 63,
+        "total_tokens": 70,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "motion-1-3",
+      "category": "motion",
+      "video_sha256": "eef5f5014b82aa8dc2e7d4abe9a40a065b72d69740240515eaf2e0736ee305ff",
+      "text": "The correct option is A.",
+      "prediction": "A",
+      "correct": false,
+      "first_text_ms": 186.57950800843537,
+      "latency_ms": 569.6791700320318,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 71,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "appearance-1-3",
+      "category": "appearance",
+      "video_sha256": "b2d08b5bd29f216598a59d609339a497c99cd4661438723d40c82c7dadac9b15",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 185.7972419820726,
+      "latency_ms": 569.8076870758086,
+      "usage": {
+        "prompt_tokens": 68,
+        "total_tokens": 75,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "count-0-0",
+      "category": "count",
+      "video_sha256": "b0c2c0b1a20224e6acf09d9c5b8c3ed30b3aea5e621bb800cbd0ce32c2c01877",
+      "text": "The correct option is A.",
+      "prediction": "A",
+      "correct": false,
+      "first_text_ms": 186.98341900017112,
+      "latency_ms": 570.667100022547,
+      "usage": {
+        "prompt_tokens": 63,
+        "total_tokens": 70,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "motion-0-2",
+      "category": "motion",
+      "video_sha256": "07a13e4205bf97aba84bd1b4e35bbfab4e397d9bfd26d81024340ec010f3087b",
+      "text": "The correct option is D.",
+      "prediction": "D",
+      "correct": false,
+      "first_text_ms": 186.94364000111818,
+      "latency_ms": 570.82335697487,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 71,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "change-0-2",
+      "category": "change",
+      "video_sha256": "0858df409cf99173621a152ae378b72b28fcbc6620c1bf7b628e6ceb315a0c47",
+      "text": "The correct option is C.",
+      "prediction": "C",
+      "correct": false,
+      "first_text_ms": 186.8698219768703,
+      "latency_ms": 570.1134819537401,
+      "usage": {
+        "prompt_tokens": 70,
+        "total_tokens": 77,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "count-2-3",
+      "category": "count",
+      "video_sha256": "e5a09c069d64da5bad3b6029fecd7681ca3dab5253724ca7a5ce631103642a9e",
+      "text": "The correct option is D.",
+      "prediction": "D",
+      "correct": false,
+      "first_text_ms": 186.19756493717432,
+      "latency_ms": 569.5083029568195,
+      "usage": {
+        "prompt_tokens": 63,
+        "total_tokens": 70,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "motion-0-3",
+      "category": "motion",
+      "video_sha256": "b1913c70ad73ea41b69c23969f6e602bfdef05e4f2e196669838a6012dbf0c1e",
+      "text": "The correct option is A.",
+      "prediction": "A",
+      "correct": false,
+      "first_text_ms": 187.56496801506728,
+      "latency_ms": 571.2508290307596,
+      "usage": {
+        "prompt_tokens": 64,
+        "total_tokens": 71,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "appearance-0-0",
+      "category": "appearance",
+      "video_sha256": "bc475e6e0875d756c8be1155e61c240d201d8af21357e421998378c859cd4436",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 186.3837819546461,
+      "latency_ms": 570.5114039592445,
+      "usage": {
+        "prompt_tokens": 68,
+        "total_tokens": 75,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "change-1-2",
+      "category": "change",
+      "video_sha256": "8f79fbb0eebd4ab6a5569333a26e61439a5f43dc580df7251dab37bdb85ecb20",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 186.274092993699,
+      "latency_ms": 569.285097066313,
+      "usage": {
+        "prompt_tokens": 70,
+        "total_tokens": 77,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "count-2-0",
+      "category": "count",
+      "video_sha256": "b0c2c0b1a20224e6acf09d9c5b8c3ed30b3aea5e621bb800cbd0ce32c2c01877",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 186.07021810021251,
+      "latency_ms": 569.4953640922904,
+      "usage": {
+        "prompt_tokens": 63,
+        "total_tokens": 70,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "appearance-1-2",
+      "category": "appearance",
+      "video_sha256": "cbce4cd291017224d7be0fe0b548c5219f402b70363b4654bcfff2bce6a8ebef",
+      "text": "The correct option is D.",
+      "prediction": "D",
+      "correct": true,
+      "first_text_ms": 187.1167569188401,
+      "latency_ms": 569.7978469543159,
+      "usage": {
+        "prompt_tokens": 68,
+        "total_tokens": 75,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "appearance-2-3",
+      "category": "appearance",
+      "video_sha256": "b2d08b5bd29f216598a59d609339a497c99cd4661438723d40c82c7dadac9b15",
+      "text": "The correct option is D.",
+      "prediction": "D",
+      "correct": true,
+      "first_text_ms": 185.3244820376858,
+      "latency_ms": 568.1030900450423,
+      "usage": {
+        "prompt_tokens": 68,
+        "total_tokens": 75,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "change-0-0",
+      "category": "change",
+      "video_sha256": "c97f72b08b428dd12b32fe9aaa481847da73692446b21c182f30114b678459cb",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 186.43966992385685,
+      "latency_ms": 569.8135169222951,
+      "usage": {
+        "prompt_tokens": 70,
+        "total_tokens": 77,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "appearance-2-0",
+      "category": "appearance",
+      "video_sha256": "bc475e6e0875d756c8be1155e61c240d201d8af21357e421998378c859cd4436",
+      "text": "The correct option is A.",
+      "prediction": "A",
+      "correct": false,
+      "first_text_ms": 186.26374390441924,
+      "latency_ms": 570.6785209476948,
+      "usage": {
+        "prompt_tokens": 68,
+        "total_tokens": 75,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "count-2-2",
+      "category": "count",
+      "video_sha256": "9dc26bd1f758459591e1715b1086c23fcf43b5ee79dfff34d0ce0588c70b0594",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 187.4340110225603,
+      "latency_ms": 570.834597107023,
+      "usage": {
+        "prompt_tokens": 63,
+        "total_tokens": 70,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "appearance-0-2",
+      "category": "appearance",
+      "video_sha256": "cbce4cd291017224d7be0fe0b548c5219f402b70363b4654bcfff2bce6a8ebef",
+      "text": "The correct option is A.",
+      "prediction": "A",
+      "correct": false,
+      "first_text_ms": 185.4729689657688,
+      "latency_ms": 568.288036971353,
+      "usage": {
+        "prompt_tokens": 68,
+        "total_tokens": 75,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "count-1-1",
+      "category": "count",
+      "video_sha256": "49644c372ce9e34cd853fb27a6801d96ae849d06c3ad572022d31a78f64f44ae",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 186.7031049914658,
+      "latency_ms": 571.2825489463285,
+      "usage": {
+        "prompt_tokens": 63,
+        "total_tokens": 70,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "appearance-0-3",
+      "category": "appearance",
+      "video_sha256": "b2d08b5bd29f216598a59d609339a497c99cd4661438723d40c82c7dadac9b15",
+      "text": "The correct option is D.",
+      "prediction": "D",
+      "correct": true,
+      "first_text_ms": 185.72565400972962,
+      "latency_ms": 570.5286330776289,
+      "usage": {
+        "prompt_tokens": 68,
+        "total_tokens": 75,
+        "completion_tokens": 7
+      }
+    },
+    {
+      "id": "change-0-1",
+      "category": "change",
+      "video_sha256": "4dad78b32368dc13edffc2bd4c6ba10f1d036727db2ab396c8bcc663429aebfb",
+      "text": "The correct option is B.",
+      "prediction": "B",
+      "correct": false,
+      "first_text_ms": 186.82852294296026,
+      "latency_ms": 569.2660879576579,
+      "usage": {
+        "prompt_tokens": 70,
+        "total_tokens": 77,
+        "completion_tokens": 7
+      }
+    }
+  ]
+}

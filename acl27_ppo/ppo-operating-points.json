@@ -1,0 +1,1120 @@
+{
+  "new_queries": 4,
+  "evaluation_units": 30,
+  "summary": {
+    "ppo": {
+      "test_nmse": 0.0016630757716484367,
+      "block_footprint_ratio": 0.5225834759334825,
+      "block_latency_ms": 7.97912443910415,
+      "test_reward": 0.6445127703265329
+    },
+    "random_edits": {
+      "test_nmse": 0.02824866187523488,
+      "block_footprint_ratio": 0.5928735501329947,
+      "block_latency_ms": 9.603693468185762,
+      "test_reward": 0.6111733857024414
+    },
+    "random_grid": {
+      "test_nmse": 0.009257274262684708,
+      "block_footprint_ratio": 0.517870022187516,
+      "block_latency_ms": 11.742804280947894,
+      "test_reward": 0.6411709964680079
+    },
+    "enumeration_prefix": {
+      "test_nmse": 0.0016474529984407127,
+      "block_footprint_ratio": 0.5346100345442191,
+      "block_latency_ms": 5.117968985966097,
+      "test_reward": 0.6409688832976866
+    }
+  },
+  "selected_profiles": {
+    "ppo": [
+      {
+        "seed": 124,
+        "layer": 4,
+        "profile": "1000",
+        "test_nmse": 0.0015046428889036179,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.215135985054076,
+        "test_reward": 0.6388657984667346
+      },
+      {
+        "seed": 124,
+        "layer": 9,
+        "profile": "1000",
+        "test_nmse": 0.0014936599181964993,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.240146070718765,
+        "test_reward": 0.6388712735239042
+      },
+      {
+        "seed": 124,
+        "layer": 14,
+        "profile": "1000",
+        "test_nmse": 0.0017549570184201002,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 4.823106923140585,
+        "test_reward": 0.6517866012092822
+      },
+      {
+        "seed": 124,
+        "layer": 19,
+        "profile": "1000",
+        "test_nmse": 0.0016962725203484297,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.048402934335172,
+        "test_reward": 0.6387702896105475
+      },
+      {
+        "seed": 124,
+        "layer": 24,
+        "profile": "1000",
+        "test_nmse": 0.0017916607903316617,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.269224988296628,
+        "test_reward": 0.6387227613952463
+      },
+      {
+        "seed": 124,
+        "layer": 29,
+        "profile": "1000",
+        "test_nmse": 0.0016435248544439673,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.111797014251351,
+        "test_reward": 0.6387965755804048
+      },
+      {
+        "seed": 376,
+        "layer": 4,
+        "profile": "1010",
+        "test_nmse": 0.0015358522068709135,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.664438971318305,
+        "test_reward": 0.6497151273560783
+      },
+      {
+        "seed": 376,
+        "layer": 9,
+        "profile": "1010",
+        "test_nmse": 0.0015707513084635139,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.950964086689055,
+        "test_reward": 0.6496977318880697
+      },
+      {
+        "seed": 376,
+        "layer": 14,
+        "profile": "1000",
+        "test_nmse": 0.0017549570184201002,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 4.823106923140585,
+        "test_reward": 0.6517866012092822
+      },
+      {
+        "seed": 376,
+        "layer": 19,
+        "profile": "1010",
+        "test_nmse": 0.0017272140830755234,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.685084995813668,
+        "test_reward": 0.6496197578679288
+      },
+      {
+        "seed": 376,
+        "layer": 24,
+        "profile": "1010",
+        "test_nmse": 0.0018330197781324387,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.71550909243524,
+        "test_reward": 0.6495670428650353
+      },
+      {
+        "seed": 376,
+        "layer": 29,
+        "profile": "1010",
+        "test_nmse": 0.001652499078772962,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.73700809199363,
+        "test_reward": 0.6496569894318066
+      },
+      {
+        "seed": 552,
+        "layer": 4,
+        "profile": "1010",
+        "test_nmse": 0.0015358522068709135,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.664438971318305,
+        "test_reward": 0.6497151273560783
+      },
+      {
+        "seed": 552,
+        "layer": 9,
+        "profile": "1010",
+        "test_nmse": 0.0015707513084635139,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.950964086689055,
+        "test_reward": 0.6496977318880697
+      },
+      {
+        "seed": 552,
+        "layer": 14,
+        "profile": "1000",
+        "test_nmse": 0.0017549570184201002,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 4.823106923140585,
+        "test_reward": 0.6517866012092822
+      },
+      {
+        "seed": 552,
+        "layer": 19,
+        "profile": "1010",
+        "test_nmse": 0.0017272140830755234,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.685084995813668,
+        "test_reward": 0.6496197578679288
+      },
+      {
+        "seed": 552,
+        "layer": 24,
+        "profile": "1010",
+        "test_nmse": 0.0018330197781324387,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.71550909243524,
+        "test_reward": 0.6495670428650353
+      },
+      {
+        "seed": 552,
+        "layer": 29,
+        "profile": "1010",
+        "test_nmse": 0.001652499078772962,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.73700809199363,
+        "test_reward": 0.6496569894318066
+      },
+      {
+        "seed": 860,
+        "layer": 4,
+        "profile": "1000",
+        "test_nmse": 0.0015046428889036179,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.215135985054076,
+        "test_reward": 0.6388657984667346
+      },
+      {
+        "seed": 860,
+        "layer": 9,
+        "profile": "1000",
+        "test_nmse": 0.0014936599181964993,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.240146070718765,
+        "test_reward": 0.6388712735239042
+      },
+      {
+        "seed": 860,
+        "layer": 14,
+        "profile": "1000",
+        "test_nmse": 0.0017549570184201002,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 4.823106923140585,
+        "test_reward": 0.6517866012092822
+      },
+      {
+        "seed": 860,
+        "layer": 19,
+        "profile": "1000",
+        "test_nmse": 0.0016962725203484297,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.048402934335172,
+        "test_reward": 0.6387702896105475
+      },
+      {
+        "seed": 860,
+        "layer": 24,
+        "profile": "1000",
+        "test_nmse": 0.0017916607903316617,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.269224988296628,
+        "test_reward": 0.6387227613952463
+      },
+      {
+        "seed": 860,
+        "layer": 29,
+        "profile": "1000",
+        "test_nmse": 0.0016435248544439673,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.111797014251351,
+        "test_reward": 0.6387965755804048
+      },
+      {
+        "seed": 914,
+        "layer": 4,
+        "profile": "1001",
+        "test_nmse": 0.0015218479093164206,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 5.243376013822854,
+        "test_reward": 0.6387889161650435
+      },
+      {
+        "seed": 914,
+        "layer": 9,
+        "profile": "1001",
+        "test_nmse": 0.001505956519395113,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 5.184776033274829,
+        "test_reward": 0.6387968378565164
+      },
+      {
+        "seed": 914,
+        "layer": 14,
+        "profile": "1001",
+        "test_nmse": 0.0017662709578871727,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 4.866676055826247,
+        "test_reward": 0.650023820988718
+      },
+      {
+        "seed": 914,
+        "layer": 19,
+        "profile": "1001",
+        "test_nmse": 0.0017057271907106042,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 5.068731959909201,
+        "test_reward": 0.6386972725488937
+      },
+      {
+        "seed": 914,
+        "layer": 24,
+        "profile": "1001",
+        "test_nmse": 0.0018066820921376348,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 5.330473999492824,
+        "test_reward": 0.6386469719295543
+      },
+      {
+        "seed": 914,
+        "layer": 29,
+        "profile": "1001",
+        "test_nmse": 0.0016677655512467027,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 5.111846956424415,
+        "test_reward": 0.6387161894986191
+      }
+    ],
+    "random_edits": [
+      {
+        "seed": 124,
+        "layer": 4,
+        "profile": "1110",
+        "test_nmse": 0.1204766035079956,
+        "block_footprint_ratio": 0.4342468043929147,
+        "block_latency_ms": 13.32266500685364,
+        "test_reward": 0.6159646382177774
+      },
+      {
+        "seed": 124,
+        "layer": 9,
+        "profile": "1001",
+        "test_nmse": 0.001505956519395113,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 5.184776033274829,
+        "test_reward": 0.6387968378565164
+      },
+      {
+        "seed": 124,
+        "layer": 14,
+        "profile": "1010",
+        "test_nmse": 0.0018284858670085669,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 12.600366026163101,
+        "test_reward": 0.6495693015428653
+      },
+      {
+        "seed": 124,
+        "layer": 19,
+        "profile": "1010",
+        "test_nmse": 0.0017272140830755234,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.685084995813668,
+        "test_reward": 0.6496197578679288
+      },
+      {
+        "seed": 124,
+        "layer": 24,
+        "profile": "1000",
+        "test_nmse": 0.0017916607903316617,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.269224988296628,
+        "test_reward": 0.6387227613952463
+      },
+      {
+        "seed": 124,
+        "layer": 29,
+        "profile": "1000",
+        "test_nmse": 0.0016435248544439673,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.111797014251351,
+        "test_reward": 0.6387965755804048
+      },
+      {
+        "seed": 376,
+        "layer": 4,
+        "profile": "1111",
+        "test_nmse": 0.12049327790737152,
+        "block_footprint_ratio": 0.4344175688127248,
+        "block_latency_ms": 13.59307102393359,
+        "test_reward": 0.6159067682790736
+      },
+      {
+        "seed": 376,
+        "layer": 9,
+        "profile": "1001",
+        "test_nmse": 0.001505956519395113,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 5.184776033274829,
+        "test_reward": 0.6387968378565164
+      },
+      {
+        "seed": 376,
+        "layer": 14,
+        "profile": "1000",
+        "test_nmse": 0.0017549570184201002,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 4.823106923140585,
+        "test_reward": 0.6517866012092822
+      },
+      {
+        "seed": 376,
+        "layer": 19,
+        "profile": "1100",
+        "test_nmse": 0.10770580917596817,
+        "block_footprint_ratio": 0.46140901991895805,
+        "block_latency_ms": 5.136801046319306,
+        "test_reward": 0.6129606810735818
+      },
+      {
+        "seed": 376,
+        "layer": 24,
+        "profile": "0010",
+        "test_nmse": 4.745405385619961e-05,
+        "block_footprint_ratio": 0.9637837126319422,
+        "block_latency_ms": 13.734508072957397,
+        "test_reward": 0.5108411603093794
+      },
+      {
+        "seed": 376,
+        "layer": 29,
+        "profile": "1100",
+        "test_nmse": 0.13898007571697235,
+        "block_footprint_ratio": 0.46140901991895805,
+        "block_latency_ms": 5.1691969856619835,
+        "test_reward": 0.600566535943454
+      },
+      {
+        "seed": 552,
+        "layer": 4,
+        "profile": "1000",
+        "test_nmse": 0.0015046428889036179,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.215135985054076,
+        "test_reward": 0.6388657984667346
+      },
+      {
+        "seed": 552,
+        "layer": 9,
+        "profile": "0010",
+        "test_nmse": 8.656082354718819e-05,
+        "block_footprint_ratio": 0.9637837126319422,
+        "block_latency_ms": 13.799097039736807,
+        "test_reward": 0.5108216095447076
+      },
+      {
+        "seed": 552,
+        "layer": 14,
+        "profile": "1001",
+        "test_nmse": 0.0017662709578871727,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 4.866676055826247,
+        "test_reward": 0.650023820988718
+      },
+      {
+        "seed": 552,
+        "layer": 19,
+        "profile": "1010",
+        "test_nmse": 0.0017272140830755234,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.685084995813668,
+        "test_reward": 0.6496197578679288
+      },
+      {
+        "seed": 552,
+        "layer": 24,
+        "profile": "1011",
+        "test_nmse": 0.0018479033606126904,
+        "block_footprint_ratio": 0.4986214330692414,
+        "block_latency_ms": 13.667888939380646,
+        "test_reward": 0.6494913226230947
+      },
+      {
+        "seed": 552,
+        "layer": 29,
+        "profile": "1000",
+        "test_nmse": 0.0016435248544439673,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.111797014251351,
+        "test_reward": 0.6387965755804048
+      },
+      {
+        "seed": 860,
+        "layer": 4,
+        "profile": "0010",
+        "test_nmse": 3.6215587897459045e-05,
+        "block_footprint_ratio": 0.9637837126319422,
+        "block_latency_ms": 13.570271083153784,
+        "test_reward": 0.5108467790722293
+      },
+      {
+        "seed": 860,
+        "layer": 9,
+        "profile": "1110",
+        "test_nmse": 0.11150042712688446,
+        "block_footprint_ratio": 0.4342468043929147,
+        "block_latency_ms": 13.883476029150188,
+        "test_reward": 0.6195683409225438
+      },
+      {
+        "seed": 860,
+        "layer": 14,
+        "profile": "1000",
+        "test_nmse": 0.0017549570184201002,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 4.823106923140585,
+        "test_reward": 0.6517866012092822
+      },
+      {
+        "seed": 860,
+        "layer": 19,
+        "profile": "1110",
+        "test_nmse": 0.10773012042045593,
+        "block_footprint_ratio": 0.4342468043929147,
+        "block_latency_ms": 13.78923305310309,
+        "test_reward": 0.6210994392643971
+      },
+      {
+        "seed": 860,
+        "layer": 24,
+        "profile": "1011",
+        "test_nmse": 0.0018479033606126904,
+        "block_footprint_ratio": 0.4986214330692414,
+        "block_latency_ms": 13.667888939380646,
+        "test_reward": 0.6494913226230947
+      },
+      {
+        "seed": 860,
+        "layer": 29,
+        "profile": "1001",
+        "test_nmse": 0.0016677655512467027,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 5.111846956424415,
+        "test_reward": 0.6387161894986191
+      },
+      {
+        "seed": 914,
+        "layer": 4,
+        "profile": "1010",
+        "test_nmse": 0.0015358522068709135,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.664438971318305,
+        "test_reward": 0.6497151273560783
+      },
+      {
+        "seed": 914,
+        "layer": 9,
+        "profile": "1111",
+        "test_nmse": 0.11151158064603806,
+        "block_footprint_ratio": 0.4344175688127248,
+        "block_latency_ms": 13.947934960015118,
+        "test_reward": 0.6195125976304723
+      },
+      {
+        "seed": 914,
+        "layer": 14,
+        "profile": "0001",
+        "test_nmse": 0.0,
+        "block_footprint_ratio": 1.00022768589308,
+        "block_latency_ms": 4.792677937075496,
+        "test_reward": 0.5141567428555974
+      },
+      {
+        "seed": 914,
+        "layer": 19,
+        "profile": "0010",
+        "test_nmse": 3.482346801320091e-05,
+        "block_footprint_ratio": 0.9637837126319422,
+        "block_latency_ms": 13.641176046803594,
+        "test_reward": 0.5108474750827265
+      },
+      {
+        "seed": 914,
+        "layer": 24,
+        "profile": "1000",
+        "test_nmse": 0.0017916607903316617,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.269224988296628,
+        "test_reward": 0.6387227613952463
+      },
+      {
+        "seed": 914,
+        "layer": 29,
+        "profile": "0011",
+        "test_nmse": 1.1457097571110353e-05,
+        "block_footprint_ratio": 0.9640113985250224,
+        "block_latency_ms": 12.788473977707326,
+        "test_reward": 0.5107908519593395
+      }
+    ],
+    "random_grid": [
+      {
+        "seed": 124,
+        "layer": 4,
+        "profile": "1001",
+        "test_nmse": 0.0015218479093164206,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 5.243376013822854,
+        "test_reward": 0.6387889161650435
+      },
+      {
+        "seed": 124,
+        "layer": 9,
+        "profile": "1110",
+        "test_nmse": 0.11150042712688446,
+        "block_footprint_ratio": 0.4342468043929147,
+        "block_latency_ms": 13.883476029150188,
+        "test_reward": 0.6195683409225438
+      },
+      {
+        "seed": 124,
+        "layer": 14,
+        "profile": "0011",
+        "test_nmse": 7.976166671141982e-05,
+        "block_footprint_ratio": 0.9640113985250224,
+        "block_latency_ms": 15.776835032738745,
+        "test_reward": 0.5107567027898456
+      },
+      {
+        "seed": 124,
+        "layer": 19,
+        "profile": "1010",
+        "test_nmse": 0.0017272140830755234,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.685084995813668,
+        "test_reward": 0.6496197578679288
+      },
+      {
+        "seed": 124,
+        "layer": 24,
+        "profile": "1001",
+        "test_nmse": 0.0018066820921376348,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 5.330473999492824,
+        "test_reward": 0.6386469719295543
+      },
+      {
+        "seed": 124,
+        "layer": 29,
+        "profile": "1010",
+        "test_nmse": 0.001652499078772962,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.73700809199363,
+        "test_reward": 0.6496569894318066
+      },
+      {
+        "seed": 376,
+        "layer": 4,
+        "profile": "1011",
+        "test_nmse": 0.0015539245214313269,
+        "block_footprint_ratio": 0.4986214330692414,
+        "block_latency_ms": 13.764198054559529,
+        "test_reward": 0.6496378132860156
+      },
+      {
+        "seed": 376,
+        "layer": 9,
+        "profile": "1010",
+        "test_nmse": 0.0015707513084635139,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.950964086689055,
+        "test_reward": 0.6496977318880697
+      },
+      {
+        "seed": 376,
+        "layer": 14,
+        "profile": "1001",
+        "test_nmse": 0.0017662709578871727,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 4.866676055826247,
+        "test_reward": 0.650023820988718
+      },
+      {
+        "seed": 376,
+        "layer": 19,
+        "profile": "1000",
+        "test_nmse": 0.0016962725203484297,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.048402934335172,
+        "test_reward": 0.6387702896105475
+      },
+      {
+        "seed": 376,
+        "layer": 24,
+        "profile": "1010",
+        "test_nmse": 0.0018330197781324387,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.71550909243524,
+        "test_reward": 0.6495670428650353
+      },
+      {
+        "seed": 376,
+        "layer": 29,
+        "profile": "1010",
+        "test_nmse": 0.001652499078772962,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.73700809199363,
+        "test_reward": 0.6496569894318066
+      },
+      {
+        "seed": 552,
+        "layer": 4,
+        "profile": "1011",
+        "test_nmse": 0.0015539245214313269,
+        "block_footprint_ratio": 0.4986214330692414,
+        "block_latency_ms": 13.764198054559529,
+        "test_reward": 0.6496378132860156
+      },
+      {
+        "seed": 552,
+        "layer": 9,
+        "profile": "1010",
+        "test_nmse": 0.0015707513084635139,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.950964086689055,
+        "test_reward": 0.6496977318880697
+      },
+      {
+        "seed": 552,
+        "layer": 14,
+        "profile": "1010",
+        "test_nmse": 0.0018284858670085669,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 12.600366026163101,
+        "test_reward": 0.6495693015428653
+      },
+      {
+        "seed": 552,
+        "layer": 19,
+        "profile": "1011",
+        "test_nmse": 0.0017364190425723791,
+        "block_footprint_ratio": 0.4986214330692414,
+        "block_latency_ms": 13.694545021280646,
+        "test_reward": 0.6495468655202419
+      },
+      {
+        "seed": 552,
+        "layer": 24,
+        "profile": "1010",
+        "test_nmse": 0.0018330197781324387,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.71550909243524,
+        "test_reward": 0.6495670428650353
+      },
+      {
+        "seed": 552,
+        "layer": 29,
+        "profile": "1011",
+        "test_nmse": 0.0016770173097029328,
+        "block_footprint_ratio": 0.4986214330692414,
+        "block_latency_ms": 13.770118006505072,
+        "test_reward": 0.6495764652636419
+      },
+      {
+        "seed": 860,
+        "layer": 4,
+        "profile": "1011",
+        "test_nmse": 0.0015539245214313269,
+        "block_footprint_ratio": 0.4986214330692414,
+        "block_latency_ms": 13.764198054559529,
+        "test_reward": 0.6496378132860156
+      },
+      {
+        "seed": 860,
+        "layer": 9,
+        "profile": "1010",
+        "test_nmse": 0.0015707513084635139,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.950964086689055,
+        "test_reward": 0.6496977318880697
+      },
+      {
+        "seed": 860,
+        "layer": 14,
+        "profile": "1001",
+        "test_nmse": 0.0017662709578871727,
+        "block_footprint_ratio": 0.5348377204372993,
+        "block_latency_ms": 4.866676055826247,
+        "test_reward": 0.650023820988718
+      },
+      {
+        "seed": 860,
+        "layer": 19,
+        "profile": "1011",
+        "test_nmse": 0.0017364190425723791,
+        "block_footprint_ratio": 0.4986214330692414,
+        "block_latency_ms": 13.694545021280646,
+        "test_reward": 0.6495468655202419
+      },
+      {
+        "seed": 860,
+        "layer": 24,
+        "profile": "1010",
+        "test_nmse": 0.0018330197781324387,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.71550909243524,
+        "test_reward": 0.6495670428650353
+      },
+      {
+        "seed": 860,
+        "layer": 29,
+        "profile": "1010",
+        "test_nmse": 0.001652499078772962,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.73700809199363,
+        "test_reward": 0.6496569894318066
+      },
+      {
+        "seed": 914,
+        "layer": 4,
+        "profile": "1100",
+        "test_nmse": 0.1204516589641571,
+        "block_footprint_ratio": 0.46140901991895805,
+        "block_latency_ms": 5.300194025039673,
+        "test_reward": 0.6078259081432327
+      },
+      {
+        "seed": 914,
+        "layer": 9,
+        "profile": "1011",
+        "test_nmse": 0.001582619035616517,
+        "block_footprint_ratio": 0.4986214330692414,
+        "block_latency_ms": 13.919035089202225,
+        "test_reward": 0.6496235109240776
+      },
+      {
+        "seed": 914,
+        "layer": 14,
+        "profile": "1010",
+        "test_nmse": 0.0018284858670085669,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 12.600366026163101,
+        "test_reward": 0.6495693015428653
+      },
+      {
+        "seed": 914,
+        "layer": 19,
+        "profile": "1000",
+        "test_nmse": 0.0016962725203484297,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.048402934335172,
+        "test_reward": 0.6387702896105475
+      },
+      {
+        "seed": 914,
+        "layer": 24,
+        "profile": "1010",
+        "test_nmse": 0.0018330197781324387,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.71550909243524,
+        "test_reward": 0.6495670428650353
+      },
+      {
+        "seed": 914,
+        "layer": 29,
+        "profile": "1010",
+        "test_nmse": 0.001652499078772962,
+        "block_footprint_ratio": 0.4983937471761613,
+        "block_latency_ms": 13.73700809199363,
+        "test_reward": 0.6496569894318066
+      }
+    ],
+    "enumeration_prefix": [
+      {
+        "seed": 124,
+        "layer": 4,
+        "profile": "1000",
+        "test_nmse": 0.0015046428889036179,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.215135985054076,
+        "test_reward": 0.6388657984667346
+      },
+      {
+        "seed": 124,
+        "layer": 9,
+        "profile": "1000",
+        "test_nmse": 0.0014936599181964993,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.240146070718765,
+        "test_reward": 0.6388712735239042
+      },
+      {
+        "seed": 124,
+        "layer": 14,
+        "profile": "1000",
+        "test_nmse": 0.0017549570184201002,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 4.823106923140585,
+        "test_reward": 0.6517866012092822
+      },
+      {
+        "seed": 124,
+        "layer": 19,
+        "profile": "1000",
+        "test_nmse": 0.0016962725203484297,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.048402934335172,
+        "test_reward": 0.6387702896105475
+      },
+      {
+        "seed": 124,
+        "layer": 24,
+        "profile": "1000",
+        "test_nmse": 0.0017916607903316617,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.269224988296628,
+        "test_reward": 0.6387227613952463
+      },
+      {
+        "seed": 124,
+        "layer": 29,
+        "profile": "1000",
+        "test_nmse": 0.0016435248544439673,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.111797014251351,
+        "test_reward": 0.6387965755804048
+      },
+      {
+        "seed": 376,
+        "layer": 4,
+        "profile": "1000",
+        "test_nmse": 0.0015046428889036179,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.215135985054076,
+        "test_reward": 0.6388657984667346
+      },
+      {
+        "seed": 376,
+        "layer": 9,
+        "profile": "1000",
+        "test_nmse": 0.0014936599181964993,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.240146070718765,
+        "test_reward": 0.6388712735239042
+      },
+      {
+        "seed": 376,
+        "layer": 14,
+        "profile": "1000",
+        "test_nmse": 0.0017549570184201002,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 4.823106923140585,
+        "test_reward": 0.6517866012092822
+      },
+      {
+        "seed": 376,
+        "layer": 19,
+        "profile": "1000",
+        "test_nmse": 0.0016962725203484297,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.048402934335172,
+        "test_reward": 0.6387702896105475
+      },
+      {
+        "seed": 376,
+        "layer": 24,
+        "profile": "1000",
+        "test_nmse": 0.0017916607903316617,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.269224988296628,
+        "test_reward": 0.6387227613952463
+      },
+      {
+        "seed": 376,
+        "layer": 29,
+        "profile": "1000",
+        "test_nmse": 0.0016435248544439673,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.111797014251351,
+        "test_reward": 0.6387965755804048
+      },
+      {
+        "seed": 552,
+        "layer": 4,
+        "profile": "1000",
+        "test_nmse": 0.0015046428889036179,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.215135985054076,
+        "test_reward": 0.6388657984667346
+      },
+      {
+        "seed": 552,
+        "layer": 9,
+        "profile": "1000",
+        "test_nmse": 0.0014936599181964993,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.240146070718765,
+        "test_reward": 0.6388712735239042
+      },
+      {
+        "seed": 552,
+        "layer": 14,
+        "profile": "1000",
+        "test_nmse": 0.0017549570184201002,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 4.823106923140585,
+        "test_reward": 0.6517866012092822
+      },
+      {
+        "seed": 552,
+        "layer": 19,
+        "profile": "1000",
+        "test_nmse": 0.0016962725203484297,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.048402934335172,
+        "test_reward": 0.6387702896105475
+      },
+      {
+        "seed": 552,
+        "layer": 24,
+        "profile": "1000",
+        "test_nmse": 0.0017916607903316617,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.269224988296628,
+        "test_reward": 0.6387227613952463
+      },
+      {
+        "seed": 552,
+        "layer": 29,
+        "profile": "1000",
+        "test_nmse": 0.0016435248544439673,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.111797014251351,
+        "test_reward": 0.6387965755804048
+      },
+      {
+        "seed": 860,
+        "layer": 4,
+        "profile": "1000",
+        "test_nmse": 0.0015046428889036179,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.215135985054076,
+        "test_reward": 0.6388657984667346
+      },
+      {
+        "seed": 860,
+        "layer": 9,
+        "profile": "1000",
+        "test_nmse": 0.0014936599181964993,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.240146070718765,
+        "test_reward": 0.6388712735239042
+      },
+      {
+        "seed": 860,
+        "layer": 14,
+        "profile": "1000",
+        "test_nmse": 0.0017549570184201002,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 4.823106923140585,
+        "test_reward": 0.6517866012092822
+      },
+      {
+        "seed": 860,
+        "layer": 19,
+        "profile": "1000",
+        "test_nmse": 0.0016962725203484297,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.048402934335172,
+        "test_reward": 0.6387702896105475
+      },
+      {
+        "seed": 860,
+        "layer": 24,
+        "profile": "1000",
+        "test_nmse": 0.0017916607903316617,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.269224988296628,
+        "test_reward": 0.6387227613952463
+      },
+      {
+        "seed": 860,
+        "layer": 29,
+        "profile": "1000",
+        "test_nmse": 0.0016435248544439673,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.111797014251351,
+        "test_reward": 0.6387965755804048
+      },
+      {
+        "seed": 914,
+        "layer": 4,
+        "profile": "1000",
+        "test_nmse": 0.0015046428889036179,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.215135985054076,
+        "test_reward": 0.6388657984667346
+      },
+      {
+        "seed": 914,
+        "layer": 9,
+        "profile": "1000",
+        "test_nmse": 0.0014936599181964993,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.240146070718765,
+        "test_reward": 0.6388712735239042
+      },
+      {
+        "seed": 914,
+        "layer": 14,
+        "profile": "1000",
+        "test_nmse": 0.0017549570184201002,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 4.823106923140585,
+        "test_reward": 0.6517866012092822
+      },
+      {
+        "seed": 914,
+        "layer": 19,
+        "profile": "1000",
+        "test_nmse": 0.0016962725203484297,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.048402934335172,
+        "test_reward": 0.6387702896105475
+      },
+      {
+        "seed": 914,
+        "layer": 24,
+        "profile": "1000",
+        "test_nmse": 0.0017916607903316617,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.269224988296628,
+        "test_reward": 0.6387227613952463
+      },
+      {
+        "seed": 914,
+        "layer": 29,
+        "profile": "1000",
+        "test_nmse": 0.0016435248544439673,
+        "block_footprint_ratio": 0.5346100345442191,
+        "block_latency_ms": 5.111797014251351,
+        "test_reward": 0.6387965755804048
+      }
+    ]
+  }
+}

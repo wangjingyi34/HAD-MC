@@ -1,0 +1,2938 @@
+{
+  "input_sha256": "a1a1f71a7c191cc42d346282a08949ba5e0e0f37b0796405840207fdae9f2a08",
+  "provenance": {
+    "model_revision": "1bc336de1ec1367dd1a706290a74c7b0948d6585",
+    "checkpoint": "hygon/Qwen4-35B-A3B-channel-w8a8-slimquant",
+    "image_digest": "sha256:e4028da0b18fdd16f07724eb8146699029f47ef5799433d178fada08e3151ad0",
+    "device": "BW1101",
+    "physical_bus": "0000:05:00.0",
+    "serve_argv": [
+      "vllm",
+      "serve",
+      "/experiment/checkpoint",
+      "--tokenizer",
+      "/experiment/checkpoint",
+      "--served-model-name",
+      "qwen4-study",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "18410",
+      "--tokenizer-mode",
+      "qwen4",
+      "--trust-remote-code",
+      "--language-model-only",
+      "--tensor-parallel-size",
+      "1",
+      "--gpu-memory-utilization",
+      "0.80",
+      "--mamba-ssm-cache-dtype",
+      "float32",
+      "--max-model-len",
+      "4096",
+      "--max-num-batched-tokens",
+      "4096",
+      "--max-num-seqs",
+      "1",
+      "--no-enable-prefix-caching",
+      "--compilation-config",
+      "{\"cudagraph_mode\":\"NONE\"}",
+      "--safetensors-load-strategy",
+      "eager",
+      "--kv-cache-dtype",
+      "fp8_e4m3",
+      "--attention-config.indexer_kv_dtype",
+      "fp8",
+      "--attention-backend",
+      "FLASH_ATTN",
+      "--moe-backend",
+      "triton",
+      "--worker-extension-cls",
+      "hcu_vllm_das.qwen4.worker_quant_audit.QuantizationAuditWorker"
+    ],
+    "bridge_mode": "off"
+  },
+  "protocol": "arc-multi-token-v1",
+  "requests": [
+    {
+      "id": "ACTAAP_2010_5_7",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 87,
+      "output_tokens": 7,
+      "latency_ms": 606.9160429760814
+    },
+    {
+      "id": "MCAS_2012_5_23625",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 88,
+      "output_tokens": 7,
+      "latency_ms": 606.127645005472
+    },
+    {
+      "id": "Mercury_SC_401324",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 123,
+      "output_tokens": 7,
+      "latency_ms": 603.3909789985046
+    },
+    {
+      "id": "NCEOGA_2013_8_28",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 99,
+      "output_tokens": 7,
+      "latency_ms": 2565.4853959567845
+    },
+    {
+      "id": "MCAS_2004_9_15-v1",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 121,
+      "output_tokens": 7,
+      "latency_ms": 604.7082479344681
+    },
+    {
+      "id": "Mercury_SC_400133",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 78,
+      "output_tokens": 7,
+      "latency_ms": 1879.7514649340883
+    },
+    {
+      "id": "Mercury_7085278",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 97,
+      "output_tokens": 7,
+      "latency_ms": 603.3523600781336
+    },
+    {
+      "id": "MCAS_2016_8_15",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 199,
+      "output_tokens": 7,
+      "latency_ms": 4012.2690710704774
+    },
+    {
+      "id": "Mercury_7009993",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 93,
+      "output_tokens": 7,
+      "latency_ms": 586.5819409955293
+    },
+    {
+      "id": "ACTAAP_2007_7_36",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 77,
+      "output_tokens": 7,
+      "latency_ms": 579.7774109523743
+    },
+    {
+      "id": "MCAS_1999_4_26",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 85,
+      "output_tokens": 7,
+      "latency_ms": 603.3787190681323
+    },
+    {
+      "id": "Mercury_7141610",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 90,
+      "output_tokens": 7,
+      "latency_ms": 602.8005289845169
+    },
+    {
+      "id": "Mercury_7081305",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 105,
+      "output_tokens": 7,
+      "latency_ms": 1230.237089912407
+    },
+    {
+      "id": "Mercury_402216",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 165,
+      "output_tokens": 7,
+      "latency_ms": 1872.6828090148047
+    },
+    {
+      "id": "AKDE&ED_2008_8_7",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 134,
+      "output_tokens": 7,
+      "latency_ms": 3361.43811699003
+    },
+    {
+      "id": "Mercury_416376",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 92,
+      "output_tokens": 7,
+      "latency_ms": 578.9909140439704
+    },
+    {
+      "id": "Mercury_SC_400063",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 78,
+      "output_tokens": 7,
+      "latency_ms": 578.7967659998685
+    },
+    {
+      "id": "Mercury_7161315",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 137,
+      "output_tokens": 7,
+      "latency_ms": 577.1330629941076
+    },
+    {
+      "id": "Mercury_403907",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 98,
+      "output_tokens": 7,
+      "latency_ms": 1622.061745962128
+    },
+    {
+      "id": "ACTAAP_2011_5_16",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 124,
+      "output_tokens": 7,
+      "latency_ms": 607.1044889977202
+    },
+    {
+      "id": "OHAT_2007_8_24",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 100,
+      "output_tokens": 7,
+      "latency_ms": 605.618693982251
+    },
+    {
+      "id": "Mercury_7249708",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 110,
+      "output_tokens": 7,
+      "latency_ms": 1876.3234310317785
+    },
+    {
+      "id": "Mercury_7212905",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 138,
+      "output_tokens": 7,
+      "latency_ms": 1236.2535930005834
+    },
+    {
+      "id": "NCEOGA_2013_8_26",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 109,
+      "output_tokens": 7,
+      "latency_ms": 585.9150710748509
+    },
+    {
+      "id": "Mercury_7223143",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 117,
+      "output_tokens": 7,
+      "latency_ms": 586.3999240100384
+    },
+    {
+      "id": "Mercury_SC_LBS10902",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 83,
+      "output_tokens": 7,
+      "latency_ms": 583.4216020302847
+    },
+    {
+      "id": "Mercury_7214778",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 105,
+      "output_tokens": 7,
+      "latency_ms": 584.373077028431
+    },
+    {
+      "id": "Mercury_7230388",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 113,
+      "output_tokens": 7,
+      "latency_ms": 605.146202025935
+    },
+    {
+      "id": "Mercury_SC_415406",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 107,
+      "output_tokens": 7,
+      "latency_ms": 599.004801013507
+    },
+    {
+      "id": "MCAS_2013_8_29425",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 107,
+      "output_tokens": 7,
+      "latency_ms": 601.7180170165375
+    },
+    {
+      "id": "Mercury_402364",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 124,
+      "output_tokens": 7,
+      "latency_ms": 620.58030301705
+    },
+    {
+      "id": "LEAP_2009_8_10430",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 126,
+      "output_tokens": 7,
+      "latency_ms": 1427.0335740875453
+    },
+    {
+      "id": "TAKS_2009_8_32",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 75,
+      "output_tokens": 7,
+      "latency_ms": 1229.3543949490413
+    },
+    {
+      "id": "Mercury_7094133",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 86,
+      "output_tokens": 7,
+      "latency_ms": 587.097481940873
+    },
+    {
+      "id": "TIMSS_2011_4_pg45",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 92,
+      "output_tokens": 7,
+      "latency_ms": 579.1823299368843
+    },
+    {
+      "id": "MCAS_2005_5_25",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 86,
+      "output_tokens": 7,
+      "latency_ms": 568.624550011009
+    },
+    {
+      "id": "Mercury_SC_416108",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 78,
+      "output_tokens": 7,
+      "latency_ms": 568.6529300874099
+    },
+    {
+      "id": "Mercury_7213413",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 124,
+      "output_tokens": 7,
+      "latency_ms": 567.381541011855
+    },
+    {
+      "id": "Mercury_175385",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 99,
+      "output_tokens": 7,
+      "latency_ms": 566.9397780438885
+    },
+    {
+      "id": "Mercury_SC_405130",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 125,
+      "output_tokens": 7,
+      "latency_ms": 605.6649329839274
+    },
+    {
+      "id": "Mercury_SC_401265",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 101,
+      "output_tokens": 7,
+      "latency_ms": 603.1527729937807
+    },
+    {
+      "id": "Mercury_SC_409666",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 135,
+      "output_tokens": 7,
+      "latency_ms": 598.4901189804077
+    },
+    {
+      "id": "NYSEDREGENTS_2015_8_3",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 108,
+      "output_tokens": 7,
+      "latency_ms": 595.3954190481454
+    },
+    {
+      "id": "Mercury_7086660",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 118,
+      "output_tokens": 7,
+      "latency_ms": 594.9358759680763
+    },
+    {
+      "id": "Mercury_7210123",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 97,
+      "output_tokens": 7,
+      "latency_ms": 595.3436299460009
+    },
+    {
+      "id": "Mercury_7081603",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 143,
+      "output_tokens": 7,
+      "latency_ms": 1246.3294010376558
+    },
+    {
+      "id": "Mercury_SC_406089",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 99,
+      "output_tokens": 7,
+      "latency_ms": 586.9941939599812
+    },
+    {
+      "id": "Mercury_LBS10302",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 129,
+      "output_tokens": 7,
+      "latency_ms": 586.2002270296216
+    },
+    {
+      "id": "Mercury_7041668",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 88,
+      "output_tokens": 7,
+      "latency_ms": 600.876220036298
+    },
+    {
+      "id": "Mercury_7212818",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 102,
+      "output_tokens": 7,
+      "latency_ms": 594.6748510468751
+    },
+    {
+      "id": "MCAS_2003_8_31",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 135,
+      "output_tokens": 7,
+      "latency_ms": 593.0311969714239
+    },
+    {
+      "id": "Mercury_SC_409241",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 107,
+      "output_tokens": 7,
+      "latency_ms": 594.6178520098329
+    },
+    {
+      "id": "Mercury_SC_409139",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 119,
+      "output_tokens": 7,
+      "latency_ms": 592.6407530205324
+    },
+    {
+      "id": "AKDE&ED_2008_4_35",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 97,
+      "output_tokens": 7,
+      "latency_ms": 593.7173160491511
+    },
+    {
+      "id": "Mercury_405387",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 109,
+      "output_tokens": 7,
+      "latency_ms": 592.3615680076182
+    },
+    {
+      "id": "Mercury_7142520",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 80,
+      "output_tokens": 7,
+      "latency_ms": 2004.7807379160076
+    },
+    {
+      "id": "MCAS_2003_8_29",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 114,
+      "output_tokens": 7,
+      "latency_ms": 609.8766449140385
+    },
+    {
+      "id": "TAKS_2009_5_14",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 96,
+      "output_tokens": 7,
+      "latency_ms": 610.5642740149051
+    },
+    {
+      "id": "Mercury_178325",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 105,
+      "output_tokens": 7,
+      "latency_ms": 610.7242211000994
+    },
+    {
+      "id": "Mercury_7268328",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 102,
+      "output_tokens": 7,
+      "latency_ms": 609.5865190727636
+    },
+    {
+      "id": "Mercury_178255",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 138,
+      "output_tokens": 7,
+      "latency_ms": 608.57975599356
+    },
+    {
+      "id": "NYSEDREGENTS_2008_8_36",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 103,
+      "output_tokens": 7,
+      "latency_ms": 610.9896869165823
+    },
+    {
+      "id": "Mercury_405804",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 65,
+      "output_tokens": 7,
+      "latency_ms": 1918.2537239976227
+    },
+    {
+      "id": "Mercury_7093958",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 84,
+      "output_tokens": 7,
+      "latency_ms": 608.9598989346996
+    },
+    {
+      "id": "Mercury_SC_405296",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 84,
+      "output_tokens": 7,
+      "latency_ms": 609.8268760833889
+    },
+    {
+      "id": "Mercury_400500",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 85,
+      "output_tokens": 7,
+      "latency_ms": 617.1572579769418
+    },
+    {
+      "id": "Mercury_7283833",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 76,
+      "output_tokens": 7,
+      "latency_ms": 611.5679380018264
+    },
+    {
+      "id": "Mercury_SC_402612",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 101,
+      "output_tokens": 7,
+      "latency_ms": 608.4639669861645
+    },
+    {
+      "id": "NYSEDREGENTS_2012_8_42",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 73,
+      "output_tokens": 7,
+      "latency_ms": 607.9222259577364
+    },
+    {
+      "id": "Mercury_7175875",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 109,
+      "output_tokens": 7,
+      "latency_ms": 609.9742939695716
+    },
+    {
+      "id": "NYSEDREGENTS_2010_8_35",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 116,
+      "output_tokens": 7,
+      "latency_ms": 612.5423419289291
+    },
+    {
+      "id": "Mercury_7029803",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 112,
+      "output_tokens": 7,
+      "latency_ms": 613.7785820756108
+    },
+    {
+      "id": "Mercury_7223160",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 106,
+      "output_tokens": 7,
+      "latency_ms": 613.7289330363274
+    },
+    {
+      "id": "NYSEDREGENTS_2013_8_34",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 116,
+      "output_tokens": 7,
+      "latency_ms": 612.9599049454555
+    },
+    {
+      "id": "Mercury_7216248",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 99,
+      "output_tokens": 7,
+      "latency_ms": 614.2517840489745
+    },
+    {
+      "id": "MDSA_2010_4_20",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 95,
+      "output_tokens": 7,
+      "latency_ms": 612.2027769451961
+    },
+    {
+      "id": "Mercury_7217298",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 86,
+      "output_tokens": 7,
+      "latency_ms": 613.6296449694782
+    },
+    {
+      "id": "ACTAAP_2010_5_1",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 139,
+      "output_tokens": 7,
+      "latency_ms": 612.9685150226578
+    },
+    {
+      "id": "Mercury_417118",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 122,
+      "output_tokens": 7,
+      "latency_ms": 615.5032539973035
+    },
+    {
+      "id": "TIMSS_2003_4_pg7",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 82,
+      "output_tokens": 7,
+      "latency_ms": 614.0019189333543
+    },
+    {
+      "id": "Mercury_7206938",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 111,
+      "output_tokens": 7,
+      "latency_ms": 614.8595550330356
+    },
+    {
+      "id": "Mercury_409115",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 151,
+      "output_tokens": 7,
+      "latency_ms": 1879.383312072605
+    },
+    {
+      "id": "Mercury_7025008",
+      "prediction": "C",
+      "answer": "A",
+      "correct": false,
+      "input_tokens": 122,
+      "output_tokens": 7,
+      "latency_ms": 582.6973940711468
+    },
+    {
+      "id": "Mercury_7093153",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 106,
+      "output_tokens": 7,
+      "latency_ms": 584.2659990303218
+    },
+    {
+      "id": "Mercury_SC_405341",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 107,
+      "output_tokens": 7,
+      "latency_ms": 585.5322080897167
+    },
+    {
+      "id": "MCAS_2013_8_29435",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 90,
+      "output_tokens": 7,
+      "latency_ms": 591.8966950848699
+    },
+    {
+      "id": "LEAP__5_10315",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 116,
+      "output_tokens": 7,
+      "latency_ms": 595.1028829440475
+    },
+    {
+      "id": "Mercury_SC_415453",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 90,
+      "output_tokens": 7,
+      "latency_ms": 602.7888390235603
+    },
+    {
+      "id": "Mercury_7218365",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 105,
+      "output_tokens": 7,
+      "latency_ms": 602.4052749853581
+    },
+    {
+      "id": "Mercury_7168823",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 141,
+      "output_tokens": 7,
+      "latency_ms": 601.8238350516185
+    },
+    {
+      "id": "Mercury_7064680",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 94,
+      "output_tokens": 7,
+      "latency_ms": 601.8045849632472
+    },
+    {
+      "id": "Mercury_7172270",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 130,
+      "output_tokens": 7,
+      "latency_ms": 600.8962200721726
+    },
+    {
+      "id": "Mercury_SC_401605",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 90,
+      "output_tokens": 7,
+      "latency_ms": 607.0091710425913
+    },
+    {
+      "id": "MCAS_2005_5_24",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 110,
+      "output_tokens": 7,
+      "latency_ms": 603.6209559533745
+    },
+    {
+      "id": "Mercury_7216300",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 87,
+      "output_tokens": 7,
+      "latency_ms": 602.5071139447391
+    },
+    {
+      "id": "MCAS_2004_8_3",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 78,
+      "output_tokens": 7,
+      "latency_ms": 602.4251250782982
+    },
+    {
+      "id": "Mercury_7075040",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 101,
+      "output_tokens": 7,
+      "latency_ms": 601.9895219942555
+    },
+    {
+      "id": "LEAP_2007_8_10417",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 147,
+      "output_tokens": 7,
+      "latency_ms": 601.2827439699322
+    },
+    {
+      "id": "Mercury_188528",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 81,
+      "output_tokens": 7,
+      "latency_ms": 607.2194169973955
+    },
+    {
+      "id": "Mercury_7182245",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 178,
+      "output_tokens": 7,
+      "latency_ms": 2557.12680099532
+    },
+    {
+      "id": "Mercury_SC_400579",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 90,
+      "output_tokens": 7,
+      "latency_ms": 603.0173259787261
+    },
+    {
+      "id": "MCAS_2010_8_12016",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 146,
+      "output_tokens": 7,
+      "latency_ms": 598.7924329238012
+    },
+    {
+      "id": "MCAS_2014_8_16",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 154,
+      "output_tokens": 7,
+      "latency_ms": 1281.3204160192981
+    },
+    {
+      "id": "NAEP_2005_4_S13+14",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 140,
+      "output_tokens": 7,
+      "latency_ms": 581.1336589977145
+    },
+    {
+      "id": "NYSEDREGENTS_2008_4_26",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 108,
+      "output_tokens": 7,
+      "latency_ms": 580.2400630200282
+    },
+    {
+      "id": "Mercury_7086608",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 80,
+      "output_tokens": 7,
+      "latency_ms": 576.0069610551
+    },
+    {
+      "id": "Mercury_7086695",
+      "prediction": "D",
+      "answer": "C",
+      "correct": false,
+      "input_tokens": 80,
+      "output_tokens": 7,
+      "latency_ms": 593.876873026602
+    },
+    {
+      "id": "Mercury_7150728",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 128,
+      "output_tokens": 7,
+      "latency_ms": 589.415215072222
+    },
+    {
+      "id": "VASoL_2009_5_30",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 83,
+      "output_tokens": 7,
+      "latency_ms": 592.1848299913108
+    },
+    {
+      "id": "Mercury_7017045",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 81,
+      "output_tokens": 7,
+      "latency_ms": 589.5860419841483
+    },
+    {
+      "id": "Mercury_7173583",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 119,
+      "output_tokens": 7,
+      "latency_ms": 591.2892139749601
+    },
+    {
+      "id": "Mercury_SC_405501",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 127,
+      "output_tokens": 7,
+      "latency_ms": 589.388855965808
+    },
+    {
+      "id": "TIMSS_1995_8_N4",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 97,
+      "output_tokens": 7,
+      "latency_ms": 591.4926719851792
+    },
+    {
+      "id": "Mercury_SC_401792",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 65,
+      "output_tokens": 7,
+      "latency_ms": 590.0469049811363
+    },
+    {
+      "id": "Mercury_7042648",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 76,
+      "output_tokens": 7,
+      "latency_ms": 591.8293059803545
+    },
+    {
+      "id": "LEAP__7_10352",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 143,
+      "output_tokens": 7,
+      "latency_ms": 590.9158409340307
+    },
+    {
+      "id": "Mercury_7189000",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 99,
+      "output_tokens": 7,
+      "latency_ms": 592.843948979862
+    },
+    {
+      "id": "Mercury_SC_401766",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 76,
+      "output_tokens": 7,
+      "latency_ms": 592.7836500341073
+    },
+    {
+      "id": "Mercury_SC_405937",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 94,
+      "output_tokens": 7,
+      "latency_ms": 592.6435330184177
+    },
+    {
+      "id": "CSZ20754",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 77,
+      "output_tokens": 7,
+      "latency_ms": 592.0782620087266
+    },
+    {
+      "id": "Mercury_SC_402164",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 90,
+      "output_tokens": 7,
+      "latency_ms": 591.1968660075217
+    },
+    {
+      "id": "NYSEDREGENTS_2013_8_42",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 110,
+      "output_tokens": 7,
+      "latency_ms": 588.9989009592682
+    },
+    {
+      "id": "Mercury_7016538",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 98,
+      "output_tokens": 7,
+      "latency_ms": 591.0921979229897
+    },
+    {
+      "id": "Mercury_7201740",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 116,
+      "output_tokens": 7,
+      "latency_ms": 590.1052639819682
+    },
+    {
+      "id": "Mercury_SC_415476",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 94,
+      "output_tokens": 7,
+      "latency_ms": 591.3180449279025
+    },
+    {
+      "id": "Mercury_SC_402282",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 76,
+      "output_tokens": 7,
+      "latency_ms": 589.8818479618058
+    },
+    {
+      "id": "Mercury_7041423",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 85,
+      "output_tokens": 7,
+      "latency_ms": 592.0572120230645
+    },
+    {
+      "id": "Mercury_417117",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 156,
+      "output_tokens": 7,
+      "latency_ms": 592.4189370125532
+    },
+    {
+      "id": "Mercury_407262",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 93,
+      "output_tokens": 7,
+      "latency_ms": 593.3185929898173
+    },
+    {
+      "id": "Mercury_7210455",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 108,
+      "output_tokens": 7,
+      "latency_ms": 590.137502993457
+    },
+    {
+      "id": "Mercury_7081725",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 126,
+      "output_tokens": 7,
+      "latency_ms": 590.7919830642641
+    },
+    {
+      "id": "TIMSS_1995_8_K18",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 96,
+      "output_tokens": 7,
+      "latency_ms": 590.130933909677
+    },
+    {
+      "id": "Mercury_7205870",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 136,
+      "output_tokens": 7,
+      "latency_ms": 591.2741950014606
+    },
+    {
+      "id": "Mercury_7013965",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 105,
+      "output_tokens": 7,
+      "latency_ms": 592.0329629443586
+    },
+    {
+      "id": "Mercury_7212678",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 121,
+      "output_tokens": 7,
+      "latency_ms": 593.4740599477664
+    },
+    {
+      "id": "Mercury_7026355",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 114,
+      "output_tokens": 7,
+      "latency_ms": 590.4295190703124
+    },
+    {
+      "id": "Mercury_405464",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 127,
+      "output_tokens": 7,
+      "latency_ms": 591.7178280651569
+    },
+    {
+      "id": "Mercury_7106628",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 93,
+      "output_tokens": 7,
+      "latency_ms": 591.6546689113602
+    },
+    {
+      "id": "Mercury_400877",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 90,
+      "output_tokens": 7,
+      "latency_ms": 599.1429180139676
+    },
+    {
+      "id": "Mercury_415093",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 201,
+      "output_tokens": 7,
+      "latency_ms": 587.9791979677975
+    },
+    {
+      "id": "ACTAAP_2014_5_8",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 128,
+      "output_tokens": 7,
+      "latency_ms": 586.4556720480323
+    },
+    {
+      "id": "Mercury_415083",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 92,
+      "output_tokens": 7,
+      "latency_ms": 585.5691869510338
+    },
+    {
+      "id": "Mercury_7009555",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 93,
+      "output_tokens": 7,
+      "latency_ms": 587.217431049794
+    },
+    {
+      "id": "Mercury_183890",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 84,
+      "output_tokens": 7,
+      "latency_ms": 585.6523859547451
+    },
+    {
+      "id": "Mercury_LBS11018",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 119,
+      "output_tokens": 7,
+      "latency_ms": 588.2410840131342
+    },
+    {
+      "id": "WASL_2005_8_12",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 158,
+      "output_tokens": 7,
+      "latency_ms": 587.3792379861698
+    },
+    {
+      "id": "MEAP_2005_8_45",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 137,
+      "output_tokens": 7,
+      "latency_ms": 587.4226279556751
+    },
+    {
+      "id": "TIMSS_2007_8_pg53",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 108,
+      "output_tokens": 7,
+      "latency_ms": 585.4098899289966
+    },
+    {
+      "id": "Mercury_SC_406836",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 136,
+      "output_tokens": 7,
+      "latency_ms": 585.7872240012512
+    },
+    {
+      "id": "Mercury_7215845",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 86,
+      "output_tokens": 7,
+      "latency_ms": 587.4769369838759
+    },
+    {
+      "id": "MEAP_2005_5_14",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 95,
+      "output_tokens": 7,
+      "latency_ms": 587.9334090277553
+    },
+    {
+      "id": "ACTAAP_2013_5_17",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 110,
+      "output_tokens": 7,
+      "latency_ms": 585.8773420332
+    },
+    {
+      "id": "AKDE&ED_2008_8_34",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 95,
+      "output_tokens": 7,
+      "latency_ms": 587.6095840940252
+    },
+    {
+      "id": "Mercury_SC_408763",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 95,
+      "output_tokens": 7,
+      "latency_ms": 586.6725590312853
+    },
+    {
+      "id": "Mercury_7005005",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 108,
+      "output_tokens": 7,
+      "latency_ms": 584.6079719485715
+    },
+    {
+      "id": "NYSEDREGENTS_2015_4_5",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 74,
+      "output_tokens": 7,
+      "latency_ms": 585.7262240024284
+    },
+    {
+      "id": "Mercury_SC_408631",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 131,
+      "output_tokens": 7,
+      "latency_ms": 589.7873289650306
+    },
+    {
+      "id": "Mercury_SC_400400",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 76,
+      "output_tokens": 7,
+      "latency_ms": 586.4827419864014
+    },
+    {
+      "id": "AKDE&ED_2008_8_1",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 107,
+      "output_tokens": 7,
+      "latency_ms": 585.5200079968199
+    },
+    {
+      "id": "Mercury_SC_407072",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 101,
+      "output_tokens": 7,
+      "latency_ms": 586.3184949848801
+    },
+    {
+      "id": "TIMSS_2003_8_pg85",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 83,
+      "output_tokens": 7,
+      "latency_ms": 586.2485269317403
+    },
+    {
+      "id": "Mercury_7012880",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 113,
+      "output_tokens": 7,
+      "latency_ms": 586.4192330045626
+    },
+    {
+      "id": "MEA_2016_8_15",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 116,
+      "output_tokens": 7,
+      "latency_ms": 599.5939910644665
+    },
+    {
+      "id": "Mercury_SC_401006",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 69,
+      "output_tokens": 7,
+      "latency_ms": 599.1617370164022
+    },
+    {
+      "id": "MCAS_2013_5_29411",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 79,
+      "output_tokens": 7,
+      "latency_ms": 597.7829800685868
+    },
+    {
+      "id": "Mercury_7014333",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 91,
+      "output_tokens": 7,
+      "latency_ms": 599.138938006945
+    },
+    {
+      "id": "Mercury_401426",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 116,
+      "output_tokens": 7,
+      "latency_ms": 599.7101189568639
+    },
+    {
+      "id": "ACTAAP_2008_5_10",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 105,
+      "output_tokens": 7,
+      "latency_ms": 600.1173519762233
+    },
+    {
+      "id": "ACTAAP_2014_7_5",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 89,
+      "output_tokens": 7,
+      "latency_ms": 599.6056710137054
+    },
+    {
+      "id": "Mercury_7143308",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 148,
+      "output_tokens": 7,
+      "latency_ms": 598.7145650433376
+    },
+    {
+      "id": "Mercury_7271670",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 92,
+      "output_tokens": 7,
+      "latency_ms": 598.6217760946602
+    },
+    {
+      "id": "Mercury_7159215",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 111,
+      "output_tokens": 7,
+      "latency_ms": 599.6239800006151
+    },
+    {
+      "id": "Mercury_SC_407572",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 75,
+      "output_tokens": 7,
+      "latency_ms": 599.8452759813517
+    },
+    {
+      "id": "MCAS_2001_5_2",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 110,
+      "output_tokens": 7,
+      "latency_ms": 597.151119960472
+    },
+    {
+      "id": "Mercury_7024395",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 146,
+      "output_tokens": 7,
+      "latency_ms": 601.7186760436743
+    },
+    {
+      "id": "Mercury_7029558",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 95,
+      "output_tokens": 7,
+      "latency_ms": 602.7307800250128
+    },
+    {
+      "id": "Mercury_7235638",
+      "prediction": "B",
+      "answer": "C",
+      "correct": false,
+      "input_tokens": 104,
+      "output_tokens": 7,
+      "latency_ms": 604.6040799701586
+    },
+    {
+      "id": "Mercury_7214498",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 76,
+      "output_tokens": 7,
+      "latency_ms": 602.2510379552841
+    },
+    {
+      "id": "Mercury_7099330",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 87,
+      "output_tokens": 7,
+      "latency_ms": 604.2518060421571
+    },
+    {
+      "id": "Mercury_7040985",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 95,
+      "output_tokens": 7,
+      "latency_ms": 601.4584100339562
+    },
+    {
+      "id": "NYSEDREGENTS_2015_8_29",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 78,
+      "output_tokens": 7,
+      "latency_ms": 603.032874991186
+    },
+    {
+      "id": "Mercury_7138460",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 97,
+      "output_tokens": 7,
+      "latency_ms": 602.7467199601233
+    },
+    {
+      "id": "Mercury_7136028",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 97,
+      "output_tokens": 7,
+      "latency_ms": 601.9798619672656
+    },
+    {
+      "id": "Mercury_7206430",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 120,
+      "output_tokens": 7,
+      "latency_ms": 602.4380750022829
+    },
+    {
+      "id": "Mercury_SC_400853",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 87,
+      "output_tokens": 7,
+      "latency_ms": 604.4795420020819
+    },
+    {
+      "id": "Mercury_185325",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 83,
+      "output_tokens": 7,
+      "latency_ms": 608.8795310351998
+    },
+    {
+      "id": "MCAS_2006_9_17-v1",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 147,
+      "output_tokens": 7,
+      "latency_ms": 602.0903799217194
+    },
+    {
+      "id": "MCAS_2005_8_7",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 116,
+      "output_tokens": 7,
+      "latency_ms": 602.5485129794106
+    },
+    {
+      "id": "Mercury_7168805",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 143,
+      "output_tokens": 7,
+      "latency_ms": 603.8781510433182
+    },
+    {
+      "id": "Mercury_SC_409266",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 81,
+      "output_tokens": 7,
+      "latency_ms": 603.4390690037981
+    },
+    {
+      "id": "Mercury_7216965",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 79,
+      "output_tokens": 7,
+      "latency_ms": 601.7425570171326
+    },
+    {
+      "id": "MCAS_1998_4_23",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 130,
+      "output_tokens": 7,
+      "latency_ms": 604.040008969605
+    },
+    {
+      "id": "Mercury_416505",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 122,
+      "output_tokens": 7,
+      "latency_ms": 603.7191840587184
+    },
+    {
+      "id": "Mercury_7221043",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 114,
+      "output_tokens": 7,
+      "latency_ms": 602.6880299905315
+    },
+    {
+      "id": "OHAT_2008_5_34",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 107,
+      "output_tokens": 7,
+      "latency_ms": 604.381853947416
+    },
+    {
+      "id": "Mercury_SC_LBS10392",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 97,
+      "output_tokens": 7,
+      "latency_ms": 604.5590009307489
+    },
+    {
+      "id": "Mercury_7189123",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 119,
+      "output_tokens": 7,
+      "latency_ms": 603.4375880844891
+    },
+    {
+      "id": "MEAP_2005_8_13",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 110,
+      "output_tokens": 7,
+      "latency_ms": 603.0093160225078
+    },
+    {
+      "id": "Mercury_SC_408042",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 97,
+      "output_tokens": 7,
+      "latency_ms": 603.2008829060942
+    },
+    {
+      "id": "Mercury_SC_416181",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 97,
+      "output_tokens": 7,
+      "latency_ms": 603.9481109473854
+    },
+    {
+      "id": "Mercury_LBS10933",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 128,
+      "output_tokens": 7,
+      "latency_ms": 602.6780520332977
+    },
+    {
+      "id": "NYSEDREGENTS_2015_4_29",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 79,
+      "output_tokens": 7,
+      "latency_ms": 601.2866130331531
+    },
+    {
+      "id": "Mercury_401433",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 84,
+      "output_tokens": 7,
+      "latency_ms": 601.7057170392945
+    },
+    {
+      "id": "ACTAAP_2011_5_8",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 93,
+      "output_tokens": 7,
+      "latency_ms": 605.6174640543759
+    },
+    {
+      "id": "Mercury_400811",
+      "prediction": "A",
+      "answer": "D",
+      "correct": false,
+      "input_tokens": 79,
+      "output_tokens": 7,
+      "latency_ms": 598.9714009920135
+    },
+    {
+      "id": "MDSA_2007_5_16",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 79,
+      "output_tokens": 7,
+      "latency_ms": 589.6009230054915
+    },
+    {
+      "id": "NYSEDREGENTS_2010_8_16",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 76,
+      "output_tokens": 7,
+      "latency_ms": 588.3268030593172
+    },
+    {
+      "id": "MCAS_2015_5_19",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 109,
+      "output_tokens": 7,
+      "latency_ms": 588.890724000521
+    },
+    {
+      "id": "VASoL_2009_3_8",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 74,
+      "output_tokens": 7,
+      "latency_ms": 588.7462559621781
+    },
+    {
+      "id": "Mercury_7252245",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 74,
+      "output_tokens": 7,
+      "latency_ms": 588.7500060489401
+    },
+    {
+      "id": "MEA_2013_8_8",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 113,
+      "output_tokens": 7,
+      "latency_ms": 588.7975048972294
+    },
+    {
+      "id": "Mercury_7206378",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 120,
+      "output_tokens": 7,
+      "latency_ms": 589.9627869948745
+    },
+    {
+      "id": "Mercury_7027160",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 94,
+      "output_tokens": 7,
+      "latency_ms": 591.3777239620686
+    },
+    {
+      "id": "Mercury_7186568",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 112,
+      "output_tokens": 7,
+      "latency_ms": 591.7417280143127
+    },
+    {
+      "id": "Mercury_415272",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 96,
+      "output_tokens": 7,
+      "latency_ms": 591.5965500753373
+    },
+    {
+      "id": "Mercury_416379",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 161,
+      "output_tokens": 7,
+      "latency_ms": 594.1869580419734
+    },
+    {
+      "id": "Mercury_SC_LBS11009",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 86,
+      "output_tokens": 7,
+      "latency_ms": 591.8193359393626
+    },
+    {
+      "id": "AIMS_2009_4_5",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 97,
+      "output_tokens": 7,
+      "latency_ms": 594.3926150212064
+    },
+    {
+      "id": "TAKS_2009_5_30",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 106,
+      "output_tokens": 7,
+      "latency_ms": 593.2090830756351
+    },
+    {
+      "id": "VASoL_2009_3_2",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 74,
+      "output_tokens": 7,
+      "latency_ms": 595.4925570404157
+    },
+    {
+      "id": "Mercury_416651",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 117,
+      "output_tokens": 7,
+      "latency_ms": 592.3512680456042
+    },
+    {
+      "id": "Mercury_7132020",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 69,
+      "output_tokens": 7,
+      "latency_ms": 593.8457238953561
+    },
+    {
+      "id": "LEAP_2000_8_4",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 104,
+      "output_tokens": 7,
+      "latency_ms": 594.1211290191859
+    },
+    {
+      "id": "MCAS_2004_5_33",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 132,
+      "output_tokens": 7,
+      "latency_ms": 596.3864930672571
+    },
+    {
+      "id": "Mercury_7086520",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 105,
+      "output_tokens": 7,
+      "latency_ms": 592.1183410100639
+    },
+    {
+      "id": "Mercury_SC_401798",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 97,
+      "output_tokens": 7,
+      "latency_ms": 592.5875140819699
+    },
+    {
+      "id": "Mercury_7016765",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 92,
+      "output_tokens": 7,
+      "latency_ms": 592.5438550766557
+    },
+    {
+      "id": "Mercury_7223370",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 85,
+      "output_tokens": 7,
+      "latency_ms": 593.0492359912023
+    },
+    {
+      "id": "Mercury_7234360",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 106,
+      "output_tokens": 7,
+      "latency_ms": 592.0812119729817
+    },
+    {
+      "id": "Mercury_7221988",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 96,
+      "output_tokens": 7,
+      "latency_ms": 597.1475909464061
+    },
+    {
+      "id": "Mercury_184205",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 111,
+      "output_tokens": 7,
+      "latency_ms": 593.7511160736904
+    },
+    {
+      "id": "MEA_2016_8_12",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 82,
+      "output_tokens": 7,
+      "latency_ms": 595.4125879798084
+    },
+    {
+      "id": "Mercury_SC_408547",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 116,
+      "output_tokens": 7,
+      "latency_ms": 593.7293559545651
+    },
+    {
+      "id": "Mercury_SC_408748",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 117,
+      "output_tokens": 7,
+      "latency_ms": 621.7879429459572
+    },
+    {
+      "id": "Mercury_SC_415457",
+      "prediction": "B",
+      "answer": "D",
+      "correct": false,
+      "input_tokens": 76,
+      "output_tokens": 7,
+      "latency_ms": 610.6828419724479
+    },
+    {
+      "id": "Mercury_SC_405885",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 107,
+      "output_tokens": 7,
+      "latency_ms": 597.4530749954283
+    },
+    {
+      "id": "Mercury_7013948",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 100,
+      "output_tokens": 7,
+      "latency_ms": 596.520341001451
+    },
+    {
+      "id": "Mercury_7185343",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 148,
+      "output_tokens": 7,
+      "latency_ms": 596.5921990573406
+    },
+    {
+      "id": "Mercury_SC_410963",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 118,
+      "output_tokens": 7,
+      "latency_ms": 596.539789927192
+    },
+    {
+      "id": "Mercury_401699",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 72,
+      "output_tokens": 7,
+      "latency_ms": 597.5193940103054
+    },
+    {
+      "id": "Mercury_SC_416459",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 76,
+      "output_tokens": 7,
+      "latency_ms": 597.35815692693
+    },
+    {
+      "id": "Mercury_SC_408657",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 98,
+      "output_tokens": 7,
+      "latency_ms": 599.2214669240639
+    },
+    {
+      "id": "Mercury_7171728",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 90,
+      "output_tokens": 7,
+      "latency_ms": 597.5816629361361
+    },
+    {
+      "id": "MSA_2012_5_2",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 93,
+      "output_tokens": 7,
+      "latency_ms": 596.6327090281993
+    },
+    {
+      "id": "AKDE&ED_2008_4_26",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 101,
+      "output_tokens": 7,
+      "latency_ms": 595.9370799828321
+    },
+    {
+      "id": "MCAS_2000_8_22",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 130,
+      "output_tokens": 7,
+      "latency_ms": 597.0242420444265
+    },
+    {
+      "id": "Mercury_SC_408324",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 102,
+      "output_tokens": 7,
+      "latency_ms": 596.3545930571854
+    },
+    {
+      "id": "Mercury_7086748",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 77,
+      "output_tokens": 7,
+      "latency_ms": 598.1179750524461
+    },
+    {
+      "id": "Mercury_SC_LBS10597",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 75,
+      "output_tokens": 7,
+      "latency_ms": 596.6118290089071
+    },
+    {
+      "id": "Mercury_179025",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 80,
+      "output_tokens": 7,
+      "latency_ms": 599.6183700626716
+    },
+    {
+      "id": "NYSEDREGENTS_2008_8_17",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 107,
+      "output_tokens": 7,
+      "latency_ms": 597.2387380897999
+    },
+    {
+      "id": "MEA_2016_5_4",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 152,
+      "output_tokens": 7,
+      "latency_ms": 596.8376250239089
+    },
+    {
+      "id": "Mercury_7038028",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 94,
+      "output_tokens": 7,
+      "latency_ms": 596.7998459236696
+    },
+    {
+      "id": "Mercury_7227815",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 107,
+      "output_tokens": 7,
+      "latency_ms": 597.4672749871388
+    },
+    {
+      "id": "ACTAAP_2014_7_3",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 124,
+      "output_tokens": 7,
+      "latency_ms": 595.4367079539225
+    },
+    {
+      "id": "Mercury_7159303",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 127,
+      "output_tokens": 7,
+      "latency_ms": 596.4960909914225
+    },
+    {
+      "id": "MCAS_2003_8_21",
+      "prediction": "D",
+      "answer": "B",
+      "correct": false,
+      "input_tokens": 105,
+      "output_tokens": 7,
+      "latency_ms": 596.3534630136564
+    },
+    {
+      "id": "MEA_2011_8_13",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 137,
+      "output_tokens": 7,
+      "latency_ms": 598.7300050910562
+    },
+    {
+      "id": "Mercury_7234378",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 112,
+      "output_tokens": 7,
+      "latency_ms": 599.7670379001647
+    },
+    {
+      "id": "TIMSS_2011_8_pg15",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 171,
+      "output_tokens": 7,
+      "latency_ms": 1275.4518908914179
+    },
+    {
+      "id": "MDSA_2007_8_42",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 122,
+      "output_tokens": 7,
+      "latency_ms": 588.7026470154524
+    },
+    {
+      "id": "MCAS_2006_9_1",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 123,
+      "output_tokens": 7,
+      "latency_ms": 615.3379959287122
+    },
+    {
+      "id": "Mercury_7056298",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 117,
+      "output_tokens": 7,
+      "latency_ms": 620.4148549586535
+    },
+    {
+      "id": "Mercury_7218820",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 132,
+      "output_tokens": 7,
+      "latency_ms": 614.240834955126
+    },
+    {
+      "id": "Mercury_7116235",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 99,
+      "output_tokens": 7,
+      "latency_ms": 605.2909190766513
+    },
+    {
+      "id": "AIMS_2008_4_5",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 114,
+      "output_tokens": 7,
+      "latency_ms": 607.4721229961142
+    },
+    {
+      "id": "Mercury_7188528",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 108,
+      "output_tokens": 7,
+      "latency_ms": 606.4231999916956
+    },
+    {
+      "id": "VASoL_2007_3_1",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 80,
+      "output_tokens": 7,
+      "latency_ms": 604.9856140743941
+    },
+    {
+      "id": "NAEP_2000_4_S12+3",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 71,
+      "output_tokens": 7,
+      "latency_ms": 605.964039103128
+    },
+    {
+      "id": "Mercury_409295",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 127,
+      "output_tokens": 7,
+      "latency_ms": 593.7512450618669
+    },
+    {
+      "id": "Mercury_SC_400708",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 104,
+      "output_tokens": 7,
+      "latency_ms": 595.6506240181625
+    },
+    {
+      "id": "Mercury_SC_407417",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 79,
+      "output_tokens": 7,
+      "latency_ms": 595.6514939898625
+    },
+    {
+      "id": "NYSEDREGENTS_2008_8_30",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 110,
+      "output_tokens": 7,
+      "latency_ms": 604.6866190154105
+    },
+    {
+      "id": "VASoL_2007_5_22",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 113,
+      "output_tokens": 7,
+      "latency_ms": 598.2286729849875
+    },
+    {
+      "id": "Mercury_7106593",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 116,
+      "output_tokens": 7,
+      "latency_ms": 599.033150007017
+    },
+    {
+      "id": "Mercury_SC_402103",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 97,
+      "output_tokens": 7,
+      "latency_ms": 600.804511923343
+    },
+    {
+      "id": "Mercury_SC_405928",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 92,
+      "output_tokens": 7,
+      "latency_ms": 601.9186740741134
+    },
+    {
+      "id": "Mercury_189070",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 110,
+      "output_tokens": 7,
+      "latency_ms": 600.6683240411803
+    },
+    {
+      "id": "Mercury_SC_400590",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 89,
+      "output_tokens": 7,
+      "latency_ms": 600.2653400646523
+    },
+    {
+      "id": "Mercury_7005880",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 111,
+      "output_tokens": 7,
+      "latency_ms": 604.0153099456802
+    },
+    {
+      "id": "Mercury_400884",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 94,
+      "output_tokens": 7,
+      "latency_ms": 601.162745966576
+    },
+    {
+      "id": "Mercury_7200340",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 114,
+      "output_tokens": 7,
+      "latency_ms": 598.2133430661634
+    },
+    {
+      "id": "Mercury_7099190",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 104,
+      "output_tokens": 7,
+      "latency_ms": 601.5904189553112
+    },
+    {
+      "id": "TAKS_2009_5_25",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 102,
+      "output_tokens": 7,
+      "latency_ms": 599.0580890793353
+    },
+    {
+      "id": "Mercury_7270358",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 126,
+      "output_tokens": 7,
+      "latency_ms": 600.6505530094728
+    },
+    {
+      "id": "MCAS_8_2015_18",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 88,
+      "output_tokens": 7,
+      "latency_ms": 602.3042070446536
+    },
+    {
+      "id": "Mercury_SC_401661",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 83,
+      "output_tokens": 7,
+      "latency_ms": 600.0882730586454
+    },
+    {
+      "id": "Mercury_7247013",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 112,
+      "output_tokens": 7,
+      "latency_ms": 601.0656669968739
+    },
+    {
+      "id": "MCAS_2014_5_15",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 121,
+      "output_tokens": 7,
+      "latency_ms": 598.5438380157575
+    },
+    {
+      "id": "Mercury_184975",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 86,
+      "output_tokens": 7,
+      "latency_ms": 602.5106839369982
+    },
+    {
+      "id": "Mercury_415086",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 118,
+      "output_tokens": 7,
+      "latency_ms": 599.7342589544132
+    },
+    {
+      "id": "CSZ10358",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 70,
+      "output_tokens": 7,
+      "latency_ms": 599.0871289977804
+    },
+    {
+      "id": "Mercury_7212870",
+      "prediction": "B",
+      "answer": "D",
+      "correct": false,
+      "input_tokens": 83,
+      "output_tokens": 7,
+      "latency_ms": 602.0659109344706
+    },
+    {
+      "id": "MCAS_2006_9_30",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 95,
+      "output_tokens": 7,
+      "latency_ms": 601.2802529148757
+    },
+    {
+      "id": "Mercury_409114",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 124,
+      "output_tokens": 7,
+      "latency_ms": 601.1828959453851
+    },
+    {
+      "id": "Mercury_SC_401666",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 96,
+      "output_tokens": 7,
+      "latency_ms": 601.3171829981729
+    },
+    {
+      "id": "MSA_2012_5_15",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 209,
+      "output_tokens": 7,
+      "latency_ms": 1912.531825946644
+    },
+    {
+      "id": "Mercury_SC_401272",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 78,
+      "output_tokens": 7,
+      "latency_ms": 609.8899439675733
+    },
+    {
+      "id": "Mercury_401014",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 123,
+      "output_tokens": 7,
+      "latency_ms": 604.4620219618082
+    },
+    {
+      "id": "Mercury_7131530",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 174,
+      "output_tokens": 7,
+      "latency_ms": 601.7935749841854
+    },
+    {
+      "id": "AKDE&ED_2008_8_40",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 126,
+      "output_tokens": 7,
+      "latency_ms": 609.0812679613009
+    },
+    {
+      "id": "MEA_2014_8_10",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 91,
+      "output_tokens": 7,
+      "latency_ms": 601.3355429749936
+    },
+    {
+      "id": "Mercury_7043068",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 134,
+      "output_tokens": 7,
+      "latency_ms": 601.0708870599046
+    },
+    {
+      "id": "NCEOGA_2013_5_20",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 79,
+      "output_tokens": 7,
+      "latency_ms": 600.7776010083035
+    },
+    {
+      "id": "Mercury_7071523",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 92,
+      "output_tokens": 7,
+      "latency_ms": 601.1343860300258
+    },
+    {
+      "id": "MCAS_2006_8_24",
+      "prediction": "D",
+      "answer": "A",
+      "correct": false,
+      "input_tokens": 165,
+      "output_tokens": 7,
+      "latency_ms": 603.5666359821334
+    },
+    {
+      "id": "Mercury_SC_408706",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 81,
+      "output_tokens": 7,
+      "latency_ms": 602.38345596008
+    },
+    {
+      "id": "TIMSS_2007_8_pg109",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 88,
+      "output_tokens": 7,
+      "latency_ms": 602.3711659945548
+    },
+    {
+      "id": "NCEOGA_2013_5_9",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 75,
+      "output_tokens": 7,
+      "latency_ms": 600.4358669742942
+    },
+    {
+      "id": "Mercury_401428",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 106,
+      "output_tokens": 7,
+      "latency_ms": 600.6346840877086
+    },
+    {
+      "id": "VASoL_2009_3_23",
+      "prediction": "D",
+      "answer": "D",
+      "correct": true,
+      "input_tokens": 99,
+      "output_tokens": 7,
+      "latency_ms": 601.654188008979
+    },
+    {
+      "id": "Mercury_SC_408358",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 116,
+      "output_tokens": 7,
+      "latency_ms": 603.8469619816169
+    },
+    {
+      "id": "Mercury_7116288",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 100,
+      "output_tokens": 7,
+      "latency_ms": 597.4075170233846
+    },
+    {
+      "id": "MCAS_2005_9_17",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 110,
+      "output_tokens": 7,
+      "latency_ms": 601.2474739691243
+    },
+    {
+      "id": "Mercury_7210245",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 100,
+      "output_tokens": 7,
+      "latency_ms": 600.9288289351389
+    },
+    {
+      "id": "Mercury_7188195",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 122,
+      "output_tokens": 7,
+      "latency_ms": 597.7501700399444
+    },
+    {
+      "id": "Mercury_416230",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 131,
+      "output_tokens": 7,
+      "latency_ms": 596.6735680121928
+    },
+    {
+      "id": "Mercury_7222460",
+      "prediction": "A",
+      "answer": "A",
+      "correct": true,
+      "input_tokens": 160,
+      "output_tokens": 7,
+      "latency_ms": 599.0774689707905
+    },
+    {
+      "id": "Mercury_SC_401357",
+      "prediction": "B",
+      "answer": "B",
+      "correct": true,
+      "input_tokens": 74,
+      "output_tokens": 7,
+      "latency_ms": 597.6814519381151
+    },
+    {
+      "id": "Mercury_404097",
+      "prediction": "C",
+      "answer": "C",
+      "correct": true,
+      "input_tokens": 79,
+      "output_tokens": 7,
+      "latency_ms": 601.8589739687741
+    }
+  ]
+}

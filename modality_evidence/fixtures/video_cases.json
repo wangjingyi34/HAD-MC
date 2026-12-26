@@ -1,0 +1,395 @@
+{
+  "seed": 2026121604,
+  "fps": 4,
+  "frames": 16,
+  "resolution": [
+    224,
+    224
+  ],
+  "cases": [
+    {
+      "id": "appearance-2-2",
+      "category": "appearance",
+      "video": "appearance-2-2.mp4",
+      "sha256": "cbce4cd291017224d7be0fe0b548c5219f402b70363b4654bcfff2bce6a8ebef",
+      "prompt": "In which corner does the white circle appear near the end?\nA. bottom-right\nB. top-right\nC. bottom-left\nD. top-left",
+      "answer": "C"
+    },
+    {
+      "id": "count-2-1",
+      "category": "count",
+      "video": "count-2-1.mp4",
+      "sha256": "49644c372ce9e34cd853fb27a6801d96ae849d06c3ad572022d31a78f64f44ae",
+      "prompt": "How many white diamonds are visible together in the clip?\nA. one\nB. three\nC. four\nD. two",
+      "answer": "D"
+    },
+    {
+      "id": "change-2-2",
+      "category": "change",
+      "video": "change-2-2.mp4",
+      "sha256": "8f79fbb0eebd4ab6a5569333a26e61439a5f43dc580df7251dab37bdb85ecb20",
+      "prompt": "What color is the disk in the last part of the clip, after its color changes?\nA. red\nB. green\nC. yellow\nD. blue",
+      "answer": "D"
+    },
+    {
+      "id": "count-1-0",
+      "category": "count",
+      "video": "count-1-0.mp4",
+      "sha256": "76a74052e9da67b704b505984ad718318a734bd68a0bdf85d5378e51482e1ce0",
+      "prompt": "How many white diamonds are visible together in the clip?\nA. one\nB. four\nC. two\nD. three",
+      "answer": "A"
+    },
+    {
+      "id": "motion-1-0",
+      "category": "motion",
+      "video": "motion-1-0.mp4",
+      "sha256": "abd070c577e7c26bb6d7b229092c628bbef57ef5646582540d6fd9193f5ef25a",
+      "prompt": "In which direction does the bright circle move across the clip?\nA. up\nB. left\nC. down\nD. right",
+      "answer": "B"
+    },
+    {
+      "id": "motion-2-2",
+      "category": "motion",
+      "video": "motion-2-2.mp4",
+      "sha256": "07a13e4205bf97aba84bd1b4e35bbfab4e397d9bfd26d81024340ec010f3087b",
+      "prompt": "In which direction does the bright circle move across the clip?\nA. left\nB. up\nC. right\nD. down",
+      "answer": "B"
+    },
+    {
+      "id": "count-0-3",
+      "category": "count",
+      "video": "count-0-3.mp4",
+      "sha256": "e5a09c069d64da5bad3b6029fecd7681ca3dab5253724ca7a5ce631103642a9e",
+      "prompt": "How many white diamonds are visible together in the clip?\nA. four\nB. one\nC. three\nD. two",
+      "answer": "A"
+    },
+    {
+      "id": "change-2-0",
+      "category": "change",
+      "video": "change-2-0.mp4",
+      "sha256": "f465a77ce4a99c939740151f4c8d5379cf67c14708eabc9cf3be96475d96bdb8",
+      "prompt": "What color is the disk in the last part of the clip, after its color changes?\nA. blue\nB. red\nC. yellow\nD. green",
+      "answer": "B"
+    },
+    {
+      "id": "count-0-1",
+      "category": "count",
+      "video": "count-0-1.mp4",
+      "sha256": "49644c372ce9e34cd853fb27a6801d96ae849d06c3ad572022d31a78f64f44ae",
+      "prompt": "How many white diamonds are visible together in the clip?\nA. one\nB. four\nC. two\nD. three",
+      "answer": "C"
+    },
+    {
+      "id": "change-2-3",
+      "category": "change",
+      "video": "change-2-3.mp4",
+      "sha256": "56bd578bf35bc1267a88d198e81c8c6e5c3a2597697506c8b9a0f293e416fe87",
+      "prompt": "What color is the disk in the last part of the clip, after its color changes?\nA. blue\nB. yellow\nC. red\nD. green",
+      "answer": "B"
+    },
+    {
+      "id": "motion-0-0",
+      "category": "motion",
+      "video": "motion-0-0.mp4",
+      "sha256": "f25c5a478571058b4983ba537fdb8f26e7a9e0ec30256b7a9b07fd401b08c39f",
+      "prompt": "In which direction does the bright circle move across the clip?\nA. up\nB. left\nC. down\nD. right",
+      "answer": "B"
+    },
+    {
+      "id": "change-2-1",
+      "category": "change",
+      "video": "change-2-1.mp4",
+      "sha256": "fdf151b5e8d61a3a000e60c1be3afc6ab8f52a43802abccf0f3714f34ce2726f",
+      "prompt": "What color is the disk in the last part of the clip, after its color changes?\nA. red\nB. yellow\nC. green\nD. blue",
+      "answer": "C"
+    },
+    {
+      "id": "motion-2-1",
+      "category": "motion",
+      "video": "motion-2-1.mp4",
+      "sha256": "f8a253d12f02bd9fb1b04f0312cfc15aed6fe32f3f78896a58a553a68f11774d",
+      "prompt": "In which direction does the bright circle move across the clip?\nA. left\nB. right\nC. up\nD. down",
+      "answer": "B"
+    },
+    {
+      "id": "change-1-0",
+      "category": "change",
+      "video": "change-1-0.mp4",
+      "sha256": "f465a77ce4a99c939740151f4c8d5379cf67c14708eabc9cf3be96475d96bdb8",
+      "prompt": "What color is the disk in the last part of the clip, after its color changes?\nA. blue\nB. red\nC. green\nD. yellow",
+      "answer": "B"
+    },
+    {
+      "id": "appearance-0-1",
+      "category": "appearance",
+      "video": "appearance-0-1.mp4",
+      "sha256": "edf9419d2b32b60a18f04fc3ca3d4271bc3589d22dd15d68724eb03e98341fb8",
+      "prompt": "In which corner does the white circle appear near the end?\nA. bottom-left\nB. top-right\nC. top-left\nD. bottom-right",
+      "answer": "B"
+    },
+    {
+      "id": "count-0-2",
+      "category": "count",
+      "video": "count-0-2.mp4",
+      "sha256": "ed5ebfde3ca313d18c0f285f3b4d037d1bd1550030aaeb4eae9ce51393d9fb9e",
+      "prompt": "How many white diamonds are visible together in the clip?\nA. two\nB. three\nC. one\nD. four",
+      "answer": "B"
+    },
+    {
+      "id": "appearance-2-1",
+      "category": "appearance",
+      "video": "appearance-2-1.mp4",
+      "sha256": "edf9419d2b32b60a18f04fc3ca3d4271bc3589d22dd15d68724eb03e98341fb8",
+      "prompt": "In which corner does the white circle appear near the end?\nA. top-right\nB. bottom-left\nC. top-left\nD. bottom-right",
+      "answer": "A"
+    },
+    {
+      "id": "motion-2-3",
+      "category": "motion",
+      "video": "motion-2-3.mp4",
+      "sha256": "1d0d6312cd26836de97c2220e3358afee5bf29a13c1b2ca977b69b7fa27a277a",
+      "prompt": "In which direction does the bright circle move across the clip?\nA. left\nB. up\nC. right\nD. down",
+      "answer": "D"
+    },
+    {
+      "id": "change-1-3",
+      "category": "change",
+      "video": "change-1-3.mp4",
+      "sha256": "dacf85f6629a594ddeb4b7b9f507c35cc10fdf8e731f050d66e67c25e60cc75b",
+      "prompt": "What color is the disk in the last part of the clip, after its color changes?\nA. green\nB. yellow\nC. red\nD. blue",
+      "answer": "B"
+    },
+    {
+      "id": "appearance-1-1",
+      "category": "appearance",
+      "video": "appearance-1-1.mp4",
+      "sha256": "edf9419d2b32b60a18f04fc3ca3d4271bc3589d22dd15d68724eb03e98341fb8",
+      "prompt": "In which corner does the white circle appear near the end?\nA. top-right\nB. top-left\nC. bottom-right\nD. bottom-left",
+      "answer": "A"
+    },
+    {
+      "id": "count-1-3",
+      "category": "count",
+      "video": "count-1-3.mp4",
+      "sha256": "e5a09c069d64da5bad3b6029fecd7681ca3dab5253724ca7a5ce631103642a9e",
+      "prompt": "How many white diamonds are visible together in the clip?\nA. four\nB. one\nC. two\nD. three",
+      "answer": "A"
+    },
+    {
+      "id": "change-0-3",
+      "category": "change",
+      "video": "change-0-3.mp4",
+      "sha256": "e1a3bee56e24939a96a403c92bcf29c6452c9f38996d3d7e978b9a43f42c1a4b",
+      "prompt": "What color is the disk in the last part of the clip, after its color changes?\nA. yellow\nB. red\nC. green\nD. blue",
+      "answer": "A"
+    },
+    {
+      "id": "appearance-1-0",
+      "category": "appearance",
+      "video": "appearance-1-0.mp4",
+      "sha256": "bc475e6e0875d756c8be1155e61c240d201d8af21357e421998378c859cd4436",
+      "prompt": "In which corner does the white circle appear near the end?\nA. bottom-right\nB. bottom-left\nC. top-left\nD. top-right",
+      "answer": "C"
+    },
+    {
+      "id": "motion-0-1",
+      "category": "motion",
+      "video": "motion-0-1.mp4",
+      "sha256": "2bb35bece0b7477d8577e48a0530a4b0ce4af3ea1cd4c11a7885aa189afd1e9a",
+      "prompt": "In which direction does the bright circle move across the clip?\nA. up\nB. left\nC. right\nD. down",
+      "answer": "C"
+    },
+    {
+      "id": "change-1-1",
+      "category": "change",
+      "video": "change-1-1.mp4",
+      "sha256": "4dad78b32368dc13edffc2bd4c6ba10f1d036727db2ab396c8bcc663429aebfb",
+      "prompt": "What color is the disk in the last part of the clip, after its color changes?\nA. yellow\nB. red\nC. green\nD. blue",
+      "answer": "C"
+    },
+    {
+      "id": "motion-1-1",
+      "category": "motion",
+      "video": "motion-1-1.mp4",
+      "sha256": "f8a253d12f02bd9fb1b04f0312cfc15aed6fe32f3f78896a58a553a68f11774d",
+      "prompt": "In which direction does the bright circle move across the clip?\nA. up\nB. down\nC. left\nD. right",
+      "answer": "D"
+    },
+    {
+      "id": "motion-2-0",
+      "category": "motion",
+      "video": "motion-2-0.mp4",
+      "sha256": "abd070c577e7c26bb6d7b229092c628bbef57ef5646582540d6fd9193f5ef25a",
+      "prompt": "In which direction does the bright circle move across the clip?\nA. up\nB. right\nC. down\nD. left",
+      "answer": "D"
+    },
+    {
+      "id": "motion-1-2",
+      "category": "motion",
+      "video": "motion-1-2.mp4",
+      "sha256": "40ec2d87ae9299cbda45dad3f83c033d2df1422f34ff648cd891f930f967f524",
+      "prompt": "In which direction does the bright circle move across the clip?\nA. left\nB. down\nC. up\nD. right",
+      "answer": "C"
+    },
+    {
+      "id": "count-1-2",
+      "category": "count",
+      "video": "count-1-2.mp4",
+      "sha256": "142f33dbac5ff2580077598f3d207e682285bd2435e541c92197d271a76e878d",
+      "prompt": "How many white diamonds are visible together in the clip?\nA. four\nB. one\nC. two\nD. three",
+      "answer": "D"
+    },
+    {
+      "id": "motion-1-3",
+      "category": "motion",
+      "video": "motion-1-3.mp4",
+      "sha256": "eef5f5014b82aa8dc2e7d4abe9a40a065b72d69740240515eaf2e0736ee305ff",
+      "prompt": "In which direction does the bright circle move across the clip?\nA. right\nB. down\nC. left\nD. up",
+      "answer": "B"
+    },
+    {
+      "id": "appearance-1-3",
+      "category": "appearance",
+      "video": "appearance-1-3.mp4",
+      "sha256": "b2d08b5bd29f216598a59d609339a497c99cd4661438723d40c82c7dadac9b15",
+      "prompt": "In which corner does the white circle appear near the end?\nA. bottom-right\nB. top-left\nC. top-right\nD. bottom-left",
+      "answer": "A"
+    },
+    {
+      "id": "count-0-0",
+      "category": "count",
+      "video": "count-0-0.mp4",
+      "sha256": "b0c2c0b1a20224e6acf09d9c5b8c3ed30b3aea5e621bb800cbd0ce32c2c01877",
+      "prompt": "How many white diamonds are visible together in the clip?\nA. two\nB. four\nC. one\nD. three",
+      "answer": "C"
+    },
+    {
+      "id": "motion-0-2",
+      "category": "motion",
+      "video": "motion-0-2.mp4",
+      "sha256": "07a13e4205bf97aba84bd1b4e35bbfab4e397d9bfd26d81024340ec010f3087b",
+      "prompt": "In which direction does the bright circle move across the clip?\nA. down\nB. up\nC. left\nD. right",
+      "answer": "B"
+    },
+    {
+      "id": "change-0-2",
+      "category": "change",
+      "video": "change-0-2.mp4",
+      "sha256": "0858df409cf99173621a152ae378b72b28fcbc6620c1bf7b628e6ceb315a0c47",
+      "prompt": "What color is the disk in the last part of the clip, after its color changes?\nA. yellow\nB. blue\nC. red\nD. green",
+      "answer": "B"
+    },
+    {
+      "id": "count-2-3",
+      "category": "count",
+      "video": "count-2-3.mp4",
+      "sha256": "e5a09c069d64da5bad3b6029fecd7681ca3dab5253724ca7a5ce631103642a9e",
+      "prompt": "How many white diamonds are visible together in the clip?\nA. three\nB. one\nC. four\nD. two",
+      "answer": "C"
+    },
+    {
+      "id": "motion-0-3",
+      "category": "motion",
+      "video": "motion-0-3.mp4",
+      "sha256": "b1913c70ad73ea41b69c23969f6e602bfdef05e4f2e196669838a6012dbf0c1e",
+      "prompt": "In which direction does the bright circle move across the clip?\nA. right\nB. up\nC. down\nD. left",
+      "answer": "C"
+    },
+    {
+      "id": "appearance-0-0",
+      "category": "appearance",
+      "video": "appearance-0-0.mp4",
+      "sha256": "bc475e6e0875d756c8be1155e61c240d201d8af21357e421998378c859cd4436",
+      "prompt": "In which corner does the white circle appear near the end?\nA. top-left\nB. bottom-right\nC. bottom-left\nD. top-right",
+      "answer": "A"
+    },
+    {
+      "id": "change-1-2",
+      "category": "change",
+      "video": "change-1-2.mp4",
+      "sha256": "8f79fbb0eebd4ab6a5569333a26e61439a5f43dc580df7251dab37bdb85ecb20",
+      "prompt": "What color is the disk in the last part of the clip, after its color changes?\nA. red\nB. green\nC. yellow\nD. blue",
+      "answer": "D"
+    },
+    {
+      "id": "count-2-0",
+      "category": "count",
+      "video": "count-2-0.mp4",
+      "sha256": "b0c2c0b1a20224e6acf09d9c5b8c3ed30b3aea5e621bb800cbd0ce32c2c01877",
+      "prompt": "How many white diamonds are visible together in the clip?\nA. four\nB. three\nC. two\nD. one",
+      "answer": "D"
+    },
+    {
+      "id": "appearance-1-2",
+      "category": "appearance",
+      "video": "appearance-1-2.mp4",
+      "sha256": "cbce4cd291017224d7be0fe0b548c5219f402b70363b4654bcfff2bce6a8ebef",
+      "prompt": "In which corner does the white circle appear near the end?\nA. top-left\nB. top-right\nC. bottom-right\nD. bottom-left",
+      "answer": "D"
+    },
+    {
+      "id": "appearance-2-3",
+      "category": "appearance",
+      "video": "appearance-2-3.mp4",
+      "sha256": "b2d08b5bd29f216598a59d609339a497c99cd4661438723d40c82c7dadac9b15",
+      "prompt": "In which corner does the white circle appear near the end?\nA. bottom-left\nB. top-right\nC. top-left\nD. bottom-right",
+      "answer": "D"
+    },
+    {
+      "id": "change-0-0",
+      "category": "change",
+      "video": "change-0-0.mp4",
+      "sha256": "c97f72b08b428dd12b32fe9aaa481847da73692446b21c182f30114b678459cb",
+      "prompt": "What color is the disk in the last part of the clip, after its color changes?\nA. yellow\nB. green\nC. blue\nD. red",
+      "answer": "D"
+    },
+    {
+      "id": "appearance-2-0",
+      "category": "appearance",
+      "video": "appearance-2-0.mp4",
+      "sha256": "bc475e6e0875d756c8be1155e61c240d201d8af21357e421998378c859cd4436",
+      "prompt": "In which corner does the white circle appear near the end?\nA. bottom-right\nB. bottom-left\nC. top-right\nD. top-left",
+      "answer": "D"
+    },
+    {
+      "id": "count-2-2",
+      "category": "count",
+      "video": "count-2-2.mp4",
+      "sha256": "9dc26bd1f758459591e1715b1086c23fcf43b5ee79dfff34d0ce0588c70b0594",
+      "prompt": "How many white diamonds are visible together in the clip?\nA. four\nB. one\nC. two\nD. three",
+      "answer": "D"
+    },
+    {
+      "id": "appearance-0-2",
+      "category": "appearance",
+      "video": "appearance-0-2.mp4",
+      "sha256": "cbce4cd291017224d7be0fe0b548c5219f402b70363b4654bcfff2bce6a8ebef",
+      "prompt": "In which corner does the white circle appear near the end?\nA. bottom-right\nB. bottom-left\nC. top-right\nD. top-left",
+      "answer": "B"
+    },
+    {
+      "id": "count-1-1",
+      "category": "count",
+      "video": "count-1-1.mp4",
+      "sha256": "49644c372ce9e34cd853fb27a6801d96ae849d06c3ad572022d31a78f64f44ae",
+      "prompt": "How many white diamonds are visible together in the clip?\nA. four\nB. one\nC. three\nD. two",
+      "answer": "D"
+    },
+    {
+      "id": "appearance-0-3",
+      "category": "appearance",
+      "video": "appearance-0-3.mp4",
+      "sha256": "b2d08b5bd29f216598a59d609339a497c99cd4661438723d40c82c7dadac9b15",
+      "prompt": "In which corner does the white circle appear near the end?\nA. bottom-left\nB. top-right\nC. top-left\nD. bottom-right",
+      "answer": "D"
+    },
+    {
+      "id": "change-0-1",
+      "category": "change",
+      "video": "change-0-1.mp4",
+      "sha256": "4dad78b32368dc13edffc2bd4c6ba10f1d036727db2ab396c8bcc663429aebfb",
+      "prompt": "What color is the disk in the last part of the clip, after its color changes?\nA. yellow\nB. red\nC. blue\nD. green",
+      "answer": "D"
+    }
+  ]
+}

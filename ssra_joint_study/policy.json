@@ -1,0 +1,62 @@
+{
+  "policies": [
+    {
+      "seed": 11,
+      "probabilities": {
+        "native": 0.012086424431147056,
+        "decay": 0.7608236032530407,
+        "readout": 0.22708997231581216
+      },
+      "plan": "decay"
+    },
+    {
+      "seed": 23,
+      "probabilities": {
+        "native": 0.00841659357731988,
+        "decay": 0.8303059678895234,
+        "readout": 0.16127743853315674
+      },
+      "plan": "decay"
+    },
+    {
+      "seed": 47,
+      "probabilities": {
+        "native": 0.007970698205011959,
+        "decay": 0.9384135298994083,
+        "readout": 0.05361577189557983
+      },
+      "plan": "decay"
+    },
+    {
+      "seed": 89,
+      "probabilities": {
+        "native": 0.008250391279750455,
+        "decay": 0.8987809579348351,
+        "readout": 0.09296865078541441
+      },
+      "plan": "decay"
+    },
+    {
+      "seed": 97,
+      "probabilities": {
+        "native": 0.009809780249962156,
+        "decay": 0.8197862408330192,
+        "readout": 0.17040397891701872
+      },
+      "plan": "decay"
+    }
+  ],
+  "selected_plan": "decay",
+  "exhaustive_dev_argmax": "decay",
+  "fit_hashes": {
+    "native": "296ce909de6788e2ecf1c6c7a69687417681a404a7c3546eb9f08c3090b9bcef",
+    "decay": "d22e4e32f84b24bc5ff8522d4974c4cc209d7a2c3c68784776bbb7c3d1577beb",
+    "readout": "bf1c599a66011cbe61f175c1febbe783dcc9b4b8478f95feedef70a7c4bf8b54"
+  },
+  "weights": [
+    0.5,
+    0.3,
+    0.2
+  ],
+  "native_dev_accuracy": 0.25
+}

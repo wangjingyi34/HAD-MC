@@ -1,0 +1,27 @@
+{
+  "paired_items": 12032,
+  "conditions": {
+    "bf16-triton": 3284,
+    "bf16-int8-state-triton": 3245,
+    "w8-triton": 3470,
+    "w8-int8-state-triton": 3483
+  },
+  "state_int8_change_bf16_pp": -0.32413563829787234,
+  "state_int8_change_w8a8_pp": 0.10804521276595745,
+  "contrast_percentage_points": 0.4321808510638298,
+  "percentile_95_interval_pp": [
+    -0.0581781914893617,
+    0.9142287234042553
+  ],
+  "bootstrap": {
+    "resamples": 10000,
+    "seed": 20261217,
+    "unit": "paired question"
+  },
+  "source_sha256": {
+    "bf16-triton": "def93f222eec4594647f26ba52aa3708a5d7d57d2c15d622803509013256522f",
+    "bf16-int8-state-triton": "460d3eae7d5ec4166055b9a73dd9b2bbf52ee05d71e6156cda0782c86f0b814a",
+    "w8-triton": "9fedbde6d22aa05629ea7fa2aee8cf6523d30fc9c4c1a2aee79f833997ed210a",
+    "w8-int8-state-triton": "2c6d8fb8134623987ee4f29404e91c109d006ea09a7535482245301fee68a0fc"
+  }
+}

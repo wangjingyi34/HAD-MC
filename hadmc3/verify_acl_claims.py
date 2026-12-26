@@ -1,4 +1,4 @@
-"""Assert that numbers reported in the ACL 2027 manuscript match the diagnostics."""
+"""Verify archived ACL 2027 diagnostics and the manuscript values in Tables A19/A20 and Appendix M."""
 import json
 from pathlib import Path
 
@@ -12,7 +12,8 @@ def close(actual, expected, tol=0.051):
 
 def main():
     short = DIAG["replay_96_192"]
-    # Section 4.6: per-layer wins and depth correlation on the 96/192 replay.
+    # Archived 96/192-token per-layer reduction summary statistics in acl2027-diagnostics.json
+    # (supplementary diagnostic detail; Table A18 in Appendix L reports mean head NMSE).
     for length, median, low, high, corr in (
         ("96", 13.2, 1.9, 33.9, -0.10),
         ("192", 19.0, 4.6, 43.3, -0.11),
@@ -30,7 +31,7 @@ def main():
         assert cell["layers_improved_vs_whole_heads"] == 30
         close(cell["layer_readout_vs_fixed_per_head_pct"], vs_fixed)
         close(cell["layer_readout_vs_whole_heads_pct"], vs_heads)
-    # Table 8 (allocation ablation, printed x10^3).
+    # Table A19 (Appendix M: 384/768-token row allocation, mean NMSE printed x10^3).
     for length, values in (
         ("384", {"adaptive_head": 2.333, "decay_grouped": 2.300, "layer_decay": 1.964,
                  "layer_readout": 1.937}),
@@ -43,7 +44,7 @@ def main():
     serving = DIAG["serving"]
     assert serving["n"] == 12032
     configs = serving["configs"]
-    # Manuscript Table 9 (correct / parsed) and text ranges.
+    # Table A20 (correct / parsed on 12,032 MMLU-Pro items) and Appendix M text ranges.
     expected_counts = {
         "bf16": (3284, 4619), "w8": (3470, 4909), "bf16-int8": (3245, 4590),
         "w8-int8": (3483, 4927), "w8-fixed": (3447, 4896), "w8-adaptive": (3494, 4922),

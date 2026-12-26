@@ -1,0 +1,94 @@
+{
+  "serving_archive": {
+    "recipes": 16,
+    "verified_records": {
+      "prefill": 480,
+      "decode": 480,
+      "layer": 480,
+      "development": 1344,
+      "test": 4480,
+      "timed": 256
+    },
+    "disjoint_cohorts": {
+      "development": 84,
+      "test": 280,
+      "confirm": 168
+    }
+  },
+  "policy": {
+    "seeds": 5,
+    "blocks": 6,
+    "draws": 10000,
+    "ppo_minus_baseline": {
+      "random_edits": {
+        "2": {
+          "mean_difference": 0.050134833673249175,
+          "crossed_bootstrap_95": [
+            0.0003582541297478074,
+            0.09498302697342244
+          ]
+        },
+        "4": {
+          "mean_difference": 0.033339384624091487,
+          "crossed_bootstrap_95": [
+            0.008489915551884693,
+            0.05982500848773732
+          ]
+        },
+        "6": {
+          "mean_difference": 0.018349208272579267,
+          "crossed_bootstrap_95": [
+            0.0012174866308033217,
+            0.04303962824988907
+          ]
+        }
+      },
+      "random_grid": {
+        "2": {
+          "mean_difference": 0.002497730833408607,
+          "crossed_bootstrap_95": [
+            -0.050619054801098566,
+            0.045884404879248684
+          ]
+        },
+        "4": {
+          "mean_difference": 0.003341773858524977,
+          "crossed_bootstrap_95": [
+            -0.006346196705397707,
+            0.024370175025328202
+          ]
+        },
+        "6": {
+          "mean_difference": -0.0009771449066699651,
+          "crossed_bootstrap_95": [
+            -0.0076079148755150506,
+            0.006836793500133013
+          ]
+        }
+      },
+      "enumeration_prefix": {
+        "2": {
+          "mean_difference": -0.0302473935045656,
+          "crossed_bootstrap_95": [
+            -0.08745372579424368,
+            0.007014935537541733
+          ]
+        },
+        "4": {
+          "mean_difference": 0.0035438870288462673,
+          "crossed_bootstrap_95": [
+            -0.00014288605325163406,
+            0.008664234677094517
+          ]
+        },
+        "6": {
+          "mean_difference": -0.0036867730820979014,
+          "crossed_bootstrap_95": [
+            -0.008696610312753771,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "questions": 48,
+  "distinct_video_files": 29,
+  "dataset_manifest_sha256": "2cbb983287d0f21dc0f9546ab5d67307cd0f60ab37d75052ff1a000efe261c65",
+  "results": {
+    "native": {
+      "correct": 43,
+      "parsed": 43,
+      "mean_ms": 758.4354354767129,
+      "median_ms": 632.3550760862418,
+      "prompt_token_range": [
+        293,
+        300
+      ],
+      "active_payload_bytes": 62914560,
+      "same_prediction_as_native_video": 48,
+      "correct_by_task": {
+        "appearance": 7,
+        "change": 12,
+        "count": 12,
+        "motion": 12
+      }
+    },
+    "int8": {
+      "correct": 43,
+      "parsed": 43,
+      "mean_ms": 827.4779525066455,
+      "median_ms": 702.3276514955796,
+      "prompt_token_range": [
+        293,
+        300
+      ],
+      "active_payload_bytes": 16220160,
+      "same_prediction_as_native_video": 48,
+      "correct_by_task": {
+        "appearance": 7,
+        "change": 12,
+        "count": 12,
+        "motion": 12
+      }
+    },
+    "ssra": {
+      "correct": 43,
+      "parsed": 43,
+      "mean_ms": 833.5163054798613,
+      "median_ms": 704.6401815023273,
+      "prompt_token_range": [
+        293,
+        300
+      ],
+      "active_payload_bytes": 23823360,
+      "same_prediction_as_native_video": 48,
+      "correct_by_task": {
+        "appearance": 7,
+        "change": 12,
+        "count": 12,
+        "motion": 12
+      }
+    },
+    "no-video": {
+      "correct": 11,
+      "parsed": 48,
+      "mean_ms": 748.1750328467266,
+      "median_ms": 570.5200185184367,
+      "prompt_token_range": [
+        63,
+        70
+      ],
+      "same_prediction_as_native_video": 10,
+      "correct_by_task": {
+        "appearance": 3,
+        "change": 3,
+        "count": 2,
+        "motion": 3
+      }
+    }
+  }
+}

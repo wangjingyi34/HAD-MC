@@ -1,0 +1,190 @@
+{"layer": "24", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "8", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "0", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "20", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "32", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "20", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "4", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "12", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "0", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "16", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "4", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "16", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "24", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "0", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "20", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "4", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "8", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "20", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "32", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "24", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "0", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "12", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "12", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "4", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "12", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "4", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "16", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "16", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "12", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "28", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "32", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "28", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "4", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "12", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "32", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "0", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "16", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "28", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "0", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "28", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "8", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "12", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "8", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "28", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "0", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "36", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "28", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "32", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "32", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "8", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "24", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "32", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "28", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "8", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "8", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "20", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "4", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "24", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "36", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "36", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "36", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "36", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "1", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "1", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "1", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "1", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "1", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "1", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "1", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "9", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "9", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "9", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "17", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "5", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "13", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "17", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "9", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "5", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "21", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "13", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "9", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "5", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "13", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "21", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "17", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "5", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "13", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "21", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "5", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "17", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "17", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "5", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "21", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "13", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "13", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "5", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "13", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "9", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "9", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "21", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "25", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "37", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "25", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "33", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "25", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "37", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "25", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "33", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "25", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "29", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "37", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "21", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "29", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "37", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "33", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "37", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "25", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "29", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "29", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "33", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "37", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "29", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "33", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "21", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "33", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "37", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "29", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "33", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "29", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "25", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "10", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "18", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "34", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "22", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "2", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "6", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "38", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "10", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "18", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "6", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "2", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "30", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "2", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "14", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "26", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "26", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "26", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "34", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "22", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "26", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "2", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "6", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "6", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "30", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "22", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "14", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "18", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "14", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "6", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "10", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "22", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "30", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "38", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "14", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "22", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "14", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "18", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "2", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "10", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "30", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "6", "key": "in_proj_qkv.weight_scale", "original_shape": [8192, 1], "shape": [7168, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "6", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "2", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "18", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "10", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "10", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "18", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "34", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "34", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "10", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "38", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "34", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "18", "key": "in_proj_z.weight_scale", "original_shape": [4096, 1], "shape": [3072, 1], "dtype": "torch.float32", "loaded_original_bf16": false}
+{"layer": "26", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "38", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "2", "key": "in_proj_qkv.weight", "original_shape": [8192, 2048], "shape": [7168, 2048], "dtype": "torch.int8", "loaded_original_bf16": false}
+{"layer": "30", "key": "in_proj_z.weight", "original_shape": [4096, 2048], "shape": [3072, 2048], "dtype": "torch.bfloat16", "loaded_original_bf16": true}
+{"layer": "38", "key": "conv1d.weight", "original_shape": [8192, 1, 4], "shape": [7168, 1, 4], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "38", "key": "out_proj.weight", "original_shape": [2048, 4096], "shape": [2048, 3072], "dtype": "torch.bfloat16", "loaded_original_bf16": false}
+{"layer": "38", "key": "norm.weight", "original_shape": [128], "shape": [96], "dtype": "torch.bfloat16", "loaded_original_bf16": false}

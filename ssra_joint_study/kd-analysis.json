@@ -1,0 +1,46 @@
+{
+  "ssra": {
+    "payload_MiB": 22.7197265625,
+    "384": {
+      "mean_nmse_times_1000": 0.09018082785890631,
+      "lower_than_ssra_layers": 0
+    },
+    "768": {
+      "mean_nmse_times_1000": 0.09437499050667006,
+      "lower_than_ssra_layers": 0
+    }
+  },
+  "ssra_kd": {
+    "payload_MiB": 22.7197265625,
+    "384": {
+      "mean_nmse_times_1000": 0.09026260222526616,
+      "lower_than_ssra_layers": 2
+    },
+    "768": {
+      "mean_nmse_times_1000": 0.09443857588848914,
+      "lower_than_ssra_layers": 2
+    }
+  },
+  "ssra_gsp_proxy": {
+    "payload_MiB": 17.039794921875,
+    "384": {
+      "mean_nmse_times_1000": 109.33974633614223,
+      "lower_than_ssra_layers": 0
+    },
+    "768": {
+      "mean_nmse_times_1000": 107.50612926979859,
+      "lower_than_ssra_layers": 0
+    }
+  },
+  "ssra_gsp_proxy_kd": {
+    "payload_MiB": 17.039794921875,
+    "384": {
+      "mean_nmse_times_1000": 109.33984816074371,
+      "lower_than_ssra_layers": 0
+    },
+    "768": {
+      "mean_nmse_times_1000": 107.506213337183,
+      "lower_than_ssra_layers": 0
+    }
+  }
+}

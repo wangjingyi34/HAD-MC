@@ -1,0 +1,198 @@
+{
+  "run_record": {
+    "profile": "1000",
+    "recipe_sha256": "55176789a4697a880631ccfdf343dafa2f6eb50878c1e74dcb0a48239b7d44b8",
+    "source_models": [
+      {
+        "model": "hygon/Qwen4-35B-A3B-channel-w8a8-slimquant",
+        "revision": "1bc336de1ec1367dd1a706290a74c7b0948d6585",
+        "file_count": 34,
+        "size_bytes": 59857621436
+      },
+      {
+        "model": "Qwen/Qwen4-35B-A3B",
+        "revision": "be841953a262e728c8cee0ce171d052a070ad512",
+        "file_count": 55,
+        "size_bytes": 113675731940
+      }
+    ],
+    "image_digest": "sha256:e4028da0b18fdd16f07724eb8146699029f47ef5799433d178fada08e3151ad0",
+    "bus": "0000:bf:00.0",
+    "serve_argv": [
+      "vllm",
+      "serve",
+      "/experiment/acl18/width-128",
+      "--tokenizer",
+      "/experiment/acl18/width-128",
+      "--served-model-name",
+      "qwen4-study",
+      "--host",
+      "127.0.0.1",
+      "--port",
+      "18516",
+      "--tokenizer-mode",
+      "qwen4",
+      "--trust-remote-code",
+      "--language-model-only",
+      "--tensor-parallel-size",
+      "1",
+      "--gpu-memory-utilization",
+      "0.80",
+      "--mamba-ssm-cache-dtype",
+      "float32",
+      "--max-model-len",
+      "4096",
+      "--max-num-batched-tokens",
+      "4096",
+      "--max-num-seqs",
+      "1",
+      "--no-enable-prefix-caching",
+      "--safetensors-load-strategy",
+      "eager",
+      "--compilation-config",
+      "{\"cudagraph_mode\":\"NONE\"}",
+      "--kv-cache-dtype",
+      "fp8_e4m3",
+      "--attention-config.indexer_kv_dtype",
+      "fp8",
+      "--attention-backend",
+      "FLASH_ATTN",
+      "--moe-backend",
+      "triton",
+      "--worker-extension-cls",
+      "full_bridge.FullRecipeWorker"
+    ]
+  },
+  "input_sha256": "616544cf12da0ade5444d899b6b95f3797ac23fca60c35608c4b5a1d05fd3013",
+  "split": "timed",
+  "requests": [
+    {
+      "prompt_tokens": 196,
+      "output_tokens": 32,
+      "latency_ms": 2343.952035997063,
+      "first_visible_ms": 212.91489200666547,
+      "visible_ms_per_output_token": 68.73951374267739,
+      "id": "3514"
+    },
+    {
+      "prompt_tokens": 226,
+      "output_tokens": 32,
+      "latency_ms": 2259.692990919575,
+      "first_visible_ms": 192.42423900868744,
+      "visible_ms_per_output_token": 66.68209561312031,
+      "id": "2830"
+    },
+    {
+      "prompt_tokens": 273,
+      "output_tokens": 32,
+      "latency_ms": 2262.265039025806,
+      "first_visible_ms": 192.08678405266255,
+      "visible_ms_per_output_token": 66.77484574292096,
+      "id": "3364"
+    },
+    {
+      "prompt_tokens": 269,
+      "output_tokens": 32,
+      "latency_ms": 2281.0607299907133,
+      "first_visible_ms": 193.36623407434672,
+      "visible_ms_per_output_token": 67.34097316004937,
+      "id": "3299"
+    },
+    {
+      "prompt_tokens": 455,
+      "output_tokens": 32,
+      "latency_ms": 2958.742351969704,
+      "first_visible_ms": 193.64671898074448,
+      "visible_ms_per_output_token": 89.19252951689545,
+      "id": "3468"
+    },
+    {
+      "prompt_tokens": 228,
+      "output_tokens": 32,
+      "latency_ms": 2255.310251028277,
+      "first_visible_ms": 192.96716002281755,
+      "visible_ms_per_output_token": 66.52405522688622,
+      "id": "3363"
+    },
+    {
+      "prompt_tokens": 379,
+      "output_tokens": 32,
+      "latency_ms": 2225.6926429690793,
+      "first_visible_ms": 189.45457495283335,
+      "visible_ms_per_output_token": 65.6823648079749,
+      "id": "665"
+    },
+    {
+      "prompt_tokens": 351,
+      "output_tokens": 32,
+      "latency_ms": 2210.3617679094896,
+      "first_visible_ms": 187.88613099604845,
+      "visible_ms_per_output_token": 65.23829219382137,
+      "id": "118"
+    },
+    {
+      "prompt_tokens": 280,
+      "output_tokens": 32,
+      "latency_ms": 2209.5964800100774,
+      "first_visible_ms": 188.27693397179246,
+      "visible_ms_per_output_token": 65.20098506382877,
+      "id": "210"
+    },
+    {
+      "prompt_tokens": 133,
+      "output_tokens": 32,
+      "latency_ms": 2217.147730058059,
+      "first_visible_ms": 188.78077703993767,
+      "visible_ms_per_output_token": 65.42823335621506,
+      "id": "503"
+    },
+    {
+      "prompt_tokens": 189,
+      "output_tokens": 32,
+      "latency_ms": 2234.021960059181,
+      "first_visible_ms": 190.79019397031516,
+      "visible_ms_per_output_token": 65.90811958191016,
+      "id": "296"
+    },
+    {
+      "prompt_tokens": 249,
+      "output_tokens": 32,
+      "latency_ms": 2243.0986859835684,
+      "first_visible_ms": 189.68001194298267,
+      "visible_ms_per_output_token": 66.2363791958459,
+      "id": "807"
+    },
+    {
+      "prompt_tokens": 342,
+      "output_tokens": 32,
+      "latency_ms": 2255.800272920169,
+      "first_visible_ms": 192.76319292839617,
+      "visible_ms_per_output_token": 66.54674035587138,
+      "id": "4115"
+    },
+    {
+      "prompt_tokens": 291,
+      "output_tokens": 32,
+      "latency_ms": 2248.174584005028,
+      "first_visible_ms": 191.11847900785506,
+      "visible_ms_per_output_token": 66.35400571019179,
+      "id": "4520"
+    },
+    {
+      "prompt_tokens": 364,
+      "output_tokens": 32,
+      "latency_ms": 2206.2269140733406,
+      "first_visible_ms": 188.6277999728918,
+      "visible_ms_per_output_token": 65.08129406645293,
+      "id": "4140"
+    },
+    {
+      "prompt_tokens": 354,
+      "output_tokens": 32,
+      "latency_ms": 2207.9955659573898,
+      "first_visible_ms": 187.95950000640005,
+      "visible_ms_per_output_token": 65.15990090256017,
+      "id": "4299"
+    }
+  ]
+}

@@ -1,0 +1,4318 @@
+{
+  "scope": "PPO on previously measured trained-layer replay grids",
+  "horizon": 6,
+  "train_rollouts_per_seed": 256,
+  "torch": "2.15.0",
+  "heldout_ordinals": [
+    4,
+    9,
+    14,
+    19,
+    24,
+    29
+  ],
+  "grid_signatures": [
+    {
+      "sha256": "dd47e422cb08a1071f91cf02be131e0550cd7bd1bfa56f8631d0694bb186def1",
+      "checkpoints": [
+        {
+          "model": "Qwen/Qwen4-35B-A3B",
+          "revision": "be841953a262e728c8cee0ce171d052a070ad512",
+          "file_count": 55,
+          "size_bytes": 113675731940
+        },
+        {
+          "model": "hygon/Qwen4-35B-A3B-channel-w8a8-slimquant",
+          "revision": "1bc336de1ec1367dd1a706290a74c7b0948d6585",
+          "file_count": 34,
+          "size_bytes": 59857621436
+        }
+      ],
+      "device": "BW1101",
+      "torch": "2.13.0",
+      "shard": 0,
+      "lengths": {
+        "fit": 1024,
+        "scale": 1024,
+        "adapter": 256,
+        "development": 192,
+        "test": 384,
+        "timed": 48
+      },
+      "stream_seeds": {
+        "fit": 72131,
+        "scale": 72349,
+        "adapter": 72611,
+        "development": 73463,
+        "test": 74177,
+        "timed": 75323
+      },
+      "stream_sha256": {
+        "fit": "2a631e9dc2e9c1f03b2b3955b09267f0a5331d2ffa9b44c40758e1e4f3e74e80",
+        "scale": "50b68504c0da32ca0b154a04a8b1f5543b77d192ab1ca53301a070b111fff800",
+        "adapter": "c4a16f7814bba439046a2817e3d1ca9b612472dfe05332f6c7a0e138bd36cbfd",
+        "development": "99892d472ff9a7ebe02c7586e78ac18a6dec27bb6aa41e891c8c47f2d9b78528",
+        "test": "3e863fe641d1aceb5ebf610237759849c76fe54b98b3647f9ca58469c01cacc2",
+        "timed": "c02e53d014c12717d632293be9885b319a3dc83fa6cde2ba4ee530a73b6a65bb"
+      }
+    },
+    {
+      "sha256": "baf8c96ea8f218069572e2d809894112a9cfc16f6484c7afb8fab4ca9958c37e",
+      "checkpoints": [
+        {
+          "model": "Qwen/Qwen4-35B-A3B",
+          "revision": "be841953a262e728c8cee0ce171d052a070ad512",
+          "file_count": 55,
+          "size_bytes": 113675731940
+        },
+        {
+          "model": "hygon/Qwen4-35B-A3B-channel-w8a8-slimquant",
+          "revision": "1bc336de1ec1367dd1a706290a74c7b0948d6585",
+          "file_count": 34,
+          "size_bytes": 59857621436
+        }
+      ],
+      "device": "BW1101",
+      "torch": "2.13.0",
+      "shard": 1,
+      "lengths": {
+        "fit": 1024,
+        "scale": 1024,
+        "adapter": 256,
+        "development": 192,
+        "test": 384,
+        "timed": 48
+      },
+      "stream_seeds": {
+        "fit": 72131,
+        "scale": 72349,
+        "adapter": 72611,
+        "development": 73463,
+        "test": 74177,
+        "timed": 75323
+      },
+      "stream_sha256": {
+        "fit": "2a631e9dc2e9c1f03b2b3955b09267f0a5331d2ffa9b44c40758e1e4f3e74e80",
+        "scale": "50b68504c0da32ca0b154a04a8b1f5543b77d192ab1ca53301a070b111fff800",
+        "adapter": "c4a16f7814bba439046a2817e3d1ca9b612472dfe05332f6c7a0e138bd36cbfd",
+        "development": "99892d472ff9a7ebe02c7586e78ac18a6dec27bb6aa41e891c8c47f2d9b78528",
+        "test": "3e863fe641d1aceb5ebf610237759849c76fe54b98b3647f9ca58469c01cacc2",
+        "timed": "c02e53d014c12717d632293be9885b319a3dc83fa6cde2ba4ee530a73b6a65bb"
+      }
+    },
+    {
+      "sha256": "81b9e4d66513ab22442fba23460a61e5b05e6b829eff0b509dedde58ee4928f0",
+      "checkpoints": [
+        {
+          "model": "Qwen/Qwen4-35B-A3B",
+          "revision": "be841953a262e728c8cee0ce171d052a070ad512",
+          "file_count": 55,
+          "size_bytes": 113675731940
+        },
+        {
+          "model": "hygon/Qwen4-35B-A3B-channel-w8a8-slimquant",
+          "revision": "1bc336de1ec1367dd1a706290a74c7b0948d6585",
+          "file_count": 34,
+          "size_bytes": 59857621436
+        }
+      ],
+      "device": "BW1101",
+      "torch": "2.13.0",
+      "shard": 2,
+      "lengths": {
+        "fit": 1024,
+        "scale": 1024,
+        "adapter": 256,
+        "development": 192,
+        "test": 384,
+        "timed": 48
+      },
+      "stream_seeds": {
+        "fit": 72131,
+        "scale": 72349,
+        "adapter": 72611,
+        "development": 73463,
+        "test": 74177,
+        "timed": 75323
+      },
+      "stream_sha256": {
+        "fit": "2a631e9dc2e9c1f03b2b3955b09267f0a5331d2ffa9b44c40758e1e4f3e74e80",
+        "scale": "50b68504c0da32ca0b154a04a8b1f5543b77d192ab1ca53301a070b111fff800",
+        "adapter": "c4a16f7814bba439046a2817e3d1ca9b612472dfe05332f6c7a0e138bd36cbfd",
+        "development": "99892d472ff9a7ebe02c7586e78ac18a6dec27bb6aa41e891c8c47f2d9b78528",
+        "test": "3e863fe641d1aceb5ebf610237759849c76fe54b98b3647f9ca58469c01cacc2",
+        "timed": "c02e53d014c12717d632293be9885b319a3dc83fa6cde2ba4ee530a73b6a65bb"
+      }
+    },
+    {
+      "sha256": "5fb3ea32b0dab1efcd8e4bb9a6303d2fdea03a9637d8fc82e2a04ee60f9a3e88",
+      "checkpoints": [
+        {
+          "model": "Qwen/Qwen4-35B-A3B",
+          "revision": "be841953a262e728c8cee0ce171d052a070ad512",
+          "file_count": 55,
+          "size_bytes": 113675731940
+        },
+        {
+          "model": "hygon/Qwen4-35B-A3B-channel-w8a8-slimquant",
+          "revision": "1bc336de1ec1367dd1a706290a74c7b0948d6585",
+          "file_count": 34,
+          "size_bytes": 59857621436
+        }
+      ],
+      "device": "BW1101",
+      "torch": "2.13.0",
+      "shard": 3,
+      "lengths": {
+        "fit": 1024,
+        "scale": 1024,
+        "adapter": 256,
+        "development": 192,
+        "test": 384,
+        "timed": 48
+      },
+      "stream_seeds": {
+        "fit": 72131,
+        "scale": 72349,
+        "adapter": 72611,
+        "development": 73463,
+        "test": 74177,
+        "timed": 75323
+      },
+      "stream_sha256": {
+        "fit": "2a631e9dc2e9c1f03b2b3955b09267f0a5331d2ffa9b44c40758e1e4f3e74e80",
+        "scale": "50b68504c0da32ca0b154a04a8b1f5543b77d192ab1ca53301a070b111fff800",
+        "adapter": "c4a16f7814bba439046a2817e3d1ca9b612472dfe05332f6c7a0e138bd36cbfd",
+        "development": "99892d472ff9a7ebe02c7586e78ac18a6dec27bb6aa41e891c8c47f2d9b78528",
+        "test": "3e863fe641d1aceb5ebf610237759849c76fe54b98b3647f9ca58469c01cacc2",
+        "timed": "c02e53d014c12717d632293be9885b319a3dc83fa6cde2ba4ee530a73b6a65bb"
+      }
+    }
+  ],
+  "outcomes": [
+    {
+      "seed": 124,
+      "layer": 4,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "1000",
+          "1100",
+          "0100",
+          "0110",
+          "1110",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.6388657984667346,
+          0.6388657984667346,
+          0.6497151273560783
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0101",
+          "1001",
+          "0001",
+          "0011",
+          "1101",
+          "0111"
+        ],
+        "winner": "1001",
+        "development_reward": 0.6387777074585772,
+        "test_reward": 0.6387889161650435,
+        "development_regret": 0.010924112630645078,
+        "test_nmse": 0.0015218479093164206,
+        "test_reward_by_budget": [
+          0.6387889161650435,
+          0.6387889161650435,
+          0.6387889161650435
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0010",
+          "0110",
+          "1110",
+          "1100",
+          "0100",
+          "0101"
+        ],
+        "winner": "1110",
+        "development_reward": 0.6144264354825287,
+        "test_reward": 0.6159646382177774,
+        "development_regret": 0.03527538460669355,
+        "test_nmse": 0.1204766035079956,
+        "test_reward_by_budget": [
+          0.5108467790722293,
+          0.6159646382177774,
+          0.6159646382177774
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.6388657984667346,
+          0.6388657984667346,
+          0.6497151273560783
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6143697074370075,
+        "test_reward": 0.6159067682790736,
+        "development_regret": 0.03533211265221481,
+        "test_nmse": 0.12049327790737152,
+        "test_reward_by_budget": [
+          0.6159067682790736,
+          0.6159067682790736,
+          0.6159067682790736
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.5108467790722293,
+          0.5108467790722293,
+          0.5108467790722293
+        ]
+      }
+    },
+    {
+      "seed": 124,
+      "layer": 9,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "1000",
+          "1100",
+          "0100",
+          "0110",
+          "1110",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.6388712735239042,
+          0.6388712735239042,
+          0.6496977318880697
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0101",
+          "1110",
+          "0111",
+          "0001",
+          "1001",
+          "1000"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6388580462052053,
+        "test_reward": 0.6388712735239042,
+        "development_regret": 0.0108247346532383,
+        "test_nmse": 0.0014936599181964993,
+        "test_reward_by_budget": [
+          0.6195683409225438,
+          0.6195683409225438,
+          0.6388712735239042
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0001",
+          "1001",
+          "1101",
+          "0101",
+          "0111",
+          "0011"
+        ],
+        "winner": "1001",
+        "development_reward": 0.6387875432738315,
+        "test_reward": 0.6387968378565164,
+        "development_regret": 0.010895237584612083,
+        "test_nmse": 0.001505956519395113,
+        "test_reward_by_budget": [
+          0.6387968378565164,
+          0.6387968378565164,
+          0.6387968378565164
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.6388712735239042,
+          0.6388712735239042,
+          0.6496977318880697
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6187653052112673,
+        "test_reward": 0.6195125976304723,
+        "development_regret": 0.030917475647176285,
+        "test_nmse": 0.11151158064603806,
+        "test_reward_by_budget": [
+          0.6195125976304723,
+          0.6195125976304723,
+          0.6195125976304723
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.5108216095447076,
+          0.5108216095447076,
+          0.5108216095447076
+        ]
+      }
+    },
+    {
+      "seed": 124,
+      "layer": 14,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "1000",
+          "1100",
+          "0100",
+          "0110",
+          "1110",
+          "1010"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.6517866012092822,
+          0.6517866012092822,
+          0.6517866012092822
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0110",
+          "0100",
+          "0011",
+          "0111",
+          "1110",
+          "1111"
+        ],
+        "winner": "1110",
+        "development_reward": 0.6212340258637341,
+        "test_reward": 0.6219822875946431,
+        "development_regret": 0.030531330409710122,
+        "test_nmse": 0.10556772351264954,
+        "test_reward_by_budget": [
+          0.5024437521118146,
+          0.5107567027898456,
+          0.6219822875946431
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0010",
+          "0110",
+          "1110",
+          "1010",
+          "1011",
+          "1001"
+        ],
+        "winner": "1001",
+        "development_reward": 0.650001304705612,
+        "test_reward": 0.650023820988718,
+        "development_regret": 0.0017640515678322144,
+        "test_nmse": 0.0017662709578871727,
+        "test_reward_by_budget": [
+          0.5108250525884828,
+          0.6495693015428653,
+          0.650023820988718
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.6517866012092822,
+          0.6517866012092822,
+          0.6517866012092822
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6211779787275524,
+        "test_reward": 0.6219271388052061,
+        "development_regret": 0.030587377545891803,
+        "test_nmse": 0.10557730495929718,
+        "test_reward_by_budget": [
+          0.6219271388052061,
+          0.6219271388052061,
+          0.6219271388052061
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.5141567428555974,
+          0.5141567428555974,
+          0.5141567428555974
+        ]
+      }
+    },
+    {
+      "seed": 124,
+      "layer": 19,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "1000",
+          "1100",
+          "0100",
+          "0110",
+          "1110",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.6387702896105475,
+          0.6387702896105475,
+          0.6496197578679288
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "0010",
+          "0111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.6496197578679288,
+          0.6496197578679288,
+          0.6496197578679288
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0001",
+          "1001",
+          "1000",
+          "1010",
+          "0010",
+          "0110"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.6386972725488937,
+          0.6496197578679288,
+          0.6496197578679288
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.6387702896105475,
+          0.6387702896105475,
+          0.6496197578679288
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6199282469752075,
+        "test_reward": 0.6210430671264433,
+        "development_regret": 0.02967596367424641,
+        "test_nmse": 0.10774274170398712,
+        "test_reward_by_budget": [
+          0.6210430671264433,
+          0.6210430671264433,
+          0.6210430671264433
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.5108474750827265,
+          0.5108474750827265,
+          0.5108474750827265
+        ]
+      }
+    },
+    {
+      "seed": 124,
+      "layer": 24,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "1000",
+          "1100",
+          "0100",
+          "0110",
+          "1110",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.6387227613952463,
+          0.6387227613952463,
+          0.6495670428650353
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "1100",
+          "1001",
+          "0111",
+          "0100",
+          "0011",
+          "1000"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6386695481625393,
+        "test_reward": 0.6387227613952463,
+        "development_regret": 0.010842163655035542,
+        "test_nmse": 0.0017916607903316617,
+        "test_reward_by_budget": [
+          0.6386469719295543,
+          0.6386469719295543,
+          0.6387227613952463
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "1000",
+          "1001",
+          "1101",
+          "1100",
+          "1110",
+          "1111"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6386695481625393,
+        "test_reward": 0.6387227613952463,
+        "development_regret": 0.010842163655035542,
+        "test_nmse": 0.0017916607903316617,
+        "test_reward_by_budget": [
+          0.6387227613952463,
+          0.6387227613952463,
+          0.6387227613952463
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.6387227613952463,
+          0.6387227613952463,
+          0.6495670428650353
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6155634824083398,
+        "test_reward": 0.6163850264211623,
+        "development_regret": 0.03394822940923503,
+        "test_nmse": 0.11929365247488022,
+        "test_reward_by_budget": [
+          0.6163850264211623,
+          0.6163850264211623,
+          0.6163850264211623
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.5108411603093794,
+          0.5108411603093794,
+          0.5108411603093794
+        ]
+      }
+    },
+    {
+      "seed": 124,
+      "layer": 29,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "1000",
+          "1100",
+          "0100",
+          "0110",
+          "1110",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.6387965755804048,
+          0.6387965755804048,
+          0.6496569894318066
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "1100",
+          "0110",
+          "1010",
+          "1000",
+          "0010",
+          "0011"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.600566535943454,
+          0.6496569894318066,
+          0.6496569894318066
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "1000",
+          "1001",
+          "0001",
+          "0101",
+          "1101",
+          "1111"
+        ],
+        "winner": "1000",
+        "development_reward": 0.638716855477448,
+        "test_reward": 0.6387965755804048,
+        "development_regret": 0.010861022627521866,
+        "test_nmse": 0.0016435248544439673,
+        "test_reward_by_budget": [
+          0.6387965755804048,
+          0.6387965755804048,
+          0.6387965755804048
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.6387965755804048,
+          0.6387965755804048,
+          0.6496569894318066
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.60742430334708,
+        "test_reward": 0.6086546329464265,
+        "development_regret": 0.042153574757889944,
+        "test_nmse": 0.13900430500507355,
+        "test_reward_by_budget": [
+          0.6086546329464265,
+          0.6086546329464265,
+          0.6086546329464265
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.5108591588004427,
+          0.5108591588004427,
+          0.5108591588004427
+        ]
+      }
+    },
+    {
+      "seed": 376,
+      "layer": 4,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0010",
+          "1010",
+          "1000",
+          "1100",
+          "1110",
+          "0110"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.6497151273560783,
+          0.6497151273560783,
+          0.6497151273560783
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "1011",
+          "1100",
+          "1110",
+          "0111",
+          "1000",
+          "0101"
+        ],
+        "winner": "1011",
+        "development_reward": 0.6496269302933482,
+        "test_reward": 0.6496378132860156,
+        "development_regret": 7.488979587411126e-05,
+        "test_nmse": 0.0015539245214313269,
+        "test_reward_by_budget": [
+          0.6496378132860156,
+          0.6496378132860156,
+          0.6496378132860156
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0100",
+          "0101",
+          "0111",
+          "1111",
+          "1101",
+          "1100"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6143697074370075,
+        "test_reward": 0.6159067682790736,
+        "development_regret": 0.03533211265221481,
+        "test_nmse": 0.12049327790737152,
+        "test_reward_by_budget": [
+          0.5,
+          0.6159067682790736,
+          0.6159067682790736
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.6388657984667346,
+          0.6388657984667346,
+          0.6497151273560783
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6143697074370075,
+        "test_reward": 0.6159067682790736,
+        "development_regret": 0.03533211265221481,
+        "test_nmse": 0.12049327790737152,
+        "test_reward_by_budget": [
+          0.6159067682790736,
+          0.6159067682790736,
+          0.6159067682790736
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.5108467790722293,
+          0.5108467790722293,
+          0.5108467790722293
+        ]
+      }
+    },
+    {
+      "seed": 376,
+      "layer": 9,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0010",
+          "1010",
+          "1000",
+          "1100",
+          "1110",
+          "0110"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.6496977318880697,
+          0.6496977318880697,
+          0.6496977318880697
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0011",
+          "1010",
+          "0001",
+          "1000",
+          "0110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.6496977318880697,
+          0.6496977318880697,
+          0.6496977318880697
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0010",
+          "0011",
+          "0001",
+          "1001",
+          "1101",
+          "1111"
+        ],
+        "winner": "1001",
+        "development_reward": 0.6387875432738315,
+        "test_reward": 0.6387968378565164,
+        "development_regret": 0.010895237584612083,
+        "test_nmse": 0.001505956519395113,
+        "test_reward_by_budget": [
+          0.5108216095447076,
+          0.6387968378565164,
+          0.6387968378565164
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.6388712735239042,
+          0.6388712735239042,
+          0.6496977318880697
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6187653052112673,
+        "test_reward": 0.6195125976304723,
+        "development_regret": 0.030917475647176285,
+        "test_nmse": 0.11151158064603806,
+        "test_reward_by_budget": [
+          0.6195125976304723,
+          0.6195125976304723,
+          0.6195125976304723
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.5108216095447076,
+          0.5108216095447076,
+          0.5108216095447076
+        ]
+      }
+    },
+    {
+      "seed": 376,
+      "layer": 14,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0010",
+          "1010",
+          "1000",
+          "1100",
+          "1110",
+          "0110"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.6495693015428653,
+          0.6517866012092822,
+          0.6517866012092822
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "1101",
+          "0010",
+          "1011",
+          "1001",
+          "0011",
+          "1110"
+        ],
+        "winner": "1001",
+        "development_reward": 0.650001304705612,
+        "test_reward": 0.650023820988718,
+        "development_regret": 0.0017640515678322144,
+        "test_nmse": 0.0017662709578871727,
+        "test_reward_by_budget": [
+          0.6263717897177631,
+          0.650023820988718,
+          0.650023820988718
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0100",
+          "1100",
+          "1000",
+          "1001",
+          "1011",
+          "1010"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.6272957613989476,
+          0.6517866012092822,
+          0.6517866012092822
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.6517866012092822,
+          0.6517866012092822,
+          0.6517866012092822
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6211779787275524,
+        "test_reward": 0.6219271388052061,
+        "development_regret": 0.030587377545891803,
+        "test_nmse": 0.10557730495929718,
+        "test_reward_by_budget": [
+          0.6219271388052061,
+          0.6219271388052061,
+          0.6219271388052061
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.5141567428555974,
+          0.5141567428555974,
+          0.5141567428555974
+        ]
+      }
+    },
+    {
+      "seed": 376,
+      "layer": 19,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0010",
+          "1010",
+          "1000",
+          "1100",
+          "1110",
+          "0110"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.6496197578679288,
+          0.6496197578679288,
+          0.6496197578679288
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "1101",
+          "1111",
+          "1001",
+          "1000",
+          "0110",
+          "0101"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6387545422933782,
+        "test_reward": 0.6387702896105475,
+        "development_regret": 0.010849668356075703,
+        "test_nmse": 0.0016962725203484297,
+        "test_reward_by_budget": [
+          0.6210430671264433,
+          0.6387702896105475,
+          0.6387702896105475
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0100",
+          "1100",
+          "1101",
+          "0101",
+          "0111",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6199282469752075,
+        "test_reward": 0.6210430671264433,
+        "development_regret": 0.02967596367424641,
+        "test_nmse": 0.10774274170398712,
+        "test_reward_by_budget": [
+          0.6129606810735818,
+          0.6129606810735818,
+          0.6210430671264433
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.6387702896105475,
+          0.6387702896105475,
+          0.6496197578679288
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6199282469752075,
+        "test_reward": 0.6210430671264433,
+        "development_regret": 0.02967596367424641,
+        "test_nmse": 0.10774274170398712,
+        "test_reward_by_budget": [
+          0.6210430671264433,
+          0.6210430671264433,
+          0.6210430671264433
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.5108474750827265,
+          0.5108474750827265,
+          0.5108474750827265
+        ]
+      }
+    },
+    {
+      "seed": 376,
+      "layer": 24,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0010",
+          "1010",
+          "1000",
+          "1100",
+          "1110",
+          "0110"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.6495670428650353,
+          0.6495670428650353,
+          0.6495670428650353
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "1010",
+          "0110",
+          "1001",
+          "0010",
+          "0111",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.6495670428650353,
+          0.6495670428650353,
+          0.6495670428650353
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0100",
+          "0110",
+          "0010",
+          "0011",
+          "0001",
+          "1001"
+        ],
+        "winner": "1001",
+        "development_reward": 0.6385921136826486,
+        "test_reward": 0.6386469719295543,
+        "development_regret": 0.010919598134926267,
+        "test_nmse": 0.0018066820921376348,
+        "test_reward_by_budget": [
+          0.5,
+          0.5108411603093794,
+          0.6386469719295543
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.6387227613952463,
+          0.6387227613952463,
+          0.6495670428650353
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6155634824083398,
+        "test_reward": 0.6163850264211623,
+        "development_regret": 0.03394822940923503,
+        "test_nmse": 0.11929365247488022,
+        "test_reward_by_budget": [
+          0.6163850264211623,
+          0.6163850264211623,
+          0.6163850264211623
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.5108411603093794,
+          0.5108411603093794,
+          0.5108411603093794
+        ]
+      }
+    },
+    {
+      "seed": 376,
+      "layer": 29,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0010",
+          "1010",
+          "1000",
+          "1100",
+          "1110",
+          "0110"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.6496569894318066,
+          0.6496569894318066,
+          0.6496569894318066
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0111",
+          "1110",
+          "1010",
+          "0101",
+          "0011",
+          "1100"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.6087119327152765,
+          0.6496569894318066,
+          0.6496569894318066
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0001",
+          "0101",
+          "0100",
+          "1100",
+          "1000",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.5,
+          0.600566535943454,
+          0.6496569894318066
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.6387965755804048,
+          0.6387965755804048,
+          0.6496569894318066
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.60742430334708,
+        "test_reward": 0.6086546329464265,
+        "development_regret": 0.042153574757889944,
+        "test_nmse": 0.13900430500507355,
+        "test_reward_by_budget": [
+          0.6086546329464265,
+          0.6086546329464265,
+          0.6086546329464265
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.5108591588004427,
+          0.5108591588004427,
+          0.5108591588004427
+        ]
+      }
+    },
+    {
+      "seed": 552,
+      "layer": 4,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "1000",
+          "1010",
+          "0010",
+          "0110",
+          "1110",
+          "1100"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.6497151273560783,
+          0.6497151273560783,
+          0.6497151273560783
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0001",
+          "1100",
+          "0010",
+          "1011",
+          "1001",
+          "0111"
+        ],
+        "winner": "1011",
+        "development_reward": 0.6496269302933482,
+        "test_reward": 0.6496378132860156,
+        "development_regret": 7.488979587411126e-05,
+        "test_nmse": 0.0015539245214313269,
+        "test_reward_by_budget": [
+          0.6078259081432327,
+          0.6496378132860156,
+          0.6496378132860156
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "1000",
+          "1001",
+          "0001",
+          "0011",
+          "0010",
+          "0110"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6388534715402584,
+        "test_reward": 0.6388657984667346,
+        "development_regret": 0.010848348548963882,
+        "test_nmse": 0.0015046428889036179,
+        "test_reward_by_budget": [
+          0.6388657984667346,
+          0.6388657984667346,
+          0.6388657984667346
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.6388657984667346,
+          0.6388657984667346,
+          0.6497151273560783
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6143697074370075,
+        "test_reward": 0.6159067682790736,
+        "development_regret": 0.03533211265221481,
+        "test_nmse": 0.12049327790737152,
+        "test_reward_by_budget": [
+          0.6159067682790736,
+          0.6159067682790736,
+          0.6159067682790736
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.5108467790722293,
+          0.5108467790722293,
+          0.5108467790722293
+        ]
+      }
+    },
+    {
+      "seed": 552,
+      "layer": 9,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "1000",
+          "1010",
+          "0010",
+          "0110",
+          "1110",
+          "1100"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.6496977318880697,
+          0.6496977318880697,
+          0.6496977318880697
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "1010",
+          "1110",
+          "0010",
+          "0100",
+          "1001",
+          "1100"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.6496977318880697,
+          0.6496977318880697,
+          0.6496977318880697
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0010",
+          "0110",
+          "0111",
+          "0011",
+          "1011",
+          "1111"
+        ],
+        "winner": "1011",
+        "development_reward": 0.6496124221151774,
+        "test_reward": 0.6496235109240776,
+        "development_regret": 7.035874326610791e-05,
+        "test_nmse": 0.001582619035616517,
+        "test_reward_by_budget": [
+          0.5108216095447076,
+          0.5108216095447076,
+          0.6496235109240776
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.6388712735239042,
+          0.6388712735239042,
+          0.6496977318880697
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6187653052112673,
+        "test_reward": 0.6195125976304723,
+        "development_regret": 0.030917475647176285,
+        "test_nmse": 0.11151158064603806,
+        "test_reward_by_budget": [
+          0.6195125976304723,
+          0.6195125976304723,
+          0.6195125976304723
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.5108216095447076,
+          0.5108216095447076,
+          0.5108216095447076
+        ]
+      }
+    },
+    {
+      "seed": 552,
+      "layer": 14,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "1000",
+          "1010",
+          "0010",
+          "0110",
+          "1110",
+          "1100"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.6517866012092822,
+          0.6517866012092822,
+          0.6517866012092822
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0010",
+          "0111",
+          "1100",
+          "1010",
+          "0001",
+          "0011"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495508462397075,
+        "test_reward": 0.6495693015428653,
+        "development_regret": 0.0022145100337367385,
+        "test_nmse": 0.0018284858670085669,
+        "test_reward_by_budget": [
+          0.5108250525884828,
+          0.6495693015428653,
+          0.6495693015428653
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0001",
+          "0101",
+          "1101",
+          "1001",
+          "1000",
+          "1100"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.5141567428555974,
+          0.650023820988718,
+          0.6517866012092822
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.6517866012092822,
+          0.6517866012092822,
+          0.6517866012092822
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6211779787275524,
+        "test_reward": 0.6219271388052061,
+        "development_regret": 0.030587377545891803,
+        "test_nmse": 0.10557730495929718,
+        "test_reward_by_budget": [
+          0.6219271388052061,
+          0.6219271388052061,
+          0.6219271388052061
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.5141567428555974,
+          0.5141567428555974,
+          0.5141567428555974
+        ]
+      }
+    },
+    {
+      "seed": 552,
+      "layer": 19,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "1000",
+          "1010",
+          "0010",
+          "0110",
+          "1110",
+          "1100"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.6496197578679288,
+          0.6496197578679288,
+          0.6496197578679288
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "1111",
+          "1000",
+          "0001",
+          "1011",
+          "0100",
+          "0111"
+        ],
+        "winner": "1011",
+        "development_reward": 0.6495290489628419,
+        "test_reward": 0.6495468655202419,
+        "development_regret": 7.516168661203526e-05,
+        "test_nmse": 0.0017364190425723791,
+        "test_reward_by_budget": [
+          0.6387702896105475,
+          0.6495468655202419,
+          0.6495468655202419
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "1000",
+          "1010",
+          "1011",
+          "1111",
+          "0111",
+          "0011"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.6496197578679288,
+          0.6496197578679288,
+          0.6496197578679288
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.6387702896105475,
+          0.6387702896105475,
+          0.6496197578679288
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6199282469752075,
+        "test_reward": 0.6210430671264433,
+        "development_regret": 0.02967596367424641,
+        "test_nmse": 0.10774274170398712,
+        "test_reward_by_budget": [
+          0.6210430671264433,
+          0.6210430671264433,
+          0.6210430671264433
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.5108474750827265,
+          0.5108474750827265,
+          0.5108474750827265
+        ]
+      }
+    },
+    {
+      "seed": 552,
+      "layer": 24,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "1000",
+          "1010",
+          "0010",
+          "0110",
+          "1110",
+          "1100"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.6495670428650353,
+          0.6495670428650353,
+          0.6495670428650353
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0100",
+          "1010",
+          "1100",
+          "0110",
+          "1110",
+          "1011"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.6495670428650353,
+          0.6495670428650353,
+          0.6495670428650353
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0001",
+          "1001",
+          "1011",
+          "1111",
+          "1101",
+          "0101"
+        ],
+        "winner": "1011",
+        "development_reward": 0.6494346025665552,
+        "test_reward": 0.6494913226230947,
+        "development_regret": 7.710925101966914e-05,
+        "test_nmse": 0.0018479033606126904,
+        "test_reward_by_budget": [
+          0.6386469719295543,
+          0.6494913226230947,
+          0.6494913226230947
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.6387227613952463,
+          0.6387227613952463,
+          0.6495670428650353
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6155634824083398,
+        "test_reward": 0.6163850264211623,
+        "development_regret": 0.03394822940923503,
+        "test_nmse": 0.11929365247488022,
+        "test_reward_by_budget": [
+          0.6163850264211623,
+          0.6163850264211623,
+          0.6163850264211623
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.5108411603093794,
+          0.5108411603093794,
+          0.5108411603093794
+        ]
+      }
+    },
+    {
+      "seed": 552,
+      "layer": 29,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "1000",
+          "1010",
+          "0010",
+          "0110",
+          "1110",
+          "1100"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.6496569894318066,
+          0.6496569894318066,
+          0.6496569894318066
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "1011",
+          "0001",
+          "1001",
+          "1110",
+          "0101",
+          "0110"
+        ],
+        "winner": "1011",
+        "development_reward": 0.6495032549371825,
+        "test_reward": 0.6495764652636419,
+        "development_regret": 7.462316778739098e-05,
+        "test_nmse": 0.0016770173097029328,
+        "test_reward_by_budget": [
+          0.6495764652636419,
+          0.6495764652636419,
+          0.6495764652636419
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0100",
+          "1100",
+          "1000",
+          "1001",
+          "1011",
+          "0011"
+        ],
+        "winner": "1011",
+        "development_reward": 0.6495032549371825,
+        "test_reward": 0.6495764652636419,
+        "development_regret": 7.462316778739098e-05,
+        "test_nmse": 0.0016770173097029328,
+        "test_reward_by_budget": [
+          0.600566535943454,
+          0.6387965755804048,
+          0.6495764652636419
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.6387965755804048,
+          0.6387965755804048,
+          0.6496569894318066
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.60742430334708,
+        "test_reward": 0.6086546329464265,
+        "development_regret": 0.042153574757889944,
+        "test_nmse": 0.13900430500507355,
+        "test_reward_by_budget": [
+          0.6086546329464265,
+          0.6086546329464265,
+          0.6086546329464265
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.5108591588004427,
+          0.5108591588004427,
+          0.5108591588004427
+        ]
+      }
+    },
+    {
+      "seed": 860,
+      "layer": 4,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0100",
+          "1100",
+          "1000",
+          "1001",
+          "1101",
+          "0101"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6388534715402584,
+        "test_reward": 0.6388657984667346,
+        "development_regret": 0.010848348548963882,
+        "test_nmse": 0.0015046428889036179,
+        "test_reward_by_budget": [
+          0.6078259081432327,
+          0.6388657984667346,
+          0.6388657984667346
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0011",
+          "1111",
+          "1011",
+          "0010",
+          "1100",
+          "1001"
+        ],
+        "winner": "1011",
+        "development_reward": 0.6496269302933482,
+        "test_reward": 0.6496378132860156,
+        "development_regret": 7.488979587411126e-05,
+        "test_nmse": 0.0015539245214313269,
+        "test_reward_by_budget": [
+          0.6159067682790736,
+          0.6496378132860156,
+          0.6496378132860156
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0010",
+          "0011",
+          "0001",
+          "0101",
+          "0100",
+          "0110"
+        ],
+        "winner": "0010",
+        "development_reward": 0.510847426420878,
+        "test_reward": 0.5108467790722293,
+        "development_regret": 0.1388543936683443,
+        "test_nmse": 3.6215587897459045e-05,
+        "test_reward_by_budget": [
+          0.5108467790722293,
+          0.5108467790722293,
+          0.5108467790722293
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.6388657984667346,
+          0.6388657984667346,
+          0.6497151273560783
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6143697074370075,
+        "test_reward": 0.6159067682790736,
+        "development_regret": 0.03533211265221481,
+        "test_nmse": 0.12049327790737152,
+        "test_reward_by_budget": [
+          0.6159067682790736,
+          0.6159067682790736,
+          0.6159067682790736
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.5108467790722293,
+          0.5108467790722293,
+          0.5108467790722293
+        ]
+      }
+    },
+    {
+      "seed": 860,
+      "layer": 9,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0100",
+          "1100",
+          "1000",
+          "1001",
+          "1101",
+          "0101"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6388580462052053,
+        "test_reward": 0.6388712735239042,
+        "development_regret": 0.0108247346532383,
+        "test_nmse": 0.0014936599181964993,
+        "test_reward_by_budget": [
+          0.6114460804090134,
+          0.6388712735239042,
+          0.6388712735239042
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0100",
+          "1010",
+          "0011",
+          "1001",
+          "1110",
+          "0101"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.6496977318880697,
+          0.6496977318880697,
+          0.6496977318880697
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0100",
+          "0110",
+          "1110",
+          "1111",
+          "1101",
+          "1100"
+        ],
+        "winner": "1110",
+        "development_reward": 0.6188192603618868,
+        "test_reward": 0.6195683409225438,
+        "development_regret": 0.030863520496556718,
+        "test_nmse": 0.11150042712688446,
+        "test_reward_by_budget": [
+          0.5,
+          0.6195683409225438,
+          0.6195683409225438
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.6388712735239042,
+          0.6388712735239042,
+          0.6496977318880697
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6187653052112673,
+        "test_reward": 0.6195125976304723,
+        "development_regret": 0.030917475647176285,
+        "test_nmse": 0.11151158064603806,
+        "test_reward_by_budget": [
+          0.6195125976304723,
+          0.6195125976304723,
+          0.6195125976304723
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.5108216095447076,
+          0.5108216095447076,
+          0.5108216095447076
+        ]
+      }
+    },
+    {
+      "seed": 860,
+      "layer": 14,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0100",
+          "1100",
+          "1000",
+          "1001",
+          "1101",
+          "0101"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.6272957613989476,
+          0.6517866012092822,
+          0.6517866012092822
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0001",
+          "1001",
+          "1111",
+          "1100",
+          "0010",
+          "0100"
+        ],
+        "winner": "1001",
+        "development_reward": 0.650001304705612,
+        "test_reward": 0.650023820988718,
+        "development_regret": 0.0017640515678322144,
+        "test_nmse": 0.0017662709578871727,
+        "test_reward_by_budget": [
+          0.650023820988718,
+          0.650023820988718,
+          0.650023820988718
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0100",
+          "1100",
+          "1000",
+          "1001",
+          "1101",
+          "1111"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.6272957613989476,
+          0.6517866012092822,
+          0.6517866012092822
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.6517866012092822,
+          0.6517866012092822,
+          0.6517866012092822
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6211779787275524,
+        "test_reward": 0.6219271388052061,
+        "development_regret": 0.030587377545891803,
+        "test_nmse": 0.10557730495929718,
+        "test_reward_by_budget": [
+          0.6219271388052061,
+          0.6219271388052061,
+          0.6219271388052061
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.5141567428555974,
+          0.5141567428555974,
+          0.5141567428555974
+        ]
+      }
+    },
+    {
+      "seed": 860,
+      "layer": 19,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0100",
+          "1100",
+          "1000",
+          "1001",
+          "1101",
+          "0101"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6387545422933782,
+        "test_reward": 0.6387702896105475,
+        "development_regret": 0.010849668356075703,
+        "test_nmse": 0.0016962725203484297,
+        "test_reward_by_budget": [
+          0.6129606810735818,
+          0.6387702896105475,
+          0.6387702896105475
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0010",
+          "0100",
+          "1011",
+          "0001",
+          "0111",
+          "1000"
+        ],
+        "winner": "1011",
+        "development_reward": 0.6495290489628419,
+        "test_reward": 0.6495468655202419,
+        "development_regret": 7.516168661203526e-05,
+        "test_nmse": 0.0017364190425723791,
+        "test_reward_by_budget": [
+          0.5108474750827265,
+          0.6495468655202419,
+          0.6495468655202419
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0100",
+          "0110",
+          "1110",
+          "1111",
+          "1011",
+          "1001"
+        ],
+        "winner": "1011",
+        "development_reward": 0.6495290489628419,
+        "test_reward": 0.6495468655202419,
+        "development_regret": 7.516168661203526e-05,
+        "test_nmse": 0.0017364190425723791,
+        "test_reward_by_budget": [
+          0.5,
+          0.6210994392643971,
+          0.6495468655202419
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.6387702896105475,
+          0.6387702896105475,
+          0.6496197578679288
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6199282469752075,
+        "test_reward": 0.6210430671264433,
+        "development_regret": 0.02967596367424641,
+        "test_nmse": 0.10774274170398712,
+        "test_reward_by_budget": [
+          0.6210430671264433,
+          0.6210430671264433,
+          0.6210430671264433
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.5108474750827265,
+          0.5108474750827265,
+          0.5108474750827265
+        ]
+      }
+    },
+    {
+      "seed": 860,
+      "layer": 24,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0100",
+          "1100",
+          "1000",
+          "1001",
+          "1101",
+          "0101"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6386695481625393,
+        "test_reward": 0.6387227613952463,
+        "development_regret": 0.010842163655035542,
+        "test_nmse": 0.0017916607903316617,
+        "test_reward_by_budget": [
+          0.6083073332144702,
+          0.6387227613952463,
+          0.6387227613952463
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0100",
+          "0101",
+          "1010",
+          "1111",
+          "0010",
+          "1101"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.5,
+          0.6495670428650353,
+          0.6495670428650353
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0001",
+          "1001",
+          "1011",
+          "0011",
+          "0111",
+          "0101"
+        ],
+        "winner": "1011",
+        "development_reward": 0.6494346025665552,
+        "test_reward": 0.6494913226230947,
+        "development_regret": 7.710925101966914e-05,
+        "test_nmse": 0.0018479033606126904,
+        "test_reward_by_budget": [
+          0.6386469719295543,
+          0.6494913226230947,
+          0.6494913226230947
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.6387227613952463,
+          0.6387227613952463,
+          0.6495670428650353
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6155634824083398,
+        "test_reward": 0.6163850264211623,
+        "development_regret": 0.03394822940923503,
+        "test_nmse": 0.11929365247488022,
+        "test_reward_by_budget": [
+          0.6163850264211623,
+          0.6163850264211623,
+          0.6163850264211623
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.5108411603093794,
+          0.5108411603093794,
+          0.5108411603093794
+        ]
+      }
+    },
+    {
+      "seed": 860,
+      "layer": 29,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0100",
+          "1100",
+          "1000",
+          "1001",
+          "1101",
+          "0101"
+        ],
+        "winner": "1000",
+        "development_reward": 0.638716855477448,
+        "test_reward": 0.6387965755804048,
+        "development_regret": 0.010861022627521866,
+        "test_nmse": 0.0016435248544439673,
+        "test_reward_by_budget": [
+          0.600566535943454,
+          0.6387965755804048,
+          0.6387965755804048
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "1111",
+          "0101",
+          "0111",
+          "1010",
+          "1001",
+          "0110"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.6086546329464265,
+          0.6496569894318066,
+          0.6496569894318066
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0100",
+          "0101",
+          "0001",
+          "1001",
+          "1011",
+          "0011"
+        ],
+        "winner": "1011",
+        "development_reward": 0.6495032549371825,
+        "test_reward": 0.6495764652636419,
+        "development_regret": 7.462316778739098e-05,
+        "test_nmse": 0.0016770173097029328,
+        "test_reward_by_budget": [
+          0.5,
+          0.6387161894986191,
+          0.6495764652636419
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.6387965755804048,
+          0.6387965755804048,
+          0.6496569894318066
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.60742430334708,
+        "test_reward": 0.6086546329464265,
+        "development_regret": 0.042153574757889944,
+        "test_nmse": 0.13900430500507355,
+        "test_reward_by_budget": [
+          0.6086546329464265,
+          0.6086546329464265,
+          0.6086546329464265
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.5108591588004427,
+          0.5108591588004427,
+          0.5108591588004427
+        ]
+      }
+    },
+    {
+      "seed": 914,
+      "layer": 4,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0100",
+          "0101",
+          "0001",
+          "1001",
+          "1101",
+          "1100"
+        ],
+        "winner": "1001",
+        "development_reward": 0.6387777074585772,
+        "test_reward": 0.6387889161650435,
+        "development_regret": 0.010924112630645078,
+        "test_nmse": 0.0015218479093164206,
+        "test_reward_by_budget": [
+          0.5,
+          0.6387889161650435,
+          0.6387889161650435
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0001",
+          "0101",
+          "1101",
+          "1100",
+          "0010",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.5011052794949801,
+          0.6078259081432327,
+          0.6497151273560783
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0100",
+          "0110",
+          "1110",
+          "1010",
+          "1011",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.5,
+          0.6497151273560783,
+          0.6497151273560783
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.6388657984667346,
+          0.6388657984667346,
+          0.6497151273560783
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6143697074370075,
+        "test_reward": 0.6159067682790736,
+        "development_regret": 0.03533211265221481,
+        "test_nmse": 0.12049327790737152,
+        "test_reward_by_budget": [
+          0.6159067682790736,
+          0.6159067682790736,
+          0.6159067682790736
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6497018200892223,
+        "test_reward": 0.6497151273560783,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015358522068709135,
+        "test_reward_by_budget": [
+          0.5108467790722293,
+          0.5108467790722293,
+          0.5108467790722293
+        ]
+      }
+    },
+    {
+      "seed": 914,
+      "layer": 9,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0100",
+          "0101",
+          "0001",
+          "1001",
+          "1101",
+          "1100"
+        ],
+        "winner": "1001",
+        "development_reward": 0.6387875432738315,
+        "test_reward": 0.6387968378565164,
+        "development_regret": 0.010895237584612083,
+        "test_nmse": 0.001505956519395113,
+        "test_reward_by_budget": [
+          0.5,
+          0.6387968378565164,
+          0.6387968378565164
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0110",
+          "1001",
+          "1011",
+          "1101",
+          "1111",
+          "0011"
+        ],
+        "winner": "1011",
+        "development_reward": 0.6496124221151774,
+        "test_reward": 0.6496235109240776,
+        "development_regret": 7.035874326610791e-05,
+        "test_nmse": 0.001582619035616517,
+        "test_reward_by_budget": [
+          0.6387968378565164,
+          0.6496235109240776,
+          0.6496235109240776
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0010",
+          "0011",
+          "0111",
+          "1111",
+          "1101",
+          "0101"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6187653052112673,
+        "test_reward": 0.6195125976304723,
+        "development_regret": 0.030917475647176285,
+        "test_nmse": 0.11151158064603806,
+        "test_reward_by_budget": [
+          0.5108216095447076,
+          0.6195125976304723,
+          0.6195125976304723
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.6388712735239042,
+          0.6388712735239042,
+          0.6496977318880697
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6187653052112673,
+        "test_reward": 0.6195125976304723,
+        "development_regret": 0.030917475647176285,
+        "test_nmse": 0.11151158064603806,
+        "test_reward_by_budget": [
+          0.6195125976304723,
+          0.6195125976304723,
+          0.6195125976304723
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6496827808584436,
+        "test_reward": 0.6496977318880697,
+        "development_regret": 0.0,
+        "test_nmse": 0.0015707513084635139,
+        "test_reward_by_budget": [
+          0.5108216095447076,
+          0.5108216095447076,
+          0.5108216095447076
+        ]
+      }
+    },
+    {
+      "seed": 914,
+      "layer": 14,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0100",
+          "0101",
+          "0001",
+          "1001",
+          "1101",
+          "1100"
+        ],
+        "winner": "1001",
+        "development_reward": 0.650001304705612,
+        "test_reward": 0.650023820988718,
+        "development_regret": 0.0017640515678322144,
+        "test_nmse": 0.0017662709578871727,
+        "test_reward_by_budget": [
+          0.5095598922548261,
+          0.650023820988718,
+          0.650023820988718
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0001",
+          "0110",
+          "1010",
+          "0010",
+          "1001",
+          "1011"
+        ],
+        "winner": "1001",
+        "development_reward": 0.650001304705612,
+        "test_reward": 0.650023820988718,
+        "development_regret": 0.0017640515678322144,
+        "test_nmse": 0.0017662709578871727,
+        "test_reward_by_budget": [
+          0.5141567428555974,
+          0.6495693015428653,
+          0.650023820988718
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0010",
+          "0011",
+          "0001",
+          "0101",
+          "0100",
+          "0110"
+        ],
+        "winner": "0001",
+        "development_reward": 0.5141567428555974,
+        "test_reward": 0.5141567428555974,
+        "development_regret": 0.1376086134178468,
+        "test_nmse": 0.0,
+        "test_reward_by_budget": [
+          0.5108250525884828,
+          0.5141567428555974,
+          0.5141567428555974
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.6517866012092822,
+          0.6517866012092822,
+          0.6517866012092822
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6211779787275524,
+        "test_reward": 0.6219271388052061,
+        "development_regret": 0.030587377545891803,
+        "test_nmse": 0.10557730495929718,
+        "test_reward_by_budget": [
+          0.6219271388052061,
+          0.6219271388052061,
+          0.6219271388052061
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6517653562734442,
+        "test_reward": 0.6517866012092822,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017549570184201002,
+        "test_reward_by_budget": [
+          0.5141567428555974,
+          0.5141567428555974,
+          0.5141567428555974
+        ]
+      }
+    },
+    {
+      "seed": 914,
+      "layer": 19,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0100",
+          "0101",
+          "0001",
+          "1001",
+          "1101",
+          "1100"
+        ],
+        "winner": "1001",
+        "development_reward": 0.6386788247292592,
+        "test_reward": 0.6386972725488937,
+        "development_regret": 0.010925385920194763,
+        "test_nmse": 0.0017057271907106042,
+        "test_reward_by_budget": [
+          0.5,
+          0.6386972725488937,
+          0.6386972725488937
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0101",
+          "1000",
+          "0110",
+          "1111",
+          "1110",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.6387702896105475,
+          0.6387702896105475,
+          0.6496197578679288
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0100",
+          "0110",
+          "0010",
+          "0011",
+          "0001",
+          "1001"
+        ],
+        "winner": "1001",
+        "development_reward": 0.6386788247292592,
+        "test_reward": 0.6386972725488937,
+        "development_regret": 0.010925385920194763,
+        "test_nmse": 0.0017057271907106042,
+        "test_reward_by_budget": [
+          0.5,
+          0.5108474750827265,
+          0.6386972725488937
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.6387702896105475,
+          0.6387702896105475,
+          0.6496197578679288
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6199282469752075,
+        "test_reward": 0.6210430671264433,
+        "development_regret": 0.02967596367424641,
+        "test_nmse": 0.10774274170398712,
+        "test_reward_by_budget": [
+          0.6210430671264433,
+          0.6210430671264433,
+          0.6210430671264433
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.649604210649454,
+        "test_reward": 0.6496197578679288,
+        "development_regret": 0.0,
+        "test_nmse": 0.0017272140830755234,
+        "test_reward_by_budget": [
+          0.5108474750827265,
+          0.5108474750827265,
+          0.5108474750827265
+        ]
+      }
+    },
+    {
+      "seed": 914,
+      "layer": 24,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0100",
+          "0101",
+          "0001",
+          "1001",
+          "1101",
+          "1100"
+        ],
+        "winner": "1001",
+        "development_reward": 0.6385921136826486,
+        "test_reward": 0.6386469719295543,
+        "development_regret": 0.010919598134926267,
+        "test_nmse": 0.0018066820921376348,
+        "test_reward_by_budget": [
+          0.5,
+          0.6386469719295543,
+          0.6386469719295543
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "0010",
+          "1101",
+          "0110",
+          "1010",
+          "1001",
+          "0101"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.6082505816271222,
+          0.6495670428650353,
+          0.6495670428650353
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "1000",
+          "1100",
+          "1101",
+          "0101",
+          "0100",
+          "0110"
+        ],
+        "winner": "1000",
+        "development_reward": 0.6386695481625393,
+        "test_reward": 0.6387227613952463,
+        "development_regret": 0.010842163655035542,
+        "test_nmse": 0.0017916607903316617,
+        "test_reward_by_budget": [
+          0.6387227613952463,
+          0.6387227613952463,
+          0.6387227613952463
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.6387227613952463,
+          0.6387227613952463,
+          0.6495670428650353
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.6155634824083398,
+        "test_reward": 0.6163850264211623,
+        "development_regret": 0.03394822940923503,
+        "test_nmse": 0.11929365247488022,
+        "test_reward_by_budget": [
+          0.6163850264211623,
+          0.6163850264211623,
+          0.6163850264211623
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495117118175748,
+        "test_reward": 0.6495670428650353,
+        "development_regret": 0.0,
+        "test_nmse": 0.0018330197781324387,
+        "test_reward_by_budget": [
+          0.5108411603093794,
+          0.5108411603093794,
+          0.5108411603093794
+        ]
+      }
+    },
+    {
+      "seed": 914,
+      "layer": 29,
+      "training_queries": 1536,
+      "ppo": {
+        "codes": [
+          "0000",
+          "0100",
+          "0101",
+          "0001",
+          "1001",
+          "1101",
+          "1100"
+        ],
+        "winner": "1001",
+        "development_reward": 0.638642126309714,
+        "test_reward": 0.6387161894986191,
+        "development_regret": 0.010935751795255966,
+        "test_nmse": 0.0016677655512467027,
+        "test_reward_by_budget": [
+          0.5,
+          0.6387161894986191,
+          0.6387161894986191
+        ]
+      },
+      "random_grid": {
+        "codes": [
+          "0000",
+          "1100",
+          "1011",
+          "0001",
+          "1010",
+          "0110",
+          "0101"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.6495764652636419,
+          0.6496569894318066,
+          0.6496569894318066
+        ]
+      },
+      "random_edits": {
+        "codes": [
+          "0000",
+          "0100",
+          "0110",
+          "0111",
+          "0011",
+          "0001",
+          "0101"
+        ],
+        "winner": "0011",
+        "development_reward": 0.5107911383760143,
+        "test_reward": 0.5107908519593395,
+        "development_regret": 0.1387867397289556,
+        "test_nmse": 1.1457097571110353e-05,
+        "test_reward_by_budget": [
+          0.5,
+          0.5107908519593395,
+          0.5107908519593395
+        ]
+      },
+      "enumeration_prefix": {
+        "codes": [
+          "0000",
+          "1000",
+          "0100",
+          "0010",
+          "0001",
+          "1100",
+          "1010"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.6387965755804048,
+          0.6387965755804048,
+          0.6496569894318066
+        ]
+      },
+      "fixed_all": {
+        "codes": [
+          "0000",
+          "1111"
+        ],
+        "winner": "1111",
+        "development_reward": 0.60742430334708,
+        "test_reward": 0.6086546329464265,
+        "development_regret": 0.042153574757889944,
+        "test_nmse": 0.13900430500507355,
+        "test_reward_by_budget": [
+          0.6086546329464265,
+          0.6086546329464265,
+          0.6086546329464265
+        ]
+      },
+      "exhaustive_oracle": {
+        "codes": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ],
+        "winner": "1010",
+        "development_reward": 0.6495778781049699,
+        "test_reward": 0.6496569894318066,
+        "development_regret": 0.0,
+        "test_nmse": 0.001652499078772962,
+        "test_reward_by_budget": [
+          0.5108591588004427,
+          0.5108591588004427,
+          0.5108591588004427
+        ]
+      }
+    }
+  ],
+  "summary": {
+    "ppo": {
+      "development_reward": 0.6462876237830414,
+      "test_reward": 0.6463204353542689,
+      "development_regret": 0.0036863358491433886,
+      "test_nmse": 0.0016693949544181427,
+      "new_candidates": 6,
+      "test_reward_by_budget": [
+        0.610721489793121,
+        0.6445127703265329,
+        0.6463204353542689
+      ]
+    },
+    "random_grid": {
+      "development_reward": 0.6472406713283902,
+      "test_reward": 0.6472975802609389,
+      "development_regret": 0.002733288303794601,
+      "test_nmse": 0.005141244037076831,
+      "new_candidates": 6,
+      "test_reward_by_budget": [
+        0.6082237589597124,
+        0.6411709964680079,
+        0.6472975802609389
+      ]
+    },
+    "random_edits": {
+      "development_reward": 0.6277554130175761,
+      "test_reward": 0.6279712270816896,
+      "development_regret": 0.0222185466146087,
+      "test_nmse": 0.020302363870238576,
+      "new_candidates": 6,
+      "test_reward_by_budget": [
+        0.5605866561198718,
+        0.6111733857024414,
+        0.6279712270816896
+      ]
+    },
+    "enumeration_prefix": {
+      "development_reward": 0.6499739596321847,
+      "test_reward": 0.6500072084363668,
+      "development_regret": 0.0,
+      "test_nmse": 0.001679048912289242,
+      "new_candidates": 6,
+      "test_reward_by_budget": [
+        0.6409688832976866,
+        0.6409688832976866,
+        0.6500072084363668
+      ]
+    },
+    "fixed_all": {
+      "development_reward": 0.6162048373510758,
+      "test_reward": 0.617238205201464,
+      "development_regret": 0.033769122281109044,
+      "test_nmse": 0.11727047711610794,
+      "new_candidates": 1,
+      "test_reward_by_budget": [
+        0.617238205201464,
+        0.617238205201464,
+        0.617238205201464
+      ]
+    },
+    "exhaustive_oracle": {
+      "development_reward": 0.6499739596321847,
+      "test_reward": 0.6500072084363668,
+      "development_regret": 0.0,
+      "test_nmse": 0.001679048912289242,
+      "new_candidates": 15,
+      "test_reward_by_budget": [
+        0.5113954876108472,
+        0.5113954876108472,
+        0.5113954876108472
+      ]
+    }
+  }
+}
