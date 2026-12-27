@@ -87,6 +87,31 @@ obsolete.)
 
 ---
 
+## Four-stage design and PPO-coordinated joint gains
+
+HAD-MC compresses a frozen model in four hardware-constrained stages that share one
+objective and feasibility mask: **LPQ** (Algorithm 1) assigns layer-wise precision,
+**GSP** (Algorithm 2) prunes dependency-aware, gradient-sensitive channel groups,
+**KD** (Algorithm 3) recovers the dropped features, and **SSRA** (Algorithm 4)
+allocates recurrent-state rows between FP16 and INT8 under the `h(u)` scoring rule
+above. A **PPO proposer** (Algorithm 5) coordinates the four stages per device
+profile within a hardware abstraction layer, and the device-specific operator fusion
+of Algorithm 6 is the deployment path those settings feed.
+
+Joint gains recomputed offline in this repository:
+
+| Setting | Code path | Result |
+| --- | --- | --- |
+| Qwen4-35B-A3B, selected SSRA+KD recipe | `acl18_service/`, `acl24_final/final_audit.py` | per-sequence recurrent-state payload 60.00 to 22.72 MiB (62.1% lower), held-out MMLU-Pro difference +0.36 points (185 vs 184 of 280) |
+| Direct packed state updates at fixed recipes | `acl18_service/full_bridge.py`, `acl18_service/packed_core.py` | warmed 32-token requests 16.0-17.0% shorter than the unpack/repack bridge |
+| PPO at four block proposals | `acl27_ppo/ppo_operating_points.py` | mean held-out reward 0.645, versus 0.611 for local random edits and 0.641 for random grid search and enumeration (paired 95% intervals for the latter two include zero) |
+
+`python3 acl27_ppo/ppo_operating_points.py . /tmp/hadmc-ppo-op.json` reproduces the PPO
+row from the recorded proposals in `acl17_experiments/data/ppo-full.json`; the other
+two rows are asserted by `reproduce_all_offline.py`.
+
+---
+
 ## Scope, provenance and evidence boundaries
 
 Read these before interpreting any number (full list in
